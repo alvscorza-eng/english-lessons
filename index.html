@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Lessons - Gramática e Vocabulário</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+            background: linear-gradient(to right, #ffd89b, #ffffff, #19547b);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .subtitle {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.3rem;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .modules-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .module-card {
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+            transition: all 0.4s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .module-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        /* ESTILO DAS CAPAS */
+        .course-cover {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            background-color: #e0e0e0; 
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .module-title {
+            font-size: 2rem;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .module-description {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            flex-grow: 1;
+        }
+
+        .module-colors {
+            color: #555;
+            font-size: 0.95rem;
+            margin-top: -10px;
+            margin-bottom: 18px;
+            font-weight: 600;
+        }
+
+        .module-button {
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+            max-width: 250px;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+        }
+
+        /* CORES DOS BOTÕES - Extraídas diretamente dos gradientes das suas capas */
+        .btn-1 { background: linear-gradient(to right, #29B6F6, #0D47A1); color: white; } /* Azul ciano para azul escuro */
+        .btn-2 { background: linear-gradient(to right, #26A69A, #2E7D32); color: white; } /* Turquesa para verde */
+        .btn-3 { background: linear-gradient(to right, #AB47BC, #4A148C); color: white; } /* Lilás para roxo escuro */
+        .btn-4 { background: linear-gradient(to right, #3E2723, #FBC02D); color: white; } /* Marrom escuro para amarelo ouro */
+        .btn-5 { background: linear-gradient(to right, #1A237E, #E53935); color: white; } /* Azul marinho para vermelho */
+        .btn-6 { background: linear-gradient(to right, #616161, #000000); color: white; } /* Cinza para preto */
+        .btn-7 { background: linear-gradient(to right, #00695C, #26A69A); color: white; }
+        .btn-8 { background: linear-gradient(to right, #6A1B9A, #8E24AA); color: white; }
+        .btn-9 { background: linear-gradient(to right, #1565C0, #42A5F5); color: white; }
+        .btn-10 { background: linear-gradient(to right, #AD1457, #EC407A); color: white; }
+        .btn-11 { background: linear-gradient(to right, #EF6C00, #FFA726); color: white; }
+        .btn-12 { background: linear-gradient(to right, #37474F, #78909C); color: white; }
+
+        .module-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        footer {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.8);
+            padding: 20px;
+            margin-top: auto;
+        }
+
+        /* Seção do autor no header */
+        .author-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+
+        .author-photo {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid rgba(255, 215, 0, 0.5);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .author-photo:hover {
+            transform: scale(1.05);
+            border-color: rgba(255, 215, 0, 0.8);
+        }
+
+        .author-info {
+            text-align: left;
+        }
+
+        .author-name {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #ffd700;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .author-title {
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin: 5px 0 0 0;
+            font-style: italic;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .modules-grid { grid-template-columns: 1fr; }
+            .author-header {
+                flex-direction: column;
+                text-align: center;
+            }
+            .author-info {
+                text-align: center;
+            }
+        }
+
+        /* CSS DA NOVA SEÇÃO DO AUTOR */
+        .author-section {
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 40px;
+            text-align: center;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .author-buttons {
+            display: flex;
+            justify-content: center;
+        }
+
+        .teacher-button {
+            display: inline-block;
+            padding: 18px 50px;
+            font-size: 1.4rem;
+            font-weight: bold;
+            text-decoration: none;
+            color: white;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(45deg, #6a11cb, #2575fc, #6a11cb);
+            background-size: 200% auto;
+            box-shadow: 0 10px 25px rgba(37, 117, 252, 0.4);
+            animation: pulse-blue 2s infinite;
+        }
+
+        .teacher-button:hover {
+            transform: translateY(-5px) scale(1.05);
+            background-position: right center;
+        }
+
+        @keyframes pulse-blue {
+            0% { box-shadow: 0 10px 25px rgba(37, 117, 252, 0.4); }
+            50% { box-shadow: 0 10px 35px rgba(37, 117, 252, 0.7); }
+            100% { box-shadow: 0 10px 25px rgba(37, 117, 252, 0.4); }
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+    <div class="author-header">
+        <img src="About/image1.jpeg" alt="Alvaro Scorza" class="author-photo" onerror="this.src='https://via.placeholder.com/150/0a1f3a/ffd700?text=Foto'">
+        <div class="author-info">
+            <p class="author-name">Por Alvaro Scorza</p>
+            <p class="author-title">Professor de Inglês</p>
+        </div>
+    </div>
+    <h1>English Lessons</h1>
+    <p class="subtitle">
+        Estudo focado em gramática e vocabulário. Escolha o seu nível e comece a praticar!
+    </p>
+</header>
+
+<div class="modules-grid">
+
+    <div class="module-card">
+        <img src="Capa/capa1.png" alt="Capa Inglês 1" class="course-cover" onerror="this.src='https://via.placeholder.com/400x200/0D47A1/ffffff?text=Capa+1'">
+        <h2 class="module-title">Inglês 1</h2>
+        <p class="module-description">Base do inglês (A1): fundamentos essenciais, vocabulário básico e primeiras estruturas gramaticais.</p>
+        <a href="Lessons/lesson1.html" class="module-button btn-1">Acessar Módulo</a>
+    </div>
+
+    <div class="module-card">
+        <img src="Capa/capa2.png" alt="Capa Inglês 2" class="course-cover" onerror="this.src='https://via.placeholder.com/400x200/2E7D32/ffffff?text=Capa+2'">
+        <h2 class="module-title">Inglês 2</h2>
+        <p class="module-description">Transição A2/B1 com foco prático: perguntas, presente, passado simples e situações reais de comunicação.</p>
+        <a href="Lessons/lesson2.html" class="module-button btn-2">Acessar Módulo</a>
+    </div>
+
+    <div class="module-card">
+        <img src="Capa/capa3.png" alt="Capa Inglês 3" class="course-cover" onerror="this.src='https://via.placeholder.com/400x200/4A148C/ffffff?text=Capa+3'">
+        <h2 class="module-title">Inglês 3</h2>
+        <p class="module-description">Intermediário inicial (B1): ampliação de fluência com estruturas úteis e vocabulário frequente.</p>
+        <a href="Lessons/lesson3.html" class="module-button btn-3">Acessar Módulo</a>
+    </div>
+
+    <div class="module-card">
+        <img src="Capa/capa4.png" alt="Capa Inglês 4" class="course-cover" onerror="this.src='https://via.placeholder.com/400x200/FBC02D/ffffff?text=Capa+4'">
+        <h2 class="module-title">Inglês 4</h2>
+        <p class="module-description">B1 em contexto: gramática funcional, phrasal verbs comuns e vocabulário para dia a dia e viagens.</p>
+        <a href="Lessons/lesson4.html" class="module-button btn-4">Acessar Módulo</a>
+    </div>
+
+    <div class="module-card">
+        <img src="Capa/capa5.png" alt="Capa Inglês 5" class="course-cover" onerror="this.src='https://via.placeholder.com/400x200/E53935/ffffff?text=Capa+5'">
+        <h2 class="module-title">Inglês 5</h2>
+        <p class="module-description">Consolidação B1: conversação mais confiante, revisão de tempos verbais e leitura guiada.</p>
+        <a href="Lessons/lesson5.html" class="module-button btn-5">Acessar Módulo</a>
+    </div>
+
+    <div class="module-card">
+        <img src="Capa/capa6.png" alt="Capa Inglês 6" class="course-cover" onerror="this.src='https://via.placeholder.com/400x200/212121/ffffff?text=Capa+6'">
+        <h2 class="module-title">Inglês 6</h2>
+        <p class="module-description">Fechamento do percurso até B1: revisão integrada de gramática, vocabulário e comunicação prática.</p>
+        <a href="Lessons/lesson6.html" class="module-button btn-6">Acessar Módulo</a>
+    </div>
+
+    <div class="module-card">
+        <img src="Capa/capa7.png" alt="Capa Inglês 7" class="course-cover" onerror="this.src='https://via.placeholder.com/400x200/26A69A/ffffff?text=Capa+7'">
+        <h2 class="module-title">Inglês 7</h2>
+        <p class="module-description">B1+ com foco em present perfect, comparativos avançados e condicionais iniciais.</p>
+        <a href="Lessons/lesson7.html" class="module-button btn-7">Acessar Módulo</a>
+    </div>
+
+    <div class="module-card">
+        <img src="Capa/capa8.png" alt="Capa Inglês 8" class="course-cover" onerror="this.src='https://via.placeholder.com/400x200/8E24AA/ffffff?text=Capa+8'">
+        <h2 class="module-title">Inglês 8</h2>
+        <p class="module-description">Transição para B2: dedução, voz passiva, reported speech e phrasal verbs.</p>
+                <a href="Lessons/lesson8.html" class="module-button btn-8">Acessar Módulo</a>
+    </div>
+
+    <div class="module-card">
+        <img src="Capa/capa9.png" alt="Capa Inglês 9" class="course-cover" onerror="this.src='https://via.placeholder.com/400x200/42A5F5/ffffff?text=Capa+9'">
+        <h2 class="module-title">Inglês 9</h2>
+        <p class="module-description">B2 em desenvolvimento com tempos narrativos, fluência discursiva e linguagem funcional.</p>
+                <a href="Lessons/lesson9.html" class="module-button btn-9">Acessar Módulo</a>
+    </div>
+
+    <div class="module-card">
+        <img src="Capa/capa10.png" alt="Capa Inglês 10" class="course-cover" onerror="this.src='https://via.placeholder.com/400x200/EC407A/ffffff?text=Capa+10'">
+        <h2 class="module-title">Inglês 10</h2>
+        <p class="module-description">B2 consolidado: third conditional, past modals e argumentação mais formal.</p>
+               <a href="Lessons/lesson10.html" class="module-button btn-10">Acessar Módulo</a>
+    </div>
+
+    <div class="module-card">
+        <img src="Capa/capa11.png" alt="Capa Inglês 11" class="course-cover" onerror="this.src='https://via.placeholder.com/400x200/FFA726/ffffff?text=Capa+11'">
+        <h2 class="module-title">Inglês 11</h2>
+        <p class="module-description">Entrada no C1: inversões, cleft sentences, hedging e estilo acadêmico inicial.</p>
+                <a href="Lessons/lesson11.html" class="module-button btn-11">Acessar Módulo</a>
+    </div>
+
+    <div class="module-card">
+        <img src="Capa/capa12.png" alt="Capa Inglês 12" class="course-cover" onerror="this.src='https://via.placeholder.com/400x200/78909C/ffffff?text=Capa+12'">
+        <h2 class="module-title">Inglês 12</h2>
+        <p class="module-description">C1 básico: integração final de gramática avançada, vocabulário e comunicação profissional.</p>
+                <a href="Lessons/lesson12.html" class="module-button btn-12">Acessar Módulo</a>
+    </div>
+
+</div>
+
+<div class="author-section">
+    <div class="author-buttons">
+        <a href="about/quemsoueu.html" class="teacher-button">
+            <i class="fas fa-chalkboard-teacher"></i> Sobre o Autor
+        </a>
+    </div>
+</div>
+
+<footer>
+    <div><strong>Lições de Inglês</strong></div>
+    <p>Gramática e Vocabulário | Criado por Alvaro Scorza</p>
+    <p>© 2026 Educational Hub</p>
+</footer>
+
+</div>
+
+<script>
+    // Efeito suave ao clicar nos botões
+    document.querySelectorAll('.module-button').forEach(button => {
+        button.addEventListener('click', () => {
+            button.style.transform = 'scale(0.95)';
+            setTimeout(() => button.style.transform = '', 150);
+        });
+    });
+</script>
+
+</body>
+</html>
