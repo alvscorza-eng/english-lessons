@@ -1,0 +1,359 @@
+{
+  "lesson_number": 6,
+  "topic": "Second Conditional",
+  "subtitle": "Hypothetical Present Situations",
+  "grammar": {
+    "grammar1": {
+      "title": "Second Conditional - Estrutura Básica",
+      "explanation": "Segunda condicional descreve situações hipotéticas no presente/futuro. Se... então estrutura: If + past tense → would + base verb.",
+      "formula": "If + past + would + base verb",
+      "examples": [
+        {"en": "If I won the lottery, I would travel around the world.", "pt": "Se eu ganhasse a loteria, viajaria ao redor do mundo."},
+        {"en": "If she studied harder, she would pass the exam.", "pt": "Se ela estudasse mais, passaria no exame."},
+        {"en": "If we had more time, we would help you.", "pt": "Se tivéssemos mais tempo, ajudaríamos você."}
+      ],
+      "quiz": [
+        {"q": "Qual tempo verbal na cláusula 'if' da 2ª condicional?", "options": ["present", "past", "would"], "answer": 1},
+        {"q": "Complete: 'If he ____ (have) a car, he would travel.'", "options": ["has", "had", "would have"], "answer": 1},
+        {"q": "O que 'would' expressa nesta estrutura?", "options": ["certeza", "hipótese irreal", "passado"], "answer": 1}
+      ]
+    },
+    "grammar2": {
+      "title": "Second Conditional com 'Were' para 'I'",
+      "explanation": "Com 'I', 'he', 'she', 'it' formal, podemos usar 'were' em vez de 'was' (were = mais formal/educado).",
+      "formula": "If + I/he/she/it + were + would + base verb",
+      "examples": [
+        {"en": "If I were you, I would accept the job.", "pt": "Se eu fosse você, aceitaria o trabalho."},
+        {"en": "If she were rich, she would help many people.", "pt": "Se ela fosse rica, ajudaria muitas pessoas."},
+        {"en": "If it were possible, I would do it.", "pt": "Se fosse possível, eu faria isso."}
+      ],
+      "quiz": [
+        {"q": "Em Second Conditional, 'I were' é?", "options": ["incorreto", "formal/correto", "muito arcaico"], "answer": 1},
+        {"q": "Complete: 'If I ____ (be) in your place, I would call.'", "options": ["am", "was", "were"], "answer": 2},
+        {"q": "Por que usamos 'were' em vez de 'was'?", "options": ["Não há razão", "É mais formal/hipotético", "É britânico"], "answer": 1}
+      ]
+    },
+    "grammar3": {
+      "title": "Negativa e Interrogativa - Second Conditional",
+      "explanation": "Negativa: If + didn't + base verb → wouldn't + base verb. Interrogativa: Would + subject + base verb if + past?",
+      "formula": "Negative: If + didn't + Would not | Question: Would + subj + base if",
+      "examples": [
+        {"en": "If I didn't have work, I would go out.", "pt": "Se eu não tivesse trabalho, sairia."},
+        {"en": "Would you help if I asked?", "pt": "Você ajudaria se eu pedisse?"},
+        {"en": "If she weren't busy, she would come.", "pt": "Se ela não estivesse ocupada, viria."}
+      ],
+      "quiz": [
+        {"q": "Negativa de 'If I had money'?", "options": ["If I hadn't money", "If I didn't have money", "If I not have money"], "answer": 1},
+        {"q": "Complete: 'If you ____ (not work) tomorrow?'", "options": ["don't work", "didn't work", "wouldn't work"], "answer": 1},
+        {"q": "Qual é a forma interrogativa?", "options": ["If would you...?", "Would you if...?", "You would if...?"], "answer": 1}
+      ]
+    },
+    "grammar4": {
+      "title": "Alternativas a 'Would' - Could, Might",
+      "explanation": "Em 2ª condicional, alternativas: could (capacidade), might (possibilidade), should (recomendação).",
+      "formula": "If + past → could/might/should + base verb",
+      "examples": [
+        {"en": "If she studied, she could pass the test.", "pt": "Se estudasse, poderia passar no teste."},
+        {"en": "If I had time, I might visit you.", "pt": "Se tivesse tempo, poderia visitá-lo."},
+        {"en": "If you were in trouble, you should call me.", "pt": "Se estivesse em apuros, deveria me ligar."}
+      ],
+      "quiz": [
+        {"q": "'Could' em 2ª condicional expressa?", "options": ["possibilidade", "capacidade", "obrigação"], "answer": 1},
+        {"q": "Complete: 'If I had a camera, I ____ (could/photograph) the sunset.'", "options": ["can photograph", "could photograph", "could be photograph"], "answer": 1},
+        {"q": "Qual auxiliar expressa possibilidade?", "options": ["would", "might", "could"], "answer": 1}
+      ]
+    },
+    "grammar5": {
+      "title": "Second Conditional em Contextos Reais",
+      "explanation": "Frequente em conversas sobre sonhos, desejos, conselhos: 'What would you do if...?' 'If I had...I would...'",
+      "formula": "Conversation: Q-what would you do if? A- If + past, would",
+      "examples": [
+        {"en": "What would you do if you lost your job?", "pt": "O que você faria se perdesse seu emprego?"},
+        {"en": "If I won a prize, I would buy a house.", "pt": "Se ganhasse um prêmio, compraria uma casa."},
+        {"en": "If you could travel anywhere, where would you go?", "pt": "Se pudesse viajar a qualquer lugar, aonde iria?"}
+      ],
+      "quiz": [
+        {"q": "Resista coerente a 'What would you do if it rained?'", "options": ["If it rained, I stayed home", "If it rained, I would stay home", "If it rain, I would stay"], "answer": 1},
+        {"q": "Complete pergunta: 'If you _____ rich, what would you buy?'", "options": ["are", "were", "would be"], "answer": 1},
+        {"q": "Como responder a 'If you could change something?'", "options": ["I could change...", "I would change...", "I change..."], "answer": 1}
+      ]
+    },
+    "grammar6": {
+      "title": "Diferença entre 1ª e 2ª Condicional",
+      "explanation": "1ª: possível no futuro (If it rains, I'll stay). 2ª: improvável/irreal agora (If it rained, I'd stay).",
+      "formula": "1st: real future | 2nd: unreal present/future",
+      "examples": [
+        {"en": "If he passes the exam, he will be happy. vs If he studied, he would pass.", "pt": "1º: real | 2º: improvável"},
+        {"en": "If it rains, we'll cancel. vs If there were a storm, we would cancel.", "pt": "Certeza vs hipótese"},
+        {"en": "If I save money, I can buy it. vs If I had money, I would buy it.", "pt": "Plano vs sonho"}
+      ],
+      "quiz": [
+        {"q": "Qual é 1ª condicional?", "options": ["If I had money", "If I have money", "If I would have"], "answer": 1},
+        {"q": "Complete para 2ª: 'If I ____ (be) a bird...'", "options": ["am", "was", "were"], "answer": 2},
+        {"q": "Qual diferencia possível de improvável?", "options": ["verbo", "tempo verbal", "contexto"], "answer": 1}
+      ]
+    }
+  },
+  "vocabulary": {
+    "vocab1": {
+      "subtitle": "Hypothetical Situations",
+      "words": [
+        ["imagine", "/ɪˈmædʒ.ɪn/", "imaginar"],
+        ["suppose", "/səˈpoʊz/", "suponha"],
+        ["pretend", "/prɪˈtend/", "fingir"],
+        ["hypothetical", "/ˌhaɪ.pəˈðet.ɪ.kəl/", "hipotético"],
+        ["unreal", "/ʌnˈriːl/", "irreal"],
+        ["likely", "/ˈlaɪk.li/", "provável"],
+        ["unlikely", "/ʌnˈlaɪk.li/", "improvável"],
+        ["scenario", "/səˈner.i.oʊ/", "cenário"],
+        ["possibility", "/ˌpɑː.səˈbɪl.ə.ti/", "possibilidade"],
+        ["outcome", "/ˈaʊt.kʌm/", "resultado"]
+      ],
+      "qa": [
+        {"q": "How do you say 'imaginar' in English?", "a": "You say: imagine."},
+        {"q": "What word means 'hipotético'?", "a": "You say: hypothetical."},
+        {"q": "How do you say 'improvável' in English?", "a": "You say: unlikely."},
+        {"q": "What word means 'cenário'?", "a": "You say: scenario."},
+        {"q": "How do you say 'possibilidade' in English?", "a": "You say: possibility."}
+      ]
+    },
+    "vocab2": {
+      "subtitle": "Dreams & Wishes Verbs",
+      "words": [
+        ["wish", "/wɪʃ/", "desejar"],
+        ["dream", "/driːm/", "sonhar"],
+        ["hope", "/hoʊp/", "esperar"],
+        ["desire", "/dɪˈzaɪər/", "desejar"],
+        ["crave", "/kreɪv/", "anseiar"],
+        ["long for", "/lɔŋ/", "saudades de"],
+        ["yearn", "/jɜːrn/", "suspirar"],
+        ["prefer", "/prɪˈfɜːr/", "preferir"],
+        ["would rather", "/ˈræð.ər/", "preferiria"],
+        ["aspire", "/əsˈpaɪər/", "aspirar"]
+      ],
+      "qa": [
+        {"q": "How do you say 'desejar' in English?", "a": "You say: wish."},
+        {"q": "What verb means 'sonhar'?", "a": "You say: dream."},
+        {"q": "How do you say 'esperar' in English?", "a": "You say: hope."},
+        {"q": "What phrase means 'preferiria'?", "a": "You say: would rather."},
+        {"q": "How do you say 'aspirar' in English?", "a": "You say: aspire."}
+      ]
+    },
+    "vocab3": {
+      "subtitle": "Conditions & Situations",
+      "words": [
+        ["if", "/ ɪf/", "se"],
+        ["unless", "/ʌnˈles/", "a menos que"],
+        ["provided", "/prəˈvaɪ.dɪd/", "com a condição que"],
+        ["in case", "/ɪn keɪs/", "no caso"],
+        ["assuming", "/əˈsuː.mɪŋ/", "supondo"],
+        ["given", "/ˈɡɪv.ən/", "considerando"],
+        ["were", "/wɜːr/", "fosse"],
+        ["should", "/ʃʊd/", "deveria"],
+        ["could", "/kʊd/", "poderia"],
+        ["might", "/maɪt/", "pode ser"]
+      ],
+      "qa": [
+        {"q": "How do you say 'se' in English?", "a": "You say: if."},
+        {"q": "What word means 'a menos que'?", "a": "You say: unless."},
+        {"q": "How do you say 'fosse' (formal) in English?", "a": "You say: were."},
+        {"q": "What word means 'no caso'?", "a": "You say: in case."},
+        {"q": "How do you say 'supondo' in English?", "a": "You say: assuming."}
+      ]
+    },
+    "vocab4": {
+      "subtitle": "Results & Outcomes",
+      "words": [
+        ["result", "/rɪˈzʌlt/", "resultado"],
+        ["consequence", "/ˈkɑːn.sə.kwens/", "consequência"],
+        ["effect", "/ɪˈfekt/", "efeito"],
+        {"en": "impact", "/ˈɪm.pækt/", "impacto"},
+        {"en": "repercussion", "/ˌrep.ərˈkʌʃ.ən/", "repercussão"},
+        {"en": "outcome", "/ˈaʊt.kʌm/", "resultado"},
+        {"en": "solution", "/səˈluː.ʃən/", "solução"},
+        {"en": "benefit", "/ˈben.ə.fɪt/", "benefício"},
+        {"en": "drawback", "/ˈdrɔː.bæk/", "desvantagem"},
+        {"en": "advantage", "/ədˈvæn.tɪdʒ/", "vantagem"}
+      ],
+      "qa": [
+        {"q": "How do you say 'resultado' in English?", "a": "You say: result."},
+        {"q": "What word means 'consequência'?", "a": "You say: consequence."},
+        {"q": "How do you say 'efeito' in English?", "a": "You say: effect."},
+        {"q": "What word means 'impacto'?", "a": "You say: impact."},
+        {"q": "How do you say 'vantagem' in English?", "a": "You say: advantage."}
+      ]
+    },
+    "vocab5": {
+      "subtitle": "Changes & Transformations",
+      "words": [
+        ["change", "/tʃeɪndʒ/", "mudança"],
+        ["transform", "/trænsˈfɔːrm/", "transformar"],
+        ["improve", "/ɪmˈpruːv/", "melhorar"],
+        ["develop", "/dɪˈvel.əp/", "desenvolver"],
+        ["progress", "/ˈprɑː.ɡres/", "progresso"],
+        ["convert", "/kənˈvɜːrt/", "converter"],
+        ["alter", "/ˈɔːl.tər/", "alterar"],
+        ["modify", "/ˈmɑː.də.faɪ/", "modificar"],
+        ["adjust", "/əˈdʒʌst/", "ajustar"],
+        ["revise", "/rɪˈvaɪz/", "revisar"]
+      ],
+      "qa": [
+        {"q": "How do you say 'mudança' in English?", "a": "You say: change."},
+        {"q": "What verb means 'transformar'?", "a": "You say: transform."},
+        {"q": "How do you say 'melhorar' in English?", "a": "You say: improve."},
+        {"q": "What verb means 'modificar'?", "a": "You say: modify."},
+        {"q": "How do you say 'ajustar' in English?", "a": "You say: adjust."}
+      ]
+    },
+    "vocab6": {
+      "subtitle": "Opinion & Decision Words",
+      "words": [
+        ["opinion", "/əˈpɪn.jən/", "opinião"],
+        ["believe", "/bɪˈliːv/", "acreditar"],
+        ["think", "/θɪŋk/", "pensar"],
+        ["consider", "/kənˈsɪd.ər/", "considerar"],
+        ["decide", "/dɪˈsaɪd/", "decidir"],
+        ["choose", "/tʃuːz/", "escolher"],
+        ["prefer", "/prɪˈfɜːr/", "preferir"],
+        ["suggest", "/səɡˈdʒest/", "sugerir"],
+        {"en": "recommend", "/ˌrek.əˈmend/", "recomendar"},
+        {"en": "advise", "/ədˈvaɪz/", "aconselhar"}
+      ],
+      "qa": [
+        {"q": "How do you say 'opinião' in English?", "a": "You say: opinion."},
+        {"q": "What verb means 'acreditar'?", "a": "You say: believe."},
+        {"q": "How do you say 'pensar' in English?", "a": "You say: think."},
+        {"q": "What verb means 'decidir'?", "a": "You say: decide."},
+        {"q": "How do you say 'preferir' in English?", "a": "You say: prefer."}
+      ]
+    }
+  },
+  "activities": {
+    "cloze": {
+      "instructions": "Complete as 20 frases com as formas corretas do Second Conditional.",
+      "wordbank": ["would travel", "would be", "would help", "would fail", "would buy", "would change", "would stay", "would go", "would accept", "would have", "would find", "would make", "would spend", "would enjoy", "would succeed", "would solve", "would happen", "would become", "would learn", "would deserve"],
+      "questions": [
+        {"pre": "If I won the lottery, I", "gap": "would travel", "post": "around the world."},
+        {"pre": "If she studied harder, she", "gap": "would pass", "post": "the exam."},
+        {"pre": "If we had more time, we", "gap": "would help", "post": "you."},
+        {"pre": "If he didn't have work, he", "gap": "would go", "post": "out."},
+        {"pre": "If she were rich, she", "gap": "would buy", "post": "a big house."},
+        {"pre": "If I were you, I", "gap": "would accept", "post": "the job."},
+        {"pre": "If it rained tomorrow, we", "gap": "would stay", "post": "home."},
+        {"pre": "If we had a car, we", "gap": "would travel", "post": "more often."},
+        {"pre": "If she weren't so busy, she", "gap": "would enjoy", "post": "the party."},
+        {"pre": "If I had time, I", "gap": "would learn", "post": "Italian."},
+        {"pre": "If they were here, they", "gap": "would be", "post": "happy."},
+        {"pre": "If you didn't have money worries, what", "gap": "would you be", "post": "now?"},
+        {"pre": "If I had a chance, I", "gap": "would find", "post": "a better job."},
+        {"pre": "If she made more effort, she", "gap": "would succeed", "post": "easily."},
+        {"pre": "If we had solved that problem, it", "gap": "would have", "post": "changed everything."},
+        {"pre": "If he worked here, he", "gap": "would make", "post": "more money."},
+        {"pre": "If time permitted, I", "gap": "would spend", "post": "more with family."},
+        {"pre": "If she changed her mind, she", "gap": "would become", "post": "a teacher."},
+        {"pre": "If we had resources, we", "gap": "would solve", "post": "this crisis."},
+        {"pre": "If you deserved it, you", "gap": "would get", "post": "the promotion."}
+      ]
+    },
+    "dictation": {
+      "instructions": "Ouça e transcreva as 20 frases em Second Conditional.",
+      "items": [
+        "If I won the lottery, I would buy a house.",
+        "If she studied more, she would pass her exams.",
+        "If we had time, we would help you.",
+        "If it rained tomorrow, we would cancel the picnic.",
+        "If I were you, I would accept that job offer.",
+        "If she weren't so busy, she would visit us.",
+        "If he had a car, he would travel more often.",
+        "If we had more money, we would go on vacation.",
+        "If she were an athlete, she would win medals.",
+        "If you studied hard, you would pass the test.",
+        "If I had time this weekend, I would fix the house.",
+        "If she collaborated with us, we would finish faster.",
+        "If he were smarter, he would understand the concept.",
+        "If we had transportation, we would go to the mall.",
+        "If she forgave him, she would be happier.",
+        "If I learned Spanish, I could travel to Mexico.",
+        "If we moved to the city, life would be easier.",
+        "If she were confident, she would give a speech.",
+        "If you worked harder, you would earn more money.",
+        "If I had superpowers, I would help everyone in need."
+      ]
+    },
+    "match": {
+      "instructions": "Conecte cada cláusula 'if' com seu resultado apropriado em Second Conditional.",
+      "pairs": [
+        {"a": "If I had a lot of money", "b": "I could travel the world"},
+        {"a": "If she studied harder", "b": "she would become a doctor"},
+        {"a": "If it rained tomorrow", "b": "we would stay home"},
+        {"a": "If he were in my place", "b": "he would do the same"},
+        {"a": "If we had more time", "b": "we could help you"},
+        {"a": "If I were rich", "b": "I would buy a mansion"},
+        {"a": "If she weren't so lazy", "b": "she would be successful"},
+        {"a": "If he had confidence", "b": "he would be happy"},
+        {"a": "If we moved to the city", "b": "life would be different"},
+        {"a": "If you were an artist", "b": "you would create beautiful things"},
+        {"a": "If he worked there", "b": "he would be wealthy"},
+        {"a": "If she spoke English", "b": "she could get a better job"},
+        {"a": "If I had a dream job", "b": "I would be satisfied"},
+        {"a": "If they had energy", "b": "they would exercise"},
+        {"a": "If you understood the lesson", "b": "you would answer correctly"},
+        {"a": "If she were younger", "b": "she would be more active"},
+        {"a": "If we saved money", "b": "we could buy a house"},
+        {"a": "If I were him", "b": "I would apologize"},
+        {"a": "If she had knowledge", "b": "she would teach others"},
+        {"a": "If you were more disciplined", "b": "you would achieve success"}
+      ]
+    },
+    "quiz": {
+      "instructions": "Responda as 20 perguntas sobre Second Conditional.",
+      "questions": [
+        {"q": "Qual tempo verbal vai na cláusula 'if' da 2ª condicional?", "options": ["a) Present", "b) Past", "c) Future"], "answer": "b"},
+        {"q": "Complete: 'If I ____ rich, I would buy a car.'", "options": ["a) am", "b) were", "c) will be"], "answer": "b"},
+        {"q": "O que 'would' expressa?", "options": ["a) Certeza", "b) Hipótese irreal", "c) Ação completa"], "answer": "b"},
+        {"q": "Qual é a forma completa?", "options": ["a) If + present + would", "b) If + past + would", "c) If + will + would"], "answer": "b"},
+        {"q": "Complete: 'If she studied, she ____.'", "options": ["a) will pass", "b) would pass", "c) passes"], "answer": "b"},
+        {"q": "Como fazer negação em 2ª condicional?", "options": ["a) If didn't have", "b) If not have", "c) If don't have"], "answer": "a"},
+        {"q": "Qual usa 'were' em vez de 'was'?", "options": ["a) All cases", "b) Com I, he, she, it formal", "c) Nunca"], "answer": "b"},
+        {"q": "Complete pergunta: 'What ____you do if...?'", "options": ["a) would", "b) will", "c) do"], "answer": "a"},
+        {"q": "Qual expressa improvável/irreal?", "options": ["a) If it rains, I'll stay", "b) If it rained, I'd stay", "c) If it rains, I stay"], "answer": "b"},
+        {"q": "Alternativa a 'would' para capacidade?", "options": ["a) might", "b) could", "c) should"], "answer": "b"},
+        {"q": "Complete: 'If he ____ (not work), he would sleep.'", "options": ["a) didn't work", "b) not worked", "c) wouldn't work"], "answer": "a"},
+        {"q": "Qual é mais provável: 1ª ou 2ª condicional?", "options": ["a) Ambas iguais", "b) 1ª é mais provável", "c) 2ª é mais provável"], "answer": "b"},
+        {"q": "Qual frase está CORRETA?", "options": ["a) If I would have money", "b) If I have money, I would buy", "c) If I had money, I would buy"], "answer": "c"},
+        {"q": "Complete: 'If there ____a solution, I would find it.'", "options": ["a) is", "b) were", "c) was"], "answer": "b"},
+        {"q": "Qual expressa desejo hipotético?", "options": ["a) If it rains tomorrow", "b) If I were a bird", "c) If you work hard"], "answer": "b"},
+        {"q": "Complete: '____you have a choice, what would you choose?'", "options": ["a) If", "b) Would", "c) Did"], "answer": "a"},
+        {"q": "Qual alternativa melhor Express possibilidade?", "options": ["a) would", "b) might", "c) should"], "answer": "b"},
+        {"q": "Como expressar 'poderia mas não vai'?", "options": ["a) If + would + would", "b) If + past + could", "c) If + present + might"], "answer": "b"},
+        {"q": "Qual frase usa 2ª condicional correctly?", "options": ["a) If I studied, I passes", "b) If I studied, I would pass", "c) If I study, I would pass"], "answer": "b"},
+        {"q": "Quando NÃO usamos Would?", "options": ["a) Nunca", "b) Com could/might/should", "c) Com negação"], "answer": "b"}
+      ]
+    },
+    "final_quiz": {
+      "instructions": "Responda as 20 perguntas finais sobre Second Conditional.",
+      "questions": [
+        {"q": "Diferencie 1ª e 2ª Condicional com exemplos.", "options": ["a) Sem diferença", "b) 1ª real; 2ª irreal", "c) 2ª é mais fácil"], "answer": "b"},
+        {"q": "Por que não usamos 'would' na cláusula 'if'?", "options": ["a) Usamos sempre", "b) Seria redundante", "c) Não é permitido"], "answer": "b"},
+        {"q": "Complete corretamente: 'If I ____ (be) you, I would call her.'", "options": ["a) am", "b) was", "c) were"], "answer": "c"},
+        {"q": "Qual tempo descreve condição hipotética pressente?", "options": ["a) 1ª condicional", "b) 2ª condicional", "c) 3ª condicional"], "answer": "b"},
+        {"q": "Como responder: 'What would you do if you won?'", "options": ["a) If I won, I stay", "b) If I won, I would stay", "c) I would stay if"], "answer": "b"},
+        {"q": "Qual expressão típica abre uma 2ª condicional?", "options": ["a) When", "b) If", "c) Unless"], "answer": "b"},
+        {"q": "Complete: 'Unless she changed her mind, ____.'", "options": ["a) she would stay", "b) she will stay", "c) she stays"], "answer": "a"},
+        {"q": "Qual palavra introduz alternativa a 'if'?", "options": ["a) Provided", "b) Unless", "c) Unless unless"], "answer": "a"},
+        {"q": "Complete: 'If you had completed your work, ____.'", "options": ["a) you would go", "b) you will go", "c) you go"], "answer": "a"},
+        {"q": "Qual frase exemplifica bem 2ª condicional?", "options": ["a) If you study, you pass", "b) If you studied, you would pass", "c) If you will study, you pass"], "answer": "b"},
+        {"q": "O que 'might' expressa na 2ª condicional?", "options": ["a) Certeza", "b) Possibilidade", "c) Obrigação"], "answer": "b"},
+        {"q": "Qual é a forma correta negativa inteira?", "options": ["a) If he didn't work, he would stay", "b) If he not worked, he would stay", "c) If he wouldn't work, he stay"], "answer": "a"},
+        {"q": "Por que usamos 'were' em vez de 'was'?", "options": ["a) É obrigatório", "b) É mais formal/hipotético", "c) Não há razão"], "answer": "b"},
+        {"q": "Complete corretamente: 'She would be happy if she ____.'", "options": ["a) will be here", "b) were here", "c) is here"], "answer": "b"},
+        {"q": "Qual expressa melhor 'se eu pudesse viajar'?", "options": ["a) If I could travel", "b) If I would travel", "c) If I travel"], "answer": "a"},
+        {"q": "Como você formula uma pergunta corretamente?", "options": ["a) What would you do if rains?", "b) If it rained, what would you do?", "c) Both are correct"], "answer": "b"},
+        {"q": "Qual auxiliar modifica capacidade na 2ª condicional?", "options": ["a) would", "b) could", "c) should"], "answer": "b"},
+        {"q": "Qual frase está CORRECAMENTE formada?", "options": ["a) If I would have time, I would help", "b) If I had time, I would help", "c) If I have time, I would help"], "answer": "b"},
+        {"q": "Complete: 'If there were peace, ____.'", "options": ["a) the world would be happy", "b) the world is happy", "c) the world will be happy"], "answer": "a"},
+        {"q": "Qual diferencia 'I would' de 'I could' na 2ª condicional?", "options": ["a) Nenhuma", "b) 'would' é geral; 'could' é capacidade", "c) 'could' é geral"], "answer": "b"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "lesson_number": 10,
+  "topic": "Inversion for Emphasis",
+  "subtitle": "Altered Word Order",
+  "grammar": {
+    "grammar1": {
+      "title": "Inversion Básica - Negação Inicial",
+      "explanation": "Invertemos sujeito e verbo após palavras negativas (Never, Hardly, Scarcely) para ênfase. Never have I seen = I have never seen (mais dramático).",
+      "formula": "Negative adverb + auxiliary + subject + main verb",
+      "examples": [
+        {"en": "Never have I been so angry.", "pt": "Nunca estive tão furioso."},
+        {"en": "Hardly had she finished when he arrived.", "pt": "Mal tinha terminado quando ele chegou."},
+        {"en": "Scarcely did I understand the problem.", "pt": "Mal compreendi o problema."}
+      ],
+      "quiz": [
+        {"q": "Qual palavra negativa provoca inversion?", "options": ["never", "hardly", "a e b"], "answer": 2},
+        {"q": "Estrutura: 'Never ____ I seen that.'", "options": ["have", "do", "be"], "answer": 0},
+        {"q": "Inversion expressa?", "options": ["negação", "ênfase", "interrogação"], "answer": 1}
+      ]
+    },
+    "grammar2": {
+      "title": "Inversion com Locução Adverbial",
+      "explanation": "Frases que começam com locução (At no point, Only after, Not until) também invertem. Not until midnight did he arrive.",
+      "formula": "Adverbial phrase + auxiliary + subject + main verb",
+      "examples": [
+        {"en": "Only after hours of work did we finish.", "pt": "Só após horas de trabalho terminamos."},
+        {"en": "At no point did anyone complain.", "pt": "Em nenhum momento alguém reclamou."},
+        {"en": "Not until recently have I understood.", "pt": "Só recentemente compreendi."}
+      ],
+      "quiz": [
+        {"q": "Complete: 'Only when _____ (arrive) did I realize.'", "options": ["I", "I arrive", "I arrived"], "answer": 0},
+        {"q": "Qual frase está correct?", "options": ["Not until midnight he arrived", "Not until midnight did he arrive", "Not until midnight he did arrive"], "answer": 1},
+        {"q": "Que tipo de locução causa inversion?", "options": ["Positiva", "Negativa/restritiva", "Temporal"], "answer": 1}
+      ]
+    },
+    "grammar3": {
+      "title": "Inversion com Comparações",
+      "explanation": "Comparações com 'So', 'Neither', 'Nor' também invertem. So did I = I did too. Neither have they = They haven't either.",
+      "formula": "So/Neither/Nor + auxiliary + subject",
+      "examples": [
+        {"en": "She passed the test. So did I.", "pt": "Ela passou na prova. Eu também."},
+        {"en": "I don't like it. Neither do they.", "pt": "Não gosto. Eles também não."},
+        {"en": "She loves chocolate. Nor could I resist.", "pt": "Ela ama chocolate. Nem eu resisti."}
+      ],
+      "quiz": [
+        {"q": "Complete: 'Jennifer can swim. _____ can Mark.'", "options": ["So", "Neither", "Nor"], "answer": 0},
+        {"q": "Negação: 'I haven't been. _____ have they.'", "options": ["So", "Neither", "Nor"], "answer": 1},
+        {"q": "Qual estrutura: 'So did __'?", "options": ["I", "me", "mine"], "answer": 0}
+      ]
+    },
+    "grammar4": {
+      "title": "Inversion em Condições",
+      "explanation": "Em condições (especialmente 3ª condicional), podemos omitir 'if' e inverter. Had I known = If I had known.",
+      "formula": "Had/Should + subject + PP (without if)",
+      "examples": [
+        {"en": "Had I known, I would have gone.", "pt": "Se tivesse sabido, teria ido."},
+        {"en": "Should you see him, tell him I care.", "pt": "Se você o ver, diga que me importo."},
+        {"en": "Were I you, I would agree.", "pt": "Se eu fosse você, concordaria."}
+      ],
+      "quiz": [
+        {"q": "Complete: 'Had she ____ (know), she would have called.'", "options": ["known", "know", "knew"], "answer": 0},
+        {"q": "Qual frase é inversion condicional?", "options": ["If I had known", "Had I known", "Ambas"], "answer": 2},
+        {"q": "Should expressa?", "options": ["obrigação", "condição", "possibilidade"], "answer": 1}
+      ]
+    },
+    "grammar5": {
+      "title": "Inversion após Expressões de Lugar/Posição",
+      "explanation": "Em narrativa, podemos inverter após locução de lugar para ênfase: Up the stairs ran the children.",
+      "formula": "Prepositional phrase (place) + verb + subject",
+      "examples": [
+        {"en": "Up the stairs ran the children.", "pt": "Subir as escadas corriam as crianças."},
+        {"en": "Around the corner came a black car.", "pt": "Pela esquina apareceu um carro preto."},
+        {"en": "In the window sat an old cat.", "pt": "Pela janela sentava um gato velho."}
+      ],
+      "quiz": [
+        {"q": "Que tipo de locução causa inversion de lugar?", "options": ["Tempo", "Lugar", "Modo"], "answer": 1},
+        {"q": "Complete: 'Down the mountain _____ (run) the skiers.'", "options": ["ran", "runs", "running"], "answer": 0},
+        {"q": "Qual estrutura: 'Around the corner _____ a car.'?", "options": ["came", "a car came", "a car comes"], "answer": 0}
+      ]
+    },
+    "grammar6": {
+      "title": "Inversion em Perguntas (Interrogativa Básica)",
+      "explanation": "Em perguntas normais, temos inversion: Do you agree? Is it true? Where have you been? (Invertest fundamental em English).",
+      "formula": "Auxiliary + subject + main verb / Question word + auxiliary + subject",
+      "examples": [
+        {"en": "Do you understand the question?", "pt": "Você entende a pergunta?"},
+        {"en": "Where have you been all day?", "pt": "Onde você esteve o dia todo?"},
+        {"en": "Will they come tomorrow?", "pt": "Eles virão amanhã?"}
+      ],
+      "quiz": [
+        {"q": "Complete pergunta: '____ you ready?'", "options": ["You are", "Are you", "Are"], "answer": 1},
+        {"q": "Qual ordem em perguntas?", "options": ["Subject + aux", "Aux + subject", "Aux + subject"], "answer": 2},
+        {"q": "Complete: 'Where ____ she ____ (go)?'", "options": ["has/gone", "she/has gone", "does/go"], "answer": 0}
+      ]
+    }
+  },
+  "vocabulary": {
+    "vocab1": {
+      "subtitle": "Negative Adverbs & Expressions",
+      "words": [
+        ["never", "/ˈnev.ər/", "nunca"],
+        ["hardly", "/ˈhɑːrd.li/", "mal"],
+        ["scarcely", "/ˈsker.sli/", "dificilmente"],
+        ["at no point", "/æt noʊ pɔɪnt/", "em nenhum momento"],
+        ["not once", "/nɑːt wʌns/", "nem uma vez"],
+        ["hardly ever", "/ˈhɑːrd.li ˈev.ər/", "quase nunca"],
+        ["rarely", "/ˈrer.li/", "raramente"],
+        {"en": "seldom", "/ˈsel.dəm/", "raramente"},
+        {"en": "no sooner", "/noʊ ˈsuː.nər/", "mal"},
+        {"en": "only after", "/ˈoʊn.li ˈæf.tər/", "só depois"}
+      ],
+      "qa": [
+        {"q": "How do you say 'nunca' in English?", "a": "You say: never."},
+        {"q": "What adverb means 'mal'?", "a": "You say: hardly."},
+        {"q": "How do you say 'dificilmente' in English?", "a": "You say: scarcely."},
+        {"q": "What expression means 'em nenhum momento'?", "a": "You say: at no point."},
+        {"q": "How do you say 'nem uma vez' in English?", "a": "You say: not once."}
+      ]
+    },
+    "vocab2": {
+      "subtitle": "Comparison & Agreement Words",
+      "words": [
+        ["so", "/soʊ/", "também"],
+        ["neither", "/ˈniː.ðər/", "nem"],
+        ["nor", "/nɔːr/", "nem"],
+        ["too", "/tuː/", "também"],
+        ["either", "/ˈiː.ðər/", "também não"],
+        ["likewise", "/ˈlaɪk.waɪz/", "igualmente"],
+        ["similarly", "/ˈsɪm.ə.ler.li/", "similarmente"],
+        {"en": "the same", "/ðə seɪm/", "o mesmo"},
+        {"en": "just as", "/dʒʌst æz/", "uma vez como"},
+        {"en": "as well", "/æz wel/", "também"}
+      ],
+      "qa": [
+        {"q": "How do you say 'também' (positivo) in English?", "a": "You say: so."},
+        {"q": "What word means 'nem' (negativo)?", "a": "You say: neither."},
+        {"q": "How do you say 'também não' in English?", "a": "You say: either."},
+        {"q": "What word means 'igualmente'?", "a": "You say: likewise."},
+        {"q": "How do you say 'similarmente' in English?", "a": "You say: similarly."}
+      ]
+    },
+    "vocab3": {
+      "subtitle": "Conditional & Emphasis Words",
+      "words": [
+        ["had", "/hæd/", "tivesse"],
+        ["should", "/ʃʊd/", "se"],
+        ["were", "/wɜːr/", "fosse"],
+        ["if only", "/ɪf ˈoʊn.li/", "se ao menos"],
+        ["only if", "/ˈoʊn.li ɪf/", "só se"],
+        ["not until", "/nɑːt ʌnˈtɪl/", "só até"],
+        ["only then", "/ˈoʊn.li ðen/", "só então"],
+        {"en": "only so", "/ˈoʊn.li soʊ/", "só assim"},
+        {"en": "no sooner", "/noʊ ˈsuː.nər/", "mal"},
+        {"en": "hardly", "/ˈhɑːrd.li/", "mal"}
+      ],
+      "qa": [
+        {"q": "How do you say 'tivesse' (had) in English?", "a": "You say: had."},
+        {"q": "What word means 'se ao menos'?", "a": "You say: if only."},
+        {"q": "How do you say 'só se' in English?", "a": "You say: only if."},
+        {"q": "What phrase means 'só até'?", "a": "You say: not until."},
+        {"q": "How do you say 'só então' in English?", "a": "You say: only then."}
+      ]
+    },
+    "vocab4": {
+      "subtitle": "Place & Narrative Expressions",
+      "words": [
+        ["up", "/ʌp/", "para cima"],
+        ["down", "/daʊn/", "para baixo"],
+        ["around", "/əˈraʊnd/", "ao redor"],
+        ["through", "/θruː/", "através"],
+        ["along", "/əˈlɔːŋ/", "ao longo"],
+        ["beneath", "/bɪˈniːθ/", "debaixo"],
+        ["overhead", "/ˌoʊ.vərˈhed/", "acima"],
+        {"en": "beyond", "/bɪˈjɑːnd/", "além"},
+        {"en": "inside", "/ɪnˈsaɪd/", "dentro"},
+        {"en": "outside", "/ˌaʊtˈsaɪd/", "fora"}
+      ],
+      "qa": [
+        {"q": "How do you say 'para cima' in English?", "a": "You say: up."},
+        {"q": "What word means 'para baixo'?", "a": "You say: down."},
+        {"q": "How do you say 'ao redor' in English?", "a": "You say: around."},
+        {"q": "What word means 'através'?", "a": "You say: through."},
+        {"q": "How do you say 'debaixo' in English?", "a": "You say: beneath."}
+      ]
+    },
+    "vocab5": {
+      "subtitle": "Emphasis & Drama",
+      "words": [
+        ["remarkable", "/rɪˈmɑːr.kə.bəl/", "notável"],
+        ["striking", "/ˈstraɪ.kɪŋ/", "impressionante"],
+        ["vivid", "/ˈvɪv.ɪd/", "vívido"],
+        {"en": "dramatic", "/drəˈmæt.ɪk/", "dramático"},
+        {"en": "emphatic", "/emˈfæt.ɪk/", "enfático"},
+        {"en": "powerful", "/ˈpaʊ.ər.fəl/", "poderoso"},
+        {"en": "compelling", "/kəmˈpel.ɪŋ/", "convincente"},
+        {"en": "unforgettable", "/ʌnfərˈɡet.ə.bəl/", "inesquecível"},
+        {"en": "eye-catching", "/ˈaɪ ˌkætʃ.ɪŋ/", "vistoso"},
+        {"en": "breathtaking", "/ˈbreθ.teɪ.kɪŋ/", "de tirar o fôlego"}
+      ],
+      "qa": [
+        {"q": "How do you say 'notável' in English?", "a": "You say: remarkable."},
+        {"q": "What word means 'impressionante'?", "a": "You say: striking."},
+        {"q": "How do you say 'vívido' in English?", "a": "You say: vivid."},
+        {"q": "What word means 'dramático'?", "a": "You say: dramatic."},
+        {"q": "How do you say 'poderoso' in English?", "a": "You say: powerful."}
+      ]
+    },
+    "vocab6": {
+      "subtitle": "Question & Answer Patterns",
+      "words": [
+        ["do", "/duː/", "faz"],
+        ["does", "/dʌz/", "faz"],
+        ["did", "/dɪd/", "fez"],
+        {"en": "have", "/hæv/", "tem"},
+        {"en": "has", "/hæz/", "tem"},
+        {"en": "will", "/wɪl/", "vai"},
+        {"en": "can", "/kæn/", "pode"},
+        {"en": "are", "/ɑːr/", "é/está"},
+        {"en": "is", "/ɪz/", "é"},
+        {"en": "where", "/wer/", "onde"}
+      ],
+      "qa": [
+        {"q": "How do you say 'faz' in question form?", "a": "You say: do/does."},
+        {"q": "What auxiliary means 'fez'?", "a": "You say: did."},
+        {"q": "How do you say 'tem' in question?", "a": "You say: have/has."},
+        {"q": "What modal means 'pode'?", "a": "You say: can."},
+        {"q": "How do you say 'onde' in question?", "a": "You say: where."}
+      ]
+    }
+  },
+  "activities": {
+    "cloze": {
+      "instructions": "Complete as 20 frases com inversão apropriada.",
+      "wordbank": ["Never have I", "Hardly had she", "Only after hours", "At no point", "So did I", "Neither have they", "Had I known", "Should you see", "Were I you", "Around the corner", "Up the stairs", "In the window", "Do you", "Can he", "Will they", "Has anyone", "Are you", "Where have you", "What did he", "Not until midnight"],
+      "questions": [
+        {"pre": "", "gap": "Never have I", "post": "witnessed such a scene."},
+        {"pre": "", "gap": "Hardly had she", "post": "finished when he called."},
+        {"pre": "", "gap": "Only after hours", "post": "did we complete the work."},
+        {"pre": "", "gap": "At no point", "post": "did anyone doubt him."},
+        {"pre": "She loves pizza.", "gap": "So did I", "post": "when I visited Italy."},
+        {"pre": "I don't like vegetables.", "gap": "Neither have they", "post": "eaten them willingly."},
+        {"pre": "", "gap": "Had I known", "post": "the truth, I would have stayed."},
+        {"pre": "", "gap": "Should you see", "post": "him, tell him I care."},
+        {"pre": "", "gap": "Were I you", "post": "I would accept the offer."},
+        {"pre": "", "gap": "Around the corner", "post": "came a black car."},
+        {"pre": "", "gap": "Up the stairs", "post": "ran the children loudly."},
+        {"pre": "", "gap": "In the window", "post": "sat an old cat watching."},
+        {"pre": "", "gap": "Do you", "post": "understand what I mean?"},
+        {"pre": "", "gap": "Can he", "post": "really perform that trick?"},
+        {"pre": "", "gap": "Will they", "post": "arrive on time tomorrow?"},
+        {"pre": "", "gap": "Has anyone", "post": "seen my keys anywhere?"},
+        {"pre": "", "gap": "Are you", "post": "ready for the exam?"},
+        {"pre": "", "gap": "Where have you", "post": "been all this time?"},
+        {"pre": "", "gap": "What did he", "post": "tell you yesterday?"},
+        {"pre": "", "gap": "Not until midnight", "post": "did the party finally end."}
+      ]
+    },
+    "dictation": {
+      "instructions": "Ouça e transcreva as 20 frases com inversão.",
+      "items": [
+        "Never have I witnessed such a remarkable scene.",
+        "Hardly had she finished her work when he called her.",
+        "Only after many hours did we finally complete the project.",
+        "At no point did anyone doubt his ability to succeed.",
+        "She loves Italian food. So do I.",
+        "I don't like spicy food. Neither do they.",
+        "Had I known the dangers, I would have stayed home.",
+        "Should you meet him, tell him I care.",
+        "Were I in your position, I would accept immediately.",
+        "Around the corner came a beautiful red sports car.",
+        "Up the stairs ran the children making noise.",
+        "In the window sat an old cat peacefully watching.",
+        "Do you understand what I'm trying to say?",
+        "Can he really perform that difficult magic trick?",
+        "Will they definitely arrive on time tomorrow?",
+        "Has anyone seen my wallet anywhere around?",
+        "Are you completely ready for the difficult exam?",
+        "Where have you been all day without calling?",
+        "What did he tell you about his plans?",
+        "Not until midnight did the music finally stop."
+      ]
+    },
+    "match": {
+      "instructions": "Conecte cada frase normal com sua forma invertida.",
+      "pairs": [
+        {"a": "I have never seen it", "b": "Never have I seen it"},
+        {"a": "She had hardly spoken when", "b": "Hardly had she spoken when"},
+        {"a": "We understood only after hours", "b": "Only after hours did we understand"},
+        {"a": "No one doubted his skills", "b": "At no point did anyone doubt"},
+        {"a": "I passed. So did she.", "b": "She passed. So did I."},
+        {"a": "They don't agree. Neither do we.", "b": "We don't agree. Neither do they."},
+        {"a": "If I had known", "b": "Had I known"},
+        {"a": "If you should see him", "b": "Should you see him"},
+        {"a": "If I were you", "b": "Were I you"},
+        {"a": "A car came around corner", "b": "Around the corner came a car"},
+        {"a": "Children ran up stairs", "b": "Up the stairs ran children"},
+        {"a": "A cat sat in window", "b": "In the window sat a cat"},
+        {"a": "You understand the problem", "b": "Do you understand the problem?"},
+        {"a": "He can perform the trick", "b": "Can he perform the trick?"},
+        {"a": "They will arrive tomorrow", "b": "Will they arrive tomorrow?"},
+        {"a": "Anyone has seen it", "b": "Has anyone seen it?"},
+        {"a": "You are ready now", "b": "Are you ready now?"},
+        {"a": "You have been away", "b": "Where have you been?"},
+        {"a": "He told her yesterday", "b": "What did he tell her yesterday?"},
+        {"a": "The party ended at midnight", "b": "Not until midnight did the party end"}
+      ]
+    },
+    "quiz": {
+      "instructions": "Responda as 20 perguntas sobre inversion.",
+      "questions": [
+        {"q": "Qual palavra negativa causa inversão?", "options": ["a) often", "b) never", "c) always"], "answer": "b"},
+        {"q": "Complete: 'Never ____ I seen that!'", "options": ["a) have", "b) do", "c) be"], "answer": "a"},
+        {"q": "Inversão expressa?", "options": ["a) interrogação normal", "b) ênfase/drama", "c) negação"], "answer": "b"},
+        {"q": "Complete: 'Only when _____ I understand.'", "options": ["a) he tells", "b) did he tell", "c) tells he"], "answer": "b"},
+        {"q": "Qual frase está CORRETA?", "options": ["a) Hardly she had started", "b) Hardly had she started", "c) She hardly had started"], "answer": "b"},
+        {"q": "So = também; resposta positiva a 'I passed'?", "options": ["a) So did I", "b) I did too", "c) Ambas"], "answer": "c"},
+        {"q": "Neither/Nor em qual contexto?", "options": ["a) Positivo", "b) Negativo", "c) Interrogativo"], "answer": "b"},
+        {"q": "Complete: 'She doesn't like it. Neither _____ I.'", "options": ["a) do", "b) did", "c) have"], "answer": "a"},
+        {"q": "Condicional: 'Had I known'?", "options": ["a) 1ª condicional", "b) 2ª condicional", "c) 3ª condicional"], "answer": "c"},
+        {"q": "Complete: 'Were I you, I _____ (accept).'", "options": ["a) accept", "b) would accept", "c) accepted"], "answer": "b"},
+        {"q": "Inversion de lugar: 'Up stairs _____ children.'", "options": ["a) ran", "b) run", "c) the"], "answer": "a"},
+        {"q": "Qual está correto?", "options": ["a) Around corner came car", "b) Around the corner came a car", "c) Came around corner a car"], "answer": "b"},
+        {"q": "Pergunta normal: 'You are ready?'", "options": ["a) Correto", "b) You are ready", "c) Are you ready"], "answer": "c"},
+        {"q": "Complete: '____ you been waiting long?'", "options": ["a) You have", "b) Have", "c) Do"], "answer": "b"},
+        {"q": "Qual NÃO causa inversion?", "options": ["a) Never", "b) Always", "c) Hardly"], "answer": "b"},
+        {"q": "Complete: 'Scarcely _____ we left when it rained.'", "options": ["a) did", "b) had", "c) have"], "answer": "b"},
+        {"q": "Qual frase enfatiza corretamente?", "options": ["a) Not until midnight he left", "b) Not until midnight did he leave", "c) Not until midnight he did leave"], "answer": "b"},
+        {"q": "Should em condicional significa?", "options": ["a) obrigação", "b) condição hipotética", "c) capacidade"], "answer": "b"},
+        {"q": "Qual é verdadeiro sobre inversão?", "options": ["a) Apenas em perguntas", "b) Apenas negações", "c) Múltiplos contextos"], "answer": "c"},
+        {"q": "Complete dramaticamente: 'Only then _____ we (understand).'", "options": ["a) we understood", "b) did we understand", "c) understood we"], "answer": "b"}
+      ]
+    },
+    "final_quiz": {
+      "instructions": "Responda as 20 perguntas finais sobre inversion.",
+      "questions": [
+        {"q": "Por que usamos inversion para ênfase?", "options": ["a) Obrigatório", "b) Efeito dramático", "c) Sem razão"], "answer": "b"},
+        {"q": "Qual estrutura negativa correta: Never have I", "options": ["a) been", "b) go", "c) am"], "answer": "a"},
+        {"q": "Diferença: 'I have never' vs 'Never have I'?", "options": ["a) Sem diferença", "b) 2ª é mais dramática", "c) 1ª é mais forte"], "answer": "b"},
+        {"q": "Complete fully: 'Hardly _____ (finish) when...'", "options": ["a) he finishes", "b) had he finished", "c) he had finished"], "answer": "b"},
+        {"q": "So/Neither + inversão em qual tipo de frase?", "options": ["a) Perguntas", "b) Concordância/discordância", "c) Comandos"], "answer": "b"},
+        {"q": "Condicional com 'Were' sem 'If':", "options": ["a) Não possível", "b) Possível com inversion", "c) Apenas formal"], "answer": "b"},
+        {"q": "Complete conditional: 'Should you ____, call me.'", "options": ["a) see him", "b) se him", "c) be seeing him"], "answer": "a"},
+        {"q": "Narrativa: 'Around corner _____ car.'", "options": ["a) came a", "b) a came", "c) coming a"], "answer": "a"},
+        {"q": "Qual não é tipo de inversion?", "options": ["a) Negativa enfática", "b) Condicional", "c) Declarativa normal"], "answer": "c"},
+        {"q": "Quando usamos 'Not until' inversão?", "options": ["a) Nunca", "b) Para ênfase de tempo", "c) Raramente"], "answer": "b"},
+        {"q": "Qual é forma correta de pergunta?", "options": ["a) You are ready", "b) Ready you are", "c) Are you ready"], "answer": "c"},
+        {"q": "Complete pergunta: '____ where have you been?'", "options": ["a) Do", "b) Tell me", "c) You know"], "answer": "b"},
+        {"q": "Inversion após 'Only if' ou 'Only when'?", "options": ["a) Não", "b) Sim", "c) Às vezes"], "answer": "b"},
+        {"q": "Qual melhor expressa ênfase dramática?", "options": ["a) I never saw it", "b) Never have I seen it", "c) Sem diferença"], "answer": "b"},
+        {"q": "Qual estrutura depois de locução negativa?", "options": ["a) sujeito + verbo", "b) auxiliar + sujeito", "c) verbo + auxiliar"], "answer": "b"},
+        {"q": "Complete: 'Scarcely _____ he _____ (arrive) when...'", "options": ["a) had/arrived", "b) did/arrive", "c) has/arrived"], "answer": "a"},
+        {"q": "Qual contexto frequente de inversion?", "options": ["a) Casual", "b) Formal/narrativa/drama", "c) Infantil"], "answer": "b"},
+        {"q": "Complete perfeito: 'At no point _____ anyone _____ (object).'", "options": ["a) did/objected", "b) have/objected", "c) did/object"], "answer": "c"},
+        {"q": "Qual diferencia 'Do you agree?' vs 'Agree you?'", "options": ["a) Sem diferença", "b) 1ª normal; 2ª é inversion", "c) Ambas possíveis"], "answer": "b"},
+        {"q": "Quando inversion é NECESSÁRIA?", "options": ["a) Perguntas", "b) Negações enfáticas", "c) Ambas"], "answer": "a"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "lesson_number": 5,
+  "topic": "Present Perfect vs Simple Past",
+  "subtitle": "Experience & Completed Actions",
+  "grammar": {
+    "grammar1": {
+      "title": "Present Perfect - Estrutura Básica",
+      "explanation": "Present Perfect conecta passado com presente. Usamos have/has + past participle. Indica ação iniciada no passado com resultado no presente.",
+      "formula": "have/has + past participle",
+      "examples": [
+        {"en": "She has lived in London for 5 years.", "pt": "Ela mora em Londres por 5 anos."},
+        {"en": "I have worked here since 2020.", "pt": "Trabalho aqui desde 2020."},
+        {"en": "They have visited Paris three times.", "pt": "Eles visitaram Paris três vezes."}
+      ],
+      "quiz": [
+        {"q": "Como se forma o Present Perfect?", "options": ["have + verb", "have + past participle", "has + verb"], "answer": 1},
+        {"q": "Complete: 'She ____ (live) in this city for 10 years.'", "options": ["lives", "has lived", "lived"], "answer": 1},
+        {"q": "Qual auxiliar usa com 'he/she/it'?", "options": ["have", "has", "had"], "answer": 1}
+      ]
+    },
+    "grammar2": {
+      "title": "Present Perfect - For vs Since",
+      "explanation": "'For' indica duração (5 years). 'Since' indica ponto de início (2020, last Monday). Ambos conectam passado ao presente.",
+      "formula": "Present Perfect + for/since + time",
+      "examples": [
+        {"en": "I have worked here for three years.", "pt": "Trabalho aqui por três anos."},
+        {"en": "She has been a doctor since 2015.", "pt": "Ela é médica desde 2015."},
+        {"en": "They have known each other for ages.", "pt": "Eles se conhecem há séculos."}
+      ],
+      "quiz": [
+        {"q": "Complete com 'for' ou 'since': 'I have lived here ____ 10 years.'", "options": ["for", "since", "during"], "answer": 0},
+        {"q": "O que 'since' indica?", "options": ["Duração", "Ponto de início", "Frequência"], "answer": 1},
+        {"q": "Complete: 'She has worked _____ Monday.'", "options": ["for", "since", "during"], "answer": 1}
+      ]
+    },
+    "grammar3": {
+      "title": "Simple Past - Ações Completas",
+      "explanation": "Simple Past descreve ações completamente finalizadas em tempo específico. Indica quando algo aconteceu e está terminado.",
+      "formula": "Subject + past verb + time (yesterday, last year, in 2020)",
+      "examples": [
+        {"en": "I visited Paris last summer.", "pt": "Visitei Paris no verão passado."},
+        {"en": "She worked at that company for 3 years.", "pt": "Ela trabalhou naquela empresa por 3 anos."},
+        {"en": "They moved to a new house in 2021.", "pt": "Eles se mudaram para uma casa nova em 2021."}
+      ],
+      "quiz": [
+        {"q": "Quando usamos Simple Past?", "options": ["Ações que começam no passado", "Ações completamente finalizadas", "Ações habituais"], "answer": 1},
+        {"q": "Complete: 'I ____ (visit) Rome last year.'", "options": ["visit", "have visited", "visited"], "answer": 2},
+        {"q": "Qual palavra temporal se usa com Simple Past?", "options": ["since", "for", "last week"], "answer": 2}
+      ]
+    },
+    "grammar4": {
+      "title": "Present Perfect vs Simple Past - Diferenças Principais",
+      "explanation": "PP conecta passado e presente sem tempo específico. SP refere momento passado específico. PP = 'é relevante agora'; SP = 'terminou no passado'.",
+      "formula": "PP: sem quando | SP: com quando específico",
+      "examples": [
+        {"en": "I have lost my keys (they're lost now). vs I lost my keys yesterday (no longer relevant).", "pt": "Perdi minha chave. (agora relevante) vs Perdi ontem (não mais relevante)."},
+        {"en": "She has broken her leg (still healing). vs She broke her leg in 2015.", "pt": "Ela quebrou a perna. vs Ela quebrou em 2015."},
+        {"en": "Have you eaten? vs Did you eat last night?", "pt": "Você comeu? vs Você comeu ontem?"}
+      ],
+      "quiz": [
+        {"q": "Qual melhor completa: 'I ____ lost my phone'?", "options": ["have", "did", "was"], "answer": 0},
+        {"q": "Complete: '____  you ever been to Brazil?'", "options": ["Did", "Have", "Do"], "answer": 1},
+        {"q": "Qual frase está correta?", "options": ["I have lost it yesterday", "I lost it yesterday", "I have lost it since yesterday"], "answer": 1}
+      ]
+    },
+    "grammar5": {
+      "title": "Never, Ever, Already, Just, Yet - Com Present Perfect",
+      "explanation": "Estes advérbios frequentemente acompanham Present Perfect: 'ever' (alguma vez), 'never' (nunca), 'already' (já), 'just' (agora), 'yet' (ainda).",
+      "formula": "have + ever/never + PP | have + just/already + PP",
+      "examples": [
+        {"en": "I have never been to Australia.", "pt": "Nunca estive na Austrália."},
+        {"en": "She has just arrived home.", "pt": "Ela acaba de chegar em casa."},
+        {"en": "Have you completed the project yet?", "pt": "Você já completou o projeto?"}
+      ],
+      "quiz": [
+        {"q": "Complete: 'I have ____ seen that movie.'", "options": ["never", "ever", "already"], "answer": 0},
+        {"q": "Qual advérbio significa 'agora'?", "options": ["yet", "just", "already"], "answer": 1},
+        {"q": "Complete: 'Have you finished ____?'", "options": ["never", "yet", "already"], "answer": 1}
+      ]
+    },
+    "grammar6": {
+      "title": "Present Perfect - Experiências & Realizações",
+      "explanation": "Usamos PP para descrever experiências de vida ou realizações: 'How many languages have you learned?' 'I have achieved my goal.'",
+      "formula": "have/has + achieved/learned/experienced + object",
+      "examples": [
+        {"en": "I have traveled to 15 countries.", "pt": "Viajei para 15 países."},
+        {"en": "She has achieved her dream of becoming a doctor.", "pt": "Ela conquistou seu sonho de ser médica."},
+        {"en": "They have learned three languages.", "pt": "Eles aprenderam três idiomas."}
+      ],
+      "quiz": [
+        {"q": "Qual frase melhor usa PP?", "options": ["What did you do in life?", "What have you done in your life?", "What you done?"], "answer": 1},
+        {"q": "Complete: 'I ____ (travel) to Brazil three times.'", "options": ["traveled", "have traveled", "am traveling"], "answer": 1},
+        {"q": "PP exprime melhor:", "options": ["Ações pontuais", "Experiências de vida", "Hábitos"], "answer": 1}
+      ]
+    }
+  },
+  "vocabulary": {
+    "vocab1": {
+      "subtitle": "Past Participles - Regular Verbs",
+      "words": [
+        ["worked", "/wɜːrkt/", "trabalhou"],
+        ["lived", "/lɪvd/", "viveu"],
+        ["learned", "/ˈlɜːrnd/", "aprendeu"],
+        ["traveled", "/ˈtræv.əld/", "viajou"],
+        ["studied", "/ˈstʌd.id/", "estudou"],
+        ["played", "/pleɪd/", "jogou"],
+        ["watched", "/wɒtʃt/", "assistiu"],
+        ["visited", "/ˈvɪz.ɪ.tɪd/", "visitou"],
+        ["finished", "/ˈfɪn.ɪʃt/", "terminou"],
+        ["started", "/ˈstɑːr.tɪd/", "começou"]
+      ],
+      "qa": [
+        {"q": "What's the past participle of 'work'?", "a": "You say: worked."},
+        {"q": "How do you say 'viveu' in English?", "a": "You say: lived."},
+        {"q": "What's the past participle of 'learn'?", "a": "You say: learned."},
+        {"q": "How do you say 'viajou' in English?", "a": "You say: traveled."},
+        {"q": "What's the past participle of 'study'?", "a": "You say: studied."}
+      ]
+    },
+    "vocab2": {
+      "subtitle": "Past Participles - Irregular Verbs",
+      "words": [
+        ["been", "/biːn/", "sido/estado"],
+        ["gone", "/ɡɔːn/", "ido"],
+        ["seen", "/siːn/", "visto"],
+        ["eaten", "/ˈiː.tən/", "comido"],
+        ["taken", "/ˈteɪ.kən/", "levado"],
+        ["given", "/ˈɡɪv.ən/", "dado"],
+        ["broken", "/ˈbroʊ.kən/", "quebrado"],
+        ["written", "/ˈrɪt.ən/", "escrito"],
+        ["known", "/noʊn/", "conhecido"],
+        ["done", "/dʌn/", "feito"]
+      ],
+      "qa": [
+        {"q": "What's the past participle of 'be'?", "a": "You say: been."},
+        {"q": "How do you say 'comido' in English?", "a": "You say: eaten."},
+        {"q": "What's the past participle of 'take'?", "a": "You say: taken."},
+        {"q": "How do you say 'escrito' in English?", "a": "You say: written."},
+        {"q": "What's the past participle of 'know'?", "a": "You say: known."}
+      ]
+    },
+    "vocab3": {
+      "subtitle": "Time Expressions - Present Perfect",
+      "words": [
+        ["for years", "/fɔːr jɪrz/", "por anos"],
+        ["since 2020", "/sɪns/", "desde 2020"],
+        ["never", "/ˈnev.ər/", "nunca"],
+        ["ever", "/ˈev.ər/", "alguma vez"],
+        ["just", "/dʒʌst/", "agora"],
+        ["already", "/ɔːlˈred.i/", "já"],
+        ["yet", "/jet/", "ainda"],
+        ["recently", "/ˈriː.sənt.li/", "recentemente"],
+        ["lately", "/ˈleɪt.li/", "ultimamente"],
+        ["so far", "/soʊ fɑːr/", "até agora"]
+      ],
+      "qa": [
+        {"q": "How do you say 'nunca' em Present Perfect?", "a": "You say: never."},
+        {"q": "What word means 'alguma vez'?", "a": "You say: ever."},
+        {"q": "How do you say 'já' in English?", "a": "You say: already."},
+        {"q": "What word means 'ainda não'?", "a": "You say: yet."},
+        {"q": "How do you say 'recentemente' in English?", "a": "You say: recently."}
+      ]
+    },
+    "vocab4": {
+      "subtitle": "Time Expressions - Simple Past",
+      "words": [
+        ["yesterday", "/ˈjes.tər.deɪ/", "ontem"],
+        ["last week", "/læst wiːk/", "semana passada"],
+        ["last month", "/læst mʌnθ/", "mês passado"],
+        ["last year", "/læst jɪr/", "ano passado"],
+        ["in 2020", "/ɪn/", "em 2020"],
+        ["ago", "/əˈɡoʊ/", "faz/atrás"],
+        ["then", "/ðen/", "então"],
+        ["during", "/ˈdʊr.ɪŋ/", "durante"],
+        ["while", "/waɪl/", "enquanto"],
+        ["when", "/wen/", "quando"]
+      ],
+      "qa": [
+        {"q": "How do you say 'ontem' in English?", "a": "You say: yesterday."},
+        {"q": "What word means 'faz'?", "a": "You say: ago."},
+        {"q": "How do you say 'semana passada' in English?", "a": "You say: last week."},
+        {"q": "What word means 'durante'?", "a": "You say: during."},
+        {"q": "How do you say 'enquanto' in English?", "a": "You say: while."}
+      ]
+    },
+    "vocab5": {
+      "subtitle": "Experiential Verbs",
+      "words": [
+        ["been to", "/biːn tə/", "visitado"],
+        ["traveled", "/ˈtræv.əld/", "viajado"],
+        ["experienced", "/ɪkˈspɪə.ri.ənst/", "experimentou"],
+        ["achieved", "/əˈtʃiːvd/", "conquistou"],
+        ["learned", "/ˈlɜːrnd/", "aprendeu"],
+        ["discovered", "/dɪsˈkʌv.ərd/", "descobriu"],
+        ["accomplished", "/əˈkɑːm.plɪʃt/", "realizou"],
+        ["overcome", "/ˌoʊ.vərˈkʌm/", "superou"],
+        ["succeeded", "/səkˈsiː.dɪd/", "conseguiu"],
+        ["attempted", "/əˈtɛm.ptɪd/", "tentou"]
+      ],
+      "qa": [
+        {"q": "How do you say 'visitado' in English?", "a": "You say: been to."},
+        {"q": "What verb means 'conquistou'?", "a": "You say: achieved."},
+        {"q": "How do you say 'descobriu' in English?", "a": "You say: discovered."},
+        {"q": "What verb means 'realizou'?", "a": "You say: accomplished."},
+        {"q": "How do you say 'tentou' in English?", "a": "You say: attempted."}
+      ]
+    },
+    "vocab6": {
+      "subtitle": "Differences & Transitions",
+      "words": [
+        ["contrast", "/ˈkɑːn.træst/", "contraste"],
+        ["however", "/haʊˈev.ər/", "entretanto"],
+        ["instead", "/ɪnˈsted/", "em vez disso"],
+        ["although", "/ɔːlˈðoʊ/", "embora"],
+        ["meanwhile", "/ˈmiːn.waɪl/", "enquanto isso"],
+        ["whereas", "/ˈwer.æz/", "enquanto que"],
+        ["previously", "/ˈpriː.vi.ə.sli/", "anteriormente"],
+        ["subsequently", "/ˈsʌb.sɪ.kwənt.li/", "posteriormente"],
+        ["initially", "/ɪˈnɪʃ.ə.li/", "inicialmente"],
+        ["eventually", "/ɪˈven.tʃu.ə.li/", "eventualmente"]
+      ],
+      "qa": [
+        {"q": "How do you say 'entretanto' in English?", "a": "You say: however."},
+        {"q": "What word means 'em vez disso'?", "a": "You say: instead."},
+        {"q": "How do you say 'embora' in English?", "a": "You say: although."},
+        {"q": "What word means 'anteriormente'?", "a": "You say: previously."},
+        {"q": "How do you say 'eventualmente' in English?", "a": "You say: eventually."}
+      ]
+    }
+  },
+  "activities": {
+    "cloze": {
+      "instructions": "Complete as 20 frases usando Present Perfect (have/has + past participle).",
+      "wordbank": ["have worked", "has been", "have traveled", "has achieved", "have learned", "has visited", "have lived", "has broken", "have seen", "has studied", "have written", "has given", "have experienced", "has eaten", "have gone", "has taken", "have known", "has forgotten", "have completed", "has started"],
+      "questions": [
+        {"pre": "I", "gap": "have worked", "post": "here for five years."},
+        {"pre": "She", "gap": "has been", "post": "a doctor since 2015."},
+        {"pre": "They", "gap": "have traveled", "post": "to 20 countries."},
+        {"pre": "He", "gap": "has achieved", "post": "his dream."},
+        {"pre": "We", "gap": "have learned", "post": "English for three months."},
+        {"pre": "She", "gap": "has visited", "post": "Paris twice."},
+        {"pre": "My family", "gap": "have lived", "post": "in this house since 2010."},
+        {"pre": "He", "gap": "has broken", "post": "his arm."},
+        {"pre": "I", "gap": "have seen", "post": "that movie."},
+        {"pre": "She", "gap": "has studied", "post": "Japanese for two years."},
+        {"pre": "They", "gap": "have written", "post": "a new book."},
+        {"pre": "He", "gap": "has given", "post": "his decision."},
+        {"pre": "We", "gap": "have experienced", "post": "great success."},
+        {"pre": "She", "gap": "has eaten", "post": "Italian food before."},
+        {"pre": "They", "gap": "have gone", "post": "to the beach."},
+        {"pre": "He", "gap": "has taken", "post": "the exam."},
+        {"pre": "I", "gap": "have known", "post": "her for 10 years."},
+        {"pre": "She", "gap": "has forgotten", "post": "her password."},
+        {"pre": "We", "gap": "have completed", "post": "our project."},
+        {"pre": "He", "gap": "has started", "post": "his new job."}
+      ]
+    },
+    "dictation": {
+      "instructions": "Ouça e transcreva as 20 frases sobre Present Perfect vs Simple Past.",
+      "items": [
+        "I have worked here for five years.",
+        "She worked there for two years and then left.",
+        "Have you ever been to Brazil?",
+        "I went to Brazil last summer.",
+        "He has just finished his homework.",
+        "She finished her homework yesterday.",
+        "We have lived in this city since 2015.",
+        "They lived in New York for many years.",
+        "I have never seen that movie.",
+        "I saw that movie last weekend.",
+        "Has she already eaten dinner?",
+        "Yes, she ate dinner an hour ago.",
+        "You have achieved your goals.",
+        "You achieved your goals last year.",
+        "They have learned English recently.",
+        "They learned English many years ago.",
+        "I have visited Paris three times.",
+        "I visited Paris in 2018.",
+        "She has written several books.",
+        "She wrote her first book in 2010."
+      ]
+    },
+    "match": {
+      "instructions": "Conecte cada frase com Present Perfect com sua equivalência em Simple Past.",
+      "pairs": [
+        {"a": "I have worked here for years", "b": "I worked here years ago and left"},
+        {"a": "She has just arrived", "b": "She arrived five minutes ago"},
+        {"a": "We have lived here since 2010", "b": "We lived here in 2010"},
+        {"a": "He has never been to Japan", "b": "He was not in Japan"},
+        {"a": "They have completed the project", "b": "They finished the project yesterday"},
+        {"a": "I have lost my keys", "b": "I lost my keys last week"},
+        {"a": "She has learned French", "b": "She studied French in school"},
+        {"a": "We have traveled widely", "b": "We visited many places"},
+        {"a": "He has already left", "b": "He left two hours ago"},
+        {"a": "They have seen this film", "b": "They watched this movie last night"},
+        {"a": "I have known her for years", "b": "I met her in 2015"},
+        {"a": "She has achieved success", "b": "She won the award last year"},
+        {"a": "We have experienced hardship", "b": "We faced difficulties before"},
+        {"a": "He has always been helpful", "b": "He helped us yesterday"},
+        {"a": "I have recently started yoga", "b": "I began yoga last month"},
+        {"a": "They have lived together since marriage", "b": "They got married in 2012"},
+        {"a": "She has written many articles", "b": "She published articles for years"},
+        {"a": "We have yet to see the results", "b": "We waited for the results"},
+        {"a": "He has forgotten the password", "b": "He forgot it yesterday"},
+        {"a": "I have studied this topic", "b": "I learned it in class"}
+      ]
+    },
+    "quiz": {
+      "instructions": "Responda as 20 perguntas sobre Present Perfect vs Simple Past.",
+      "questions": [
+        {"q": "Qual tempo verbal você usa para ações completas com tempo específico?", "options": ["a) Present Perfect", "b) Simple Past", "c) Present Continuous"], "answer": "b"},
+        {"q": "Complete: 'I ____ lived here for 5 years.'", "options": ["a) have", "b) had", "c) am"], "answer": "a"},
+        {"q": "Qual frase está CORRETA?", "options": ["a) I have seen it yesterday", "b) I saw it yesterday", "c) I have saw it"], "answer": "b"},
+        {"q": "O que 'since' indica com Present Perfect?", "options": ["a) Duração", "b) Ponto de início", "c) Frequência"], "answer": "b"},
+        {"q": "Complete: 'She ____ (work) here since 2020.'", "options": ["a) worked", "b) has worked", "c) is working"], "answer": "b"},
+        {"q": "Qual palavra se usa com Simple Past?", "options": ["a) for", "b) since", "c) ago"], "answer": "c"},
+        {"q": "O que diferencia 'I have eaten' de 'I ate'?", "options": ["a) Nada", "b) Tempo de relevância", "c) Número de pessoas"], "answer": "b"},
+        {"q": "Complete: '______ you ever been to Spain?'", "options": ["a) Do", "b) Did", "c) Have"], "answer": "c"},
+        {"q": "Qual advérbio frequentemente acompanha Present Perfect?", "options": ["a) yesterday", "b) just", "c) last week"], "answer": "b"},
+        {"q": "Complete: 'He _____ (finish) his work yesterday.'", "options": ["a) has finished", "b) finished", "c) finishes"], "answer": "b"},
+        {"q": "Qual frase usa corretamente Simple Past?", "options": ["a) I have gone to Brazil last year", "b) I went to Brazil last year", "c) I has gone to Brazil"], "answer": "b"},
+        {"q": "Complete: 'We ____ (live) here for ten years.'", "options": ["a) lived", "b) have lived", "c) are living"], "answer": "b"},
+        {"q": "O que significa 'yet' em Present Perfect?", "options": ["a) Já", "b) Nunca", "c) Ainda não"], "answer": "c"},
+        {"q": "Complete: 'I _____ (never/see) that before.'", "options": ["a) never saw", "b) have never seen", "c) never have seen"], "answer": "b"},
+        {"q": "Qual frase está INCORRETA?", "options": ["a) She has worked here for years", "b) She works here since 2020", "c) She has worked here since 2020"], "answer": "b"},
+        {"q": "Complete: '_____ you finished your homework?'", "options": ["a) Did", "b) Have", "c) Do"], "answer": "b"},
+        {"q": "Quando usamos 'for' com Present Perfect?", "options": ["a) Para ponto de início", "b) Para duração", "c) Para frequência"], "answer": "b"},
+        {"q": "Complete: 'He has _____ to Japan three times.'", "options": ["a) go", "b) went", "c) gone"], "answer": "c"},
+        {"q": "Qual palavra indica 'ainda não' ou 'até agora'?", "options": ["a) already", "b) just", "c) yet"], "answer": "c"},
+        {"q": "Complete: 'The movie has ____ (start) already.'", "options": ["a) started", "b) start", "c) starts"], "answer": "a"}
+      ]
+    },
+    "final_quiz": {
+      "instructions": "Responda as 20 perguntas finais sobre Present Perfect e Simple Past.",
+      "questions": [
+        {"q": "Diferencie: 'I have lived here for 10 years' vs 'I lived here for 10 years'.", "options": ["a) Sem diferença", "b) 1º é passado-presente; 2º é totalmente passado", "c) 2º é mais antigo"], "answer": "b"},
+        {"q": "Qual frase expressa melhor uma experiência de vida?", "options": ["a) I worked in 5 countries", "b) I have worked in 5 countries", "c) I was working"], "answer": "b"},
+        {"q": "Complete corretamente: 'She _____ born in 1990 and _____ lived here since 2010.'", "options": ["a) was/has", "b) has been/lived", "c) is/has"], "answer": "a"},
+        {"q": "O que 'just' significa em Present Perfect?", "options": ["a) Longamente", "b) Agora mesmo", "c) Nunca"], "answer": "b"},
+        {"q": "Qual frase está CORRETA?", "options": ["a) Have you saw the movie?", "b) Did you saw the movie?", "c) Have you seen the movie?"], "answer": "c"},
+        {"q": "Complete: 'I have been waiting _____ half an hour.'", "options": ["a) since", "b) for", "c) during"], "answer": "b"},
+        {"q": "Como você pergunta sobre ação completa pontuada?", "options": ["a) Have you done it?", "b) Did you do it yesterday?", "c) Have you been doing it?"], "answer": "b"},
+        {"q": "Qual palavra melhor conecta um evento passado com presente?", "options": ["a) yesterday", "b) for", "c) ago"], "answer": "b"},
+        {"q": "Complete corretamente: 'He has ____ his work but hasn't _____ the deadline yet.'", "options": ["a) finished/met", "b) finish/met", "c) finished/meet"], "answer": "a"},
+        {"q": "Quando 'never' se usa?", "options": ["a) Com Simple Past", "b) Com Present Perfect", "c) Ambos"], "answer": "b"},
+        {"q": "Qual expressão temporal vai com Simple Past?", "options": ["a) for 5 years", "b) since Monday", "c) last Monday"], "answer": "c"},
+        {"q": "Complete: 'I _____ known her _____ we met in 2015.'", "options": ["a) have/since", "b) had/when", "c) have/for"], "answer": "a"},
+        {"q": "Qual a regra para 'never' em Present Perfect?", "options": ["a) Have never + verb", "b) Never have + past participle", "c) Have + never + past participle"], "answer": "c"},
+        {"q": "Complete: 'We _____ to Paris in 2018 and we _____ there many times since.'", "options": ["a) went/were", "b) went/have been", "c) have gone/were"], "answer": "b"},
+        {"q": "Qual frase expressa ação recentemente completa?", "options": ["a) I worked here", "b) I have just finished", "c) I did not finish"], "answer": "b"},
+        {"q": "Complete: 'She _____ the project _____ two weeks _____ it started.'", "options": ["a) finished/before/since", "b) has finished/in/since", "c) finished/after/ago"], "answer": "c"},
+        {"q": "Qual é a estrutura correta de Present Perfect negativo?", "options": ["a) have not + verb", "b) have not + past participle", "c) not have + past participle"], "answer": "b"},
+        {"q": "Complete: '_____ she completed her degree _____ last year?'", "options": ["a) Has/since", "b) Did/ago", "c) Has/ago"], "answer": "c"},
+        {"q": "Como você pergunta sobre duração até agora?", "options": ["a) How long have you worked here?", "b) How long did you work here?", "c) How often do you work?"], "answer": "a"},
+        {"q": "Qual frase melhor expressa contraste PP vs SP?", "options": ["a) They have lived there and have left", "b) They have lived there; they left last month", "c) They lived there and lived there again"], "answer": "b"}
+      ]
+    }
+  }
+}

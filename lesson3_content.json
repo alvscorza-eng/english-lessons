@@ -1,0 +1,359 @@
+{
+  "lesson_number": 3,
+  "topic": "Simple Present (he/she/it)",
+  "subtitle": "Jobs & Workplaces",
+  "grammar": {
+    "grammar1": {
+      "title": "Simple Present - Third Person Singular",
+      "explanation": "Para he, she e it, adicionamos 's' ou 'es' ao verbo. Usamos para ações habituais, fatos e rotinas.",
+      "formula": "Subject (he/she/it) + Verb + s/es + Object",
+      "examples": [
+        {"en": "She works in a hospital.", "pt": "Ela trabalha em um hospital."},
+        {"en": "He teaches English at school.", "pt": "Ele ensina inglês na escola."},
+        {"en": "It produces excellent results.", "pt": "Produz excelentes resultados."}
+      ],
+      "quiz": [
+        {"q": "Qual é a forma correta para 'he work'?", "options": ["he works", "he work", "he working"], "answer": 0},
+        {"q": "Complete: She ____ (teach) at university.", "options": ["teacch", "teaches", "teach"], "answer": 1},
+        {"q": "O que diferencia 'I work' de 'he works'?", "options": ["Nada", "O 's' no final", "O tempo verbal"], "answer": 1}
+      ]
+    },
+    "grammar2": {
+      "title": "Simple Present Negativo - Third Person",
+      "explanation": "Para negar, usamos 'doesn't' + verbo na forma básica. Não usamos 's' após doesn't.",
+      "formula": "Subject (he/she/it) + doesn't + base verb + Object",
+      "examples": [
+        {"en": "He doesn't live in New York.", "pt": "Ele não mora em Nova York."},
+        {"en": "She doesn't like coffee.", "pt": "Ela não gosta de café."},
+        {"en": "It doesn't open on Sundays.", "pt": "Não abre aos domingos."}
+      ],
+      "quiz": [
+        {"q": "Complete: He doesn't ____ (speak) French.", "options": ["speaks", "speak", "speaking"], "answer": 1},
+        {"q": "Qual frase está correta?", "options": ["He doesn't works here", "He doesn't work here", "He doesn't worked"], "answer": 1},
+        {"q": "Por que não usamos 's' após 'doesn't'?", "options": ["Não há razão", "doesn't já marca a conjugação", "O verbo é irregular"], "answer": 1}
+      ]
+    },
+    "grammar3": {
+      "title": "Simple Present Interrogativo - Third Person",
+      "explanation": "Para perguntar na terceira pessoa, invertemos 'does' + sujeito + verbo base. A resposta mantém 'does/doesn't'.",
+      "formula": "Does + Subject (he/she/it) + base verb + Object?",
+      "examples": [
+        {"en": "Does she work on weekends? Yes, she does.", "pt": "Ela trabalha nos fins de semana? Sim, ela trabalha."},
+        {"en": "Does he speak Spanish? No, he doesn't.", "pt": "Ele fala espanhol? Não, ele não fala."},
+        {"en": "Does it come with a warranty? Yes, it does.", "pt": "Vem com garantia? Sim, vem."}
+      ],
+      "quiz": [
+        {"q": "Qual pergunta está correta?", "options": ["Does she works here?", "Does she work here?", "Do she work here?"], "answer": 1},
+        {"q": "Complete a resposta: 'Does he like pizza?' '_____'", "options": ["Yes, he like", "Yes, he does", "Yes, he works"], "answer": 1},
+        {"q": "Quando não usamos 's' no simple present?", "options": ["Nunca", "Sempre", "Após 'does' em perguntas negativas"], "answer": 2}
+      ]
+    },
+    "grammar4": {
+      "title": "Adjetivos Descrevendo Pessoas no Trabalho",
+      "explanation": "Usamos adjetivos para descrever características de profissionais: able, creative, organized, experienced, reliable.",
+      "formula": "Subject + is/isn't + adjective (no trabalho)",
+      "examples": [
+        {"en": "She is very organized in her work.", "pt": "Ela é muito organizada em seu trabalho."},
+        {"en": "He is an experienced manager.", "pt": "Ele é um gerente experiente."},
+        {"en": "They are creative professionals.", "pt": "Eles são profissionais criativos."}
+      ],
+      "quiz": [
+        {"q": "Qual adjetivo descreve alguém confiável?", "options": ["organized", "reliable", "creative"], "answer": 1},
+        {"q": "Complete: She is ____ (independent / dependente)", "options": ["independent", "dependently", "depends"], "answer": 0},
+        {"q": "Verdadeiro ou Falso: 'creative' é um adjetivo profissional", "options": ["Falso", "Verdadeiro", "Às vezes"], "answer": 1}
+      ]
+    },
+    "grammar5": {
+      "title": "Verbos Relacionados a Trabalho",
+      "explanation": "Common work verbs: work, teach, manage, design, develop, sell, create, help, organize, communicate.",
+      "formula": "Subject (he/she/it) + work verb + object",
+      "examples": [
+        {"en": "He manages a team of developers.", "pt": "Ele gerencia uma equipe de desenvolvedores."},
+        {"en": "She designs beautiful websites.", "pt": "Ela projeta sites bonitos."},
+        {"en": "They develop new products.", "pt": "Eles desenvolvem novos produtos."}
+      ],
+      "quiz": [
+        {"q": "Qual verbo significa 'gerenciar'?", "options": ["teach", "manage", "create"], "answer": 1},
+        {"q": "Complete: He ____ (design) software applications.", "options": ["designs", "design", "designes"], "answer": 0},
+        {"q": "Qual frase está gramaticalmente correta?", "options": ["She sells car", "She sell cars", "She sells cars"], "answer": 2}
+      ]
+    },
+    "grammar6": {
+      "title": "Conectando Profissões com Responsabilidades",
+      "explanation": "Expressões comuns: 'responsible for', 'in charge of', 'works with', 'deals with' conectam profissions com suas funções.",
+      "formula": "Subject (he/she/it) + verb pattern + responsibility",
+      "examples": [
+        {"en": "He is responsible for sales.", "pt": "Ele é responsável pelas vendas."},
+        {"en": "She works with international clients.", "pt": "Ela trabalha com clientes internacionais."},
+        {"en": "It deals with customer services.", "pt": "Lida com serviços ao cliente."}
+      ],
+      "quiz": [
+        {"q": "Complete: 'He is ____ for HR management.'", "options": ["in charge of", "responsible for", "work with"], "answer": 1},
+        {"q": "Qual expressão significa 'lida com'?", "options": ["in charge of", "works with", "deals with"], "answer": 2},
+        {"q": "Qual frase está correta?", "options": ["She is works with", "She is in charge of", "She responsible for"], "answer": 1}
+      ]
+    }
+  },
+  "vocabulary": {
+    "vocab1": {
+      "subtitle": "Jobs & Professions - Part 1",
+      "words": [
+        ["engineer", "/ˌen.dʒɪˈnɪr/", "engenheiro(a)"],
+        ["doctor", "/ˈdɒk.tər/", "médico(a)"],
+        ["teacher", "/ˈtiː.tʃər/", "professor(a)"],
+        ["nurse", "/nɜːrs/", "enfermeiro(a)"],
+        ["lawyer", "/ˈlɔː.jər/", "advogado(a)"],
+        ["architect", "/ˈɑːr.kɪ.tekt/", "arquiteto(a)"],
+        ["accountant", "/əˈkaʊn.tənt/", "contador(a)"],
+        ["manager", "/ˈmæn.ɪ.dʒər/", "gerente"],
+        ["developer", "/dɪˈvel.ə.pər/", "desenvolvedor(a)"],
+        ["designer", "/dɪˈzaɪ.nər/", "designer"]
+      ],
+      "qa": [
+        {"q": "How do you say 'médico' in English?", "a": "You say: doctor."},
+        {"q": "How do you say 'professor' in English?", "a": "You say: teacher."},
+        {"q": "How do you say 'advogado' in English?", "a": "You say: lawyer."},
+        {"q": "What do we call someone who designs buildings?", "a": "You say: architect."},
+        {"q": "How do you say 'desenvolvedor' in English?", "a": "You say: developer."}
+      ]
+    },
+    "vocab2": {
+      "subtitle": "Jobs & Professions - Part 2",
+      "words": [
+        ["chef", "/ʃef/", "chef de cozinha"],
+        ["pilot", "/ˈpaɪ.lət/", "piloto"],
+        ["musician", "/mjuːˈzɪʃ.ən/", "músico(a)"],
+        ["photographer", "/fəˈtɒɡ.rə.fər/", "fotógrafo(a)"],
+        ["journalist", "/ˈdʒɜː.nə.lɪst/", "jornalista"],
+        ["programmer", "/ˈprəʊ.ɡræm.ər/", "programador(a)"],
+        ["consultant", "/kənˈsʌl.tənt/", "consultor(a)"],
+        ["electrician", "/ɪˌlek.ˈtrɪʃ.ən/", "eletricista"],
+        ["plumber", "/ˈplʌm.ər/", "encanador"],
+        ["hairdresser", "/ˈheər.dres.ər/", "cabeleireiro(a)"]
+      ],
+      "qa": [
+        {"q": "How do you say 'piloto' in English?", "a": "You say: pilot."},
+        {"q": "How do you say 'músico' in English?", "a": "You say: musician."},
+        {"q": "What do we call someone who works with electricity?", "a": "You say: electrician."},
+        {"q": "How do you say 'encanador' in English?", "a": "You say: plumber."},
+        {"q": "How do you say 'jornalista' in English?", "a": "You say: journalist."}
+      ]
+    },
+    "vocab3": {
+      "subtitle": "Workplace - Environments",
+      "words": [
+        ["office", "/ˈɒf.ɪs/", "escritório"],
+        ["factory", "/ˈfæk.tər.i/", "fábrica"],
+        ["hospital", "/ˈhɒs.pɪ.təl/", "hospital"],
+        ["school", "/skuːl/", "escola"],
+        ["restaurant", "/ˈres.tɪ.rɒnt/", "restaurante"],
+        ["shop", "/ʃɒp/", "loja"],
+        ["bank", "/bæŋk/", "banco"],
+        ["studio", "/ˈstjuː.di.əʊ/", "estúdio"],
+        ["laboratory", "/ləˈbɒr.ə.tər.i/", "laboratório"],
+        ["warehouse", "/ˈweər.haʊs/", "armazém"]
+      ],
+      "qa": [
+        {"q": "How do you say 'fábrica' in English?", "a": "You say: factory."},
+        {"q": "How do you say 'hospital' in English?", "a": "You say: hospital."},
+        {"q": "Where do artists usually work?", "a": "You say: studio."},
+        {"q": "How do you say 'laboratório' in English?", "a": "You say: laboratory."},
+        {"q": "What's the English word for 'armazém'?", "a": "You say: warehouse."}
+      ]
+    },
+    "vocab4": {
+      "subtitle": "Work Actions & Responsibilities",
+      "words": [
+        ["task", "/tɑːsk/", "tarefa"],
+        ["deadline", "/ˈded.laɪn/", "prazo"],
+        ["meeting", "/ˈmiː.tɪŋ/", "reunião"],
+        ["report", "/rɪˈpɔːrt/", "relatório"],
+        ["project", "/ˈprɒdʒ.ekt/", "projeto"],
+        ["goal", "/ɡəʊl/", "objetivo"],
+        ["budget", "/ˈbʌdʒ.ɪt/", "orçamento"],
+        ["schedule", "/ˈsked.juːl/", "cronograma"],
+        ["responsibility", "/rɪˌspɒn.səˈbɪl.ɪ.ti/", "responsabilidade"],
+        ["experience", "/ɪkˈspɪər.i.əns/", "experiência"]
+      ],
+      "qa": [
+        {"q": "How do you say 'prazo' in English?", "a": "You say: deadline."},
+        {"q": "How do you say 'reunião' in English?", "a": "You say: meeting."},
+        {"q": "What do we call a plan for a work?", "a": "You say: project."},
+        {"q": "How do you say 'budget' em português?", "a": "You say: orçamento."},
+        {"q": "What word means the work you need to do?", "a": "You say: task."}
+      ]
+    },
+    "vocab5": {
+      "subtitle": "Work Skills & Qualities",
+      "words": [
+        ["skill", "/skɪl/", "habilidade"],
+        ["organized", "/ˈɔːr.ɡən.aɪzd/", "organizado(a)"],
+        ["creative", "/kriːˈeɪ.tɪv/", "criativo(a)"],
+        ["reliable", "/rɪˈlaɪ.ə.bəl/", "confiável"],
+        ["efficient", "/ɪˈfɪʃ.ənt/", "eficiente"],
+        ["communicative", "/kəˈmjuː.nɪ.kə.tɪv/", "comunicativo(a)"],
+        ["experienced", "/ɪkˈspɪər.i.ənst/", "experiente"],
+        ["professional", "/prəˈfeʃ.ən.əl/", "profissional"],
+        ["competent", "/ˈkɒm.pɪ.tənt/", "competente"],
+        ["punctual", "/ˈpʌŋk.tʃu.əl/", "pontual"]
+      ],
+      "qa": [
+        {"q": "How do you say 'criativo' in English?", "a": "You say: creative."},
+        {"q": "What word means 'punctual'?", "a": "You say: pontual (in Portuguese)."},
+        {"q": "How do you say 'habilidade' in English?", "a": "You say: skill."},
+        {"q": "What's the English word for someone very organized?", "a": "You say: organized."},
+        {"q": "How do you say 'profissional' in English?", "a": "You say: professional."}
+      ]
+    },
+    "vocab6": {
+      "subtitle": "Workplace Communication",
+      "words": [
+        ["email", "/ˈiː.meɪl/", "e-mail"],
+        ["call", "/kɔːl/", "ligação/chamada"],
+        ["presentation", "/ˌprez.ənˈteɪ.ʃən/", "apresentação"],
+        ["feedback", "/ˈfiːd.bæk/", "feedback"],
+        ["collaborate", "/kəˈlæb.ə.reɪt/", "colaborar"],
+        ["discuss", "/dɪˈskʌs/", "discutir"],
+        ["update", "/ʌpˈdeɪt/", "atualização"],
+        ["announce", "/əˈnaʊns/", "anunciar"],
+        ["negotiate", "/nɪˈɡəʊ.ʃi.eɪt/", "negociar"],
+        ["delegate", "/ˈdel.ɪ.ɡeɪt/", "delegar"]
+      ],
+      "qa": [
+        {"q": "How do you say 'apresentação' in English?", "a": "You say: presentation."},
+        {"q": "What word means to work together?", "a": "You say: collaborate."},
+        {"q": "How do you say 'feedback' em português?", "a": "You say: feedback (used in Portuguese too)."},
+        {"q": "What word means to discuss business?", "a": "You say: negotiate."},
+        {"q": "How do you say 'delegar' in English?", "a": "You say: delegate."}
+      ]
+    }
+  },
+  "activities": {
+    "cloze": {
+      "instructions": "Complete as 20 frases com as palavras apropriadas. Use a word bank fornecida.",
+      "wordbank": ["works", "teaches", "manages", "develops", "designs", "sells", "organized", "creative", "reliable", "responsible", "office", "hospital", "restaurant", "laboratory", "warehouse", "task", "deadline", "meeting", "project", "goal"],
+      "questions": [
+        {"pre": "She", "gap": "works", "post": "in a big office downtown."},
+        {"pre": "He", "gap": "teaches", "post": "English at an international school."},
+        {"pre": "My manager", "gap": "manages", "post": "a team of 15 people."},
+        {"pre": "The software company", "gap": "develops", "post": "mobile applications."},
+        {"pre": "Our architect", "gap": "designs", "post": "modern buildings."},
+        {"pre": "The salesman", "gap": "sells", "post": "cars to customers."},
+        {"pre": "She is very", "gap": "organized", "post": "in her daily work."},
+        {"pre": "He is a very", "gap": "creative", "post": "professional in graphic design."},
+        {"pre": "We need a", "gap": "reliable", "post": "person for this important role."},
+        {"pre": "He is", "gap": "responsible", "post": "for all financial operations."},
+        {"pre": "She works in a", "gap": "hospital", "post": "as a nurse."},
+        {"pre": "The chef works in a", "gap": "restaurant", "post": "in downtown."},
+        {"pre": "Scientists work in a", "gap": "laboratory", "post": "conducting experiments."},
+        {"pre": "The warehouse", "gap": "stores", "post": "thousands of products."},
+        {"pre": "We have a", "gap": "meeting", "post": "at 3 PM today."},
+        {"pre": "The", "gap": "deadline", "post": "for this project is next Friday."},
+        {"pre": "Let's start a new", "gap": "project", "post": "to improve our services."},
+        {"pre": "My", "gap": "task", "post": "is to organize the files."},
+        {"pre": "Our company", "gap": "goal", "post": "is to increase sales by 30%."},
+        {"pre": "She", "gap": "works", "post": "as a consultant for international firms."}
+      ]
+    },
+    "dictation": {
+      "instructions": "Ouça e transcreva as 20 frases em inglês.",
+      "items": [
+        "She works as an engineer in a big technology company.",
+        "He teaches mathematics at the local school.",
+        "The manager works with a very organized team.",
+        "She is responsible for all the daily tasks.",
+        "He develops software applications for mobile phones.",
+        "The designer creates beautiful and modern interfaces.",
+        "We have a very important meeting tomorrow morning.",
+        "The deadline for this project is next Monday.",
+        "She is a very creative and reliable professional.",
+        "He manages a team of experienced developers.",
+        "The hospital needs a new experienced nurse.",
+        "The chef works in the most famous restaurant in the city.",
+        "Scientists conduct important experiments in the laboratory.",
+        "All products are stored in the company warehouse.",
+        "She communicates very well with all team members.",
+        "The new goal is to improve customer service.",
+        "He is punctual and very professional in everything.",
+        "We need to announce the new company policy.",
+        "The accountant works with all financial reports.",
+        "She collaborates with colleagues from different countries."
+      ]
+    },
+    "match": {
+      "instructions": "Conecte cada profissão com sua descrição correspondente.",
+      "pairs": [
+        {"a": "Engineer", "b": "Constrói e projeta estruturas"},
+        {"a": "Doctor", "b": "Trata pacientes em hospitais"},
+        {"a": "Teacher", "b": "Ensina alunos na escola"},
+        {"a": "Lawyer", "b": "Fornece serviços legais"},
+        {"a": "Chef", "b": "Prepara refeições em restaurante"},
+        {"a": "Programmer", "b": "Desenvolve softwares e apps"},
+        {"a": "Architect", "b": "Projeta prédios e casas"},
+        {"a": "Accountant", "b": "Gerencia finanças e contas"},
+        {"a": "Manager", "b": "Supervisa equipes de trabalho"},
+        {"a": "Designer", "b": "Cria interfaces e designs visuais"},
+        {"a": "Nurse", "b": "Cuida de pacientes no hospital"},
+        {"a": "Pilot", "b": "Comanda aviões comerciais"},
+        {"a": "Journalist", "b": "Escreve notícias e reportagens"},
+        {"a": "Photographer", "b": "Captura imagens e fotos"},
+        {"a": "Musician", "b": "Toca instrumentos e compõe músicas"},
+        {"a": "Electrician", "b": "Instala e repara sistemas elétricos"},
+        {"a": "Plumber", "b": "Conserta tubulações e encanamento"},
+        {"a": "Consultant", "b": "Fornece conselhos profissionais"},
+        {"a": "Hairdresser", "b": "Corta e arruma cabelos"},
+        {"a": "Photographer", "b": "Trabalha com câmeras e imagens"}
+      ]
+    },
+    "quiz": {
+      "instructions": "Responda as 20 perguntas de múltipla escolha. Escolha a alternativa correta (a, b ou c).",
+      "questions": [
+        {"q": "What does a teacher do?", "options": ["a) Builds structures", "b) Teaches students", "c) Treats patients"], "answer": "b"},
+        {"q": "Where does a nurse work?", "options": ["a) In a school", "b) In a restaurant", "c) In a hospital"], "answer": "c"},
+        {"q": "O que significa 'reliable'?", "options": ["a) Criativo", "b) Confiável", "c) Experiente"], "answer": "b"},
+        {"q": "What is a 'deadline'?", "options": ["a) Uma reunião", "b) Um prazo", "c) Uma tarefa"], "answer": "b"},
+        {"q": "Who designs buildings?", "options": ["a) Engineer", "b) Architect", "c) Designer"], "answer": "b"},
+        {"q": "What does 'collaborate' mean?", "options": ["a) Discuss", "b) Work together", "c) Negotiate"], "answer": "b"},
+        {"q": "Where do scientists work?", "options": ["a) In a restaurant", "b) In a laboratory", "c) In an office"], "answer": "b"},
+        {"q": "What does a chef do?", "options": ["a) Teaches", "b) Cooks", "c) Designs"], "answer": "b"},
+        {"q": "Qual é a forma correta no Simple Present para 'he'?", "options": ["a) He work", "b) He works", "c) He worked"], "answer": "b"},
+        {"q": "Complete: 'She ____ in a big technology company.'", "options": ["a) work", "b) works", "c) working"], "answer": "b"},
+        {"q": "What's the opposite of 'disorganized'?", "options": ["a) Creative", "b) Unreliable", "c) Organized"], "answer": "c"},
+        {"q": "Complete: 'He doesn't ____ English.'", "options": ["a) speaks", "b) speak", "c) speaking"], "answer": "b"},
+        {"q": "Does she work on weekends?", "options": ["a) No, she don't", "b) No, she doesn't", "c) No, she is not"], "answer": "b"},
+        {"q": "What is the plural of 'task'?", "options": ["a) Tasks", "b) Taskes", "c) Taskes"], "answer": "a"},
+        {"q": "Where do lawyers work?", "options": ["a) In a hospital", "b) In a law office", "c) In a restaurant"], "answer": "b"},
+        {"q": "Complete: 'She is responsible ____ the project.'", "options": ["a) for", "b) to", "c) with"], "answer": "a"},
+        {"q": "What does 'communicate' mean?", "options": ["a) Trabalhar", "b) Falar/Transmitir", "c) Organizar"], "answer": "b"},
+        {"q": "Who develops software?", "options": ["a) Programmer", "b) Engineer", "c) Designer"], "answer": "a"},
+        {"q": "Complete: 'Does he ____ in this office?'", "options": ["a) work", "b) works", "c) working"], "answer": "a"},
+        {"q": "What's the English word for 'pontual'?", "options": ["a) Professional", "b) Punctual", "c) Permanent"], "answer": "b"}
+      ]
+    },
+    "final_quiz": {
+      "instructions": "Responda as 20 perguntas finais comprehensivas sobre a lição. Esta é uma avaliação completa do conteúdo.",
+      "questions": [
+        {"q": "Explique a diferença entre 'He works' e 'I work'.", "options": ["a) Nenhuma diferença", "b) 'He works' tem 's' adicional", "c) 'I work' é mais formal"], "answer": "b"},
+        {"q": "Como você forma uma pergunta no Simple Present com 'does'?", "options": ["a) Does he works?", "b) Does he work?", "c) He does work?"], "answer": "b"},
+        {"q": "Qual é o verbo correto para 'ensinar'?", "options": ["a) learn", "b) teach", "c) explain"], "answer": "b"},
+        {"q": "Complete: 'She ____ (design) beautiful websites for clients.'", "options": ["a) design", "b) designs", "c) designing"], "answer": "b"},
+        {"q": "Qual profissão trabalha em um laboratório?", "options": ["a) Chef", "b) Nurse", "c) Scientist"], "answer": "c"},
+        {"q": "O que significa 'be in charge of'?", "options": ["a) Trabalhar com", "b) Ser responsável por", "c) Discutir com"], "answer": "b"},
+        {"q": "Forme a negativa: 'He teaches mathematics.'", "options": ["a) He doesn't teaches", "b) He doesn't teach", "c) He not teaches"], "answer": "b"},
+        {"q": "Qual é um sinônimo de 'reliable'?", "options": ["a) Creative", "b) Trustworthy", "c) Experienced"], "answer": "b"},
+        {"q": "Complete: 'The ____ for the project is Friday.'", "options": ["a) deadline", "b) task", "c) goal"], "answer": "a"},
+        {"q": "Qual palavra descreve alguém que trabalha bem em equipe?", "options": ["a) Efficient", "b) Collaborative", "c) Professional"], "answer": "b"},
+        {"q": "Forme a negativa: 'She works in this office.'", "options": ["a) She doesn't works here", "b) She doesn't work here", "c) She no works here"], "answer": "b"},
+        {"q": "O que faz um 'accountant'?", "options": ["a) Ensina", "b) Gerencia finanças", "c) Constrói"], "answer": "b"},
+        {"q": "Complete com o verbo correto: 'He ____ software for mobile devices.'", "options": ["a) develop", "b) develops", "c) developing"], "answer": "b"},
+        {"q": "Qual é o local de trabalho de um 'chef'?", "options": ["a) Office", "b) Hospital", "c) Restaurant"], "answer": "c"},
+        {"q": "Qual adjetivo significifica 'criativo'?", "options": ["a) Organized", "b) Creative", "c) Punctual"], "answer": "b"},
+        {"q": "Como você pergunta: 'Ela trabalha aqui?' no Simple Present?", "options": ["a) She works here?", "b) Does she work here?", "c) Do she work here?"], "answer": "b"},
+        {"q": "Complete: 'We need someone who is very ____ and reliable.'", "options": ["a) organized", "b) disorganized", "c) lazy"], "answer": "a"},
+        {"q": "O que significa 'delegate'?", "options": ["a) Discutir", "b) Delegar/Passar a tarefa", "c) Anunciar"], "answer": "b"},
+        {"q": "Qual profissão trabalha para a lei?", "options": ["a) Engineer", "b) Lawyer", "c) Nurse"], "answer": "b"},
+        {"q": "Complete a frase inteira: 'Does he teach English? ____'", "options": ["a) No, he doesn't", "b) No, he teach not", "c) No, he is not"], "answer": "a"}
+      ]
+    }
+  }
+}

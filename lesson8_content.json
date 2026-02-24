@@ -1,0 +1,359 @@
+{
+  "lesson_number": 8,
+  "topic": "Present Perfect Continuous",
+  "subtitle": "Ongoing Actions & Duration",
+  "grammar": {
+    "grammar1": {
+      "title": "Present Perfect Continuous - Estrutura",
+      "explanation": "Descreve ações que começaram no passado e continuam no presente. Enfatiza duração. Have/has + been + verb+ing.",
+      "formula": "have/has + been + verb + ing",
+      "examples": [
+        {"en": "She has been working here for 5 years.", "pt": "Ela está trabalhando aqui há 5 anos."},
+        {"en": "I have been studying all day.", "pt": "Estou estudando o dia todo."},
+        {"en": "They have been playing football for two hours.", "pt": "Eles estão jogando futebol há duas horas."}
+      ],
+      "quiz": [
+        {"q": "Como se forma PPC?", "options": ["have + verb+ing", "have + been + verb+ing", "has + verb"], "answer": 1},
+        {"q": "Complete: 'I ____ (work) for 3 hours.'", "options": ["work", "have worked", "have been working"], "answer": 2},
+        {"q": "O que 'been' não é?", "options": ["auxiliar", "past participle de 'be'", "um verbo principal"], "answer": 2}
+      ]
+    },
+    "grammar2": {
+      "title": "PPC vs Present Perfect - Diferenças",
+      "explanation": "PPC enfatiza duração e ação em progresso. PP indica ação completa. PPC = processo; PP = resultado.",
+      "formula": "PPC: duration/process | PP: completed action",
+      "examples": [
+        {"en": "I've been reading (still reading) vs I've read (finished)", "pt": "Estou lendo vs Li"},
+        {"en": "She has been cooking for an hour vs She has cooked dinner.", "pt": "Cozinhando há uma hora vs Cozinhou o jantar"},
+        {"en": "They have been working (continuing) vs They have worked (completed).", "pt": "Trabalhando (continua) vs Trabalhou (terminou)"}
+      ],
+      "quiz": [
+        {"q": "Complete com PPC: 'I ____ (wait) for an hour.'", "options": ["waited", "have waited", "have been waiting"], "answer": 2},
+        {"q": "Qual indica resultado imediato?", "options": ["PPC", "PP", "Ambos iguais"], "answer": 1},
+        {"q": "PPC enfatiza?", "options": ["conclusão", "duração/progresso", "certeza"], "answer": 1}
+      ]
+    },
+    "grammar3": {
+      "title": "For/Since com Present Perfect Continuous",
+      "explanation": "Iguais ao PP: 'for' para duração (3 years), 'since' para ponto de início (2020). Frequente com PPC.",
+      "formula": "PPC + for/since + time",
+      "examples": [
+        {"en": "I have been living here since 2018.", "pt": "Estou morando aqui desde 2018."},
+        {"en": "She has been studying for hours.", "pt": "Ela está estudando há horas."},
+        {"en": "We have been waiting since morning.", "pt": "Estamos esperando desde de manhã."}
+      ],
+      "quiz": [
+        {"q": "Complete: 'He _____ coding _____ last Monday.'", "options": ["has coded/since", "has been coding/since", "codes/for"], "answer": 1},
+        {"q": "O que 'since' marca?", "options": ["duração", "início", "frequência"], "answer": 1},
+        {"q": "Complete: 'I have been waiting ____ two hours.'", "options": ["since", "for", "during"], "answer": 1}
+      ]
+    },
+    "grammar4": {
+      "title": "PPC - Negação e Interrogativa",
+      "explanation": "Negação: have/hasn't + not + been + verb+ing. Pergunta: have/has + subject + been + verb+ing?",
+      "formula": "Neg: haven't/hasn't been | Q: have/has been?",
+      "examples": [
+        {"en": "I haven't been sleeping well.", "pt": "Não estou dormindo bem."},
+        {"en": "Has she been practicing violin?", "pt": "Ela tem praticado violino?"},
+        {"en": "They haven't been working lately.", "pt": "Eles não estão trabalhando ultimamente."}
+      ],
+      "quiz": [
+        {"q": "Forma negativa correta:", "options": ["haven't coded", "haven't been coding", "hasn't code"], "answer": 1},
+        {"q": "Pergunta: '_____ you been waiting?'", "options": ["Have", "Are", "Do"], "answer": 0},
+        {"q": "Qual resposta: 'Have you been studying?' 'Yes, I ____ for 3 hours.'", "options": ["have", "have been", "am"], "answer": 1}
+      ]
+    },
+    "grammar5": {
+      "title": "Contextos: PPC em Conversação",
+      "explanation": "Muito comum para explicar atividades recentes/contínuas: 'What have you been doing?' 'I've been working'.",
+      "formula": "Explanation of recent/continuous activity",
+      "examples": [
+        {"en": "What have you been doing lately? I've been working a lot.", "pt": "O que você anda fazendo? Ando trabalhando bastante."},
+        {"en": "She has been training for the marathon.", "pt": "Ela tem estado treinando para a maratona."},
+        {"en": "They have been discussing the project all morning.", "pt": "Eles vêm discutindo o projeto toda manhã."}
+      ],
+      "quiz": [
+        {"q": "Complete interrogativa: 'What ____ you been doing?'", "options": ["have", "are", "do"], "answer": 0},
+        {"q": "Qual resposta: '____ you practiced enough?'", "options": ["Do/Yes I practice", "Have you been/Yes I have been", "Did you/I did"], "answer": 1},
+        {"q": "PPC é melhor para?", "options": ["um ato pontual", "atividades em curso", "hábitos"], "answer": 1}
+      ]
+    },
+    "grammar6": {
+      "title": "Resultado Visível com Present Perfect Continuous",
+      "explanation": "PPC menciona muitas vezes resultado evidente. 'I've been working out' (evidente pelos músculos).",
+      "formula": "PPC shows visible result of ongoing activity",
+      "examples": [
+        {"en": "She's been crying (eyes are red).", "pt": "Ela esteve chorando (olhos vermelhos)."},
+        {"en": "I've been running (I'm sweaty).", "pt": "Estive correndo (estou suado)."},
+        {"en": "They've been painting (paint on clothes).", "pt": "Estiveram pintando (tinta na roupa)."}
+      ],
+      "quiz": [
+        {"q": "Como saber se usou PPC?", "options": ["Resultado visível", "Tempo específico", "Passado simples"], "answer": 0},
+        {"q": "Complete: 'She looks tired. She ____ (work) all day.'", "options": ["worked", "has worked", "has been working"], "answer": 2},
+        {"q": "PPC + resultado = ?", "options": ["ação recém-completa", "ação com evidência clara", "ação passada"], "answer": 1}
+      ]
+    }
+  },
+  "vocabulary": {
+    "vocab1": {
+      "subtitle": "Continuous Activity Verbs",
+      "words": [
+        ["running", "/ˈrʌn.ɪŋ/", "correndo"],
+        ["working", "/ˈwɜːr.kɪŋ/", "trabalhando"],
+        ["studying", "/ˈstʌd.i.ɪŋ/", "estudando"],
+        ["waiting", "/ˈweɪ.tɪŋ/", "esperando"],
+        ["cooking", "/ˈkʊk.ɪŋ/", "cozinhando"],
+        ["teaching", "/ˈtiːtʃ.ɪŋ/", "ensinando"],
+        ["building", "/ˈbɪl.dɪŋ/", "construindo"],
+        ["writing", "/ˈraɪ.tɪŋ/", "escrevendo"],
+        ["reading", "/ˈriː.dɪŋ/", "lendo"],
+        ["practicing", "/ˈpræk.tɪ.sɪŋ/", "praticando"]
+      ],
+      "qa": [
+        {"q": "How do you say 'correndo' in English?", "a": "You say: running."},
+        {"q": "What's the gerund of 'work'?", "a": "You say: working."},
+        {"q": "How do you say 'estudando' in English?", "a": "You say: studying."},
+        {"q": "What's the gerund of 'cook'?", "a": "You say: cooking."},
+        {"q": "How do you say 'escrevendo' in English?", "a": "You say: writing."}
+      ]
+    },
+    "vocab2": {
+      "subtitle": "Duration & Time Markers",
+      "words": [
+        ["all day", "/ɔːl deɪ/", "o dia todo"],
+        ["all night", "/ɔːl naɪt/", "a noite toda"],
+        ["all week", "/ɔːl wiːk/", "a semana toda"],
+        ["for hours", "/fɔːr aʊrz/", "por horas"],
+        ["for days", "/fɔːr deɪz/", "por dias"],
+        ["lately", "/ˈleɪt.li/", "ultimamente"],
+        ["recently", "/ˈriː.sənt.li/", "recentemente"],
+        ["meanwhile", "/ˈmiːn.waɪl/", "enquanto isso"],
+        ["throughout", "/θruːˈaʊt/", "durante todo"],
+        ["continuously", "/kənˈtɪn.ju.ə.sli/", "continuamente"]
+      ],
+      "qa": [
+        {"q": "How do you say 'o dia todo' in English?", "a": "You say: all day."},
+        {"q": "What phrase means 'por horas'?", "a": "You say: for hours."},
+        {"q": "How do you say 'ultimamente' in English?", "a": "You say: lately."},
+        {"q": "What word means 'durante todo'?", "a": "You say: throughout."},
+        {"q": "How do you say 'continuamente' in English?", "a": "You say: continuously."}
+      ]
+    },
+    "vocab3": {
+      "subtitle": "Results & Physical Signs",
+      "words": [
+        ["tired", "/ˈtaɪərd/", "cansado"],
+        ["sweaty", "/ˈswet.i/", "suado"],
+        ["dirty", "/ˈdɜːr.ti/", "sujo"],
+        ["wet", "/wet/", "molhado"],
+        ["exhausted", "/ɪɡˈzɔːs.tɪd/", "exausto"],
+        ["busy", "/ˈbɪz.i/", "ocupado"],
+        ["stressed", "/strest/", "estressado"],
+        ["focused", "/ˈfoʊ.kəst/", "focado"],
+        ["concentrating", "/ˈkɑːn.sən.treɪ.tɪŋ/", "concentrando"],
+        {"en": "breathless", "/ˈbreθ.ləs/", "sem fôlego"}
+      ],
+      "qa": [
+        {"q": "How do you say 'cansado' in English?", "a": "You say: tired."},
+        {"q": "What word means 'suado'?", "a": "You say: sweaty."},
+        {"q": "How do you say 'exausto' in English?", "a": "You say: exhausted."},
+        {"q": "What word means 'molhado'?", "a": "You say: wet."},
+        {"q": "How do you say 'sem fôlego' in English?", "a": "You say: breathless."}
+      ]
+    },
+    "vocab4": {
+      "subtitle": "Progress & Development",
+      "words": [
+        ["improve", "/ɪmˈpruːv/", "melhorar"],
+        ["develop", "/dɪˈvel.əp/", "desenvolver"],
+        ["progress", "/ˈprɑː.ɡres/", "progredir"],
+        ["grow", "/ɡroʊ/", "crescer"],
+        ["strengthen", "/ˈstreŋ.θən/", "fortalecer"],
+        ["advance", "/ədˈvæns/", "avançar"],
+        ["evolve", "/ɪˈvɑːlv/", "evoluir"],
+        {"en": "transform", "/trænsˈfɔːrm/", "transformar"},
+        {"en": "refine", "/rɪˈfaɪn/", "aperfeiçoar"},
+        {"en": "master", "/ˈmæs.tər/", "dominar"}
+      ],
+      "qa": [
+        {"q": "How do you say 'melhorar' in English?", "a": "You say: improve."},
+        {"q": "What verb means 'desenvolver'?", "a": "You say: develop."},
+        {"q": "How do you say 'progredir' in English?", "a": "You say: progress."},
+        {"q": "What verb means 'fortalecer'?", "a": "You say: strengthen."},
+        {"q": "How do you say 'evoluir' in English?", "a": "You say: evolve."}
+      ]
+    },
+    "vocab5": {
+      "subtitle": "Specific Areas of Activity",
+      "words": [
+        ["exercise", "/ˈek.sər.saɪz/", "exercitar"],
+        ["training", "/ˈtreɪ.nɪŋ/", "treinamento"],
+        ["research", "/rɪˈsɜːrtʃ/", "pesquisa"],
+        ["investigation", "/ɪnˌves.tɪˈɡeɪ.ʃən/", "investigação"],
+        ["discussion", "/dɪˈskʌʃ.ən/", "discussão"],
+        ["collaboration", "/kəˌlæb.əˈreɪ.ʃən/", "colaboração"],
+        ["communication", "/kəˌmjuː.nɪˈkeɪ.ʃən/", "comunicação"],
+        {"en": "analysis", "/əˈnæl.ə.sɪs/", "análise"},
+        {"en": "planning", "/ˈplæn.ɪŋ/", "planejamento"},
+        {"en": "preparation", "/ˌprep.əˈreɪ.ʃən/", "preparação"}
+      ],
+      "qa": [
+        {"q": "How do you say 'exercitar' in English?", "a": "You say: exercise."},
+        {"q": "What noun means 'pesquisa'?", "a": "You say: research."},
+        {"q": "How do you say 'investigação' in English?", "a": "You say: investigation."},
+        {"q": "What noun means 'colaboração'?", "a": "You say: collaboration."},
+        {"q": "How do you say 'planejamento' in English?", "a": "You say: planning."}
+      ]
+    },
+    "vocab6": {
+      "subtitle": "Questions & Responses",
+      "words": [
+        ["What have you been doing?", "/wʌt/", "O que você vem fazendo?"],
+        ["How long?", "/haʊ lɔŋ/", "Há quanto tempo?"],
+        ["How much progress?", "/haʊ mʌtʃ/", "Que progresso?"],
+        ["All day", "/ɔːl deɪ/", "O dia todo"],
+        ["For quite some time", "/fɔːr kwaɪt/", "Por um bom tempo"],
+        ["Since morning", "/sɪns ˈmɔːr.nɪŋ/", "Desde de manhã"],
+        ["Making great progress", "/ˈmeɪ.kɪŋ ɡreɪt/", "Fazendo ótimo progresso"],
+        {"en": "Haven't stopped yet", "/ˈhæv.ənt/", "Não parei ainda"},
+        {"en": "Exhausted but continuing", "/ɪɡˈzɔːs.tɪd/", "Exausto mas continuando"},
+        {"en": "Love what I'm doing", "/lʌv/", "Gosto do que faço"}
+      ],
+      "qa": [
+        {"q": "How do you say 'O que você vem fazendo?' in English?", "a": "You say: What have you been doing?"},
+        {"q": "What phrase means 'Há quanto tempo'?", "a": "You say: How long?"},
+        {"q": "How do you say 'O dia todo' in English?", "a": "You say: All day."},
+        {"q": "What response means 'Desde de manhã'?", "a": "You say: Since morning."},
+        {"q": "How do you say 'Fazendo ótimo progresso' in English?", "a": "You say: Making great progress."}
+      ]
+    }
+  },
+  "activities": {
+    "cloze": {
+      "instructions": "Complete as 20 frases com Present Perfect Continuous (have/has been + verb+ing).",
+      "wordbank": ["have been working", "has been studying", "have been waiting", "has been cooking", "have been practicing", "has been teaching", "have been building", "has been writing", "have been learning", "has been running", "have been discussing", "has been investigating", "have been planning", "has been preparing", "have been improving", "has been growing", "have been training", "has been developing", "have been helping", "has been collaborating"],
+      "questions": [
+        {"pre": "I", "gap": "have been working", "post": "here for 5 years."},
+        {"pre": "She", "gap": "has been studying", "post": "all night."},
+        {"pre": "We", "gap": "have been waiting", "post": "for 2 hours."},
+        {"pre": "He", "gap": "has been cooking", "post": "since morning."},
+        {"pre": "They", "gap": "have been practicing", "post": "for weeks."},
+        {"pre": "She", "gap": "has been teaching", "post": "for over a decade."},
+        {"pre": "The workers", "gap": "have been building", "post": "the new bridge."},
+        {"pre": "I", "gap": "has been writing", "post": "letters all day."},
+        {"pre": "He", "gap": "has been learning", "post": "Spanish lately."},
+        {"pre": "She", "gap": "has been running", "post": "every morning for months."},
+        {"pre": "We", "gap": "have been discussing", "post": "the project for hours."},
+        {"pre": "The detective", "gap": "has been investigating", "post": "the case."},
+        {"pre": "They", "gap": "have been planning", "post": "the event for weeks."},
+        {"pre": "She", "gap": "has been preparing", "post": "for the exam nervously."},
+        {"pre": "His skills", "gap": "have been improving", "post": "noticeably."},
+        {"pre": "The business", "gap": "has been growing", "post": "quickly."},
+        {"pre": "The athletes", "gap": "have been training", "post": "intensively."},
+        {"pre": "The company", "gap": "has been developing", "post": "new products."},
+        {"pre": "The volunteers", "gap": "have been helping", "post": "the community."},
+        {"pre": "The departments", "gap": "has been collaborating", "post": "successfully."}
+      ]
+    },
+    "dictation": {
+      "instructions": "Ouça e transcreva as 20 frases em Present Perfect Continuous.",
+      "items": [
+        "I have been working at this company for five years now.",
+        "She has been studying English for three months.",
+        "We have been waiting for the bus for two hours.",
+        "He has been cooking dinner since six o'clock.",
+        "They have been practicing soccer every day this week.",
+        "She has been teaching at the school for over ten years.",
+        "The construction workers have been building the new bridge.",
+        "I have been writing emails all morning.",
+        "He has been learning Spanish for several months.",
+        "She has been running every morning for the past six months.",
+        "We have been discussing the project for hours now.",
+        "The detective has been investigating the case carefully.",
+        "They have been planning the event for weeks.",
+        "She has been preparing for the exam very hard.",
+        "His tennis skills have been improving noticeably.",
+        "The business has been growing quite quickly lately.",
+        "The athletes have been training intensively for the competition.",
+        "The company has been developing innovative new products.",
+        "The volunteers have been helping the community actively.",
+        "The two departments have been collaborating successfully."
+      ]
+    },
+    "match": {
+      "instructions": "Conecte cada situação com sua frase apropriada em PPC.",
+      "pairs": [
+        {"a": "Trabalho nesta empresa desde 2019", "b": "I have been working here since 2019"},
+        {"a": "Estudo o dia todo", "b": "I have been studying all day"},
+        {"a": "Esperando há uma hora", "b": "We have been waiting for an hour"},
+        {"a": "Cozinhando desde de manhã", "b": "She has been cooking since morning"},
+        {"a": "Praticando todo dia esta semana", "b": "They have been practicing every day this week"},
+        {"a": "Ensinando há 10 anos", "b": "She has been teaching for 10 years"},
+        {"a": "Construindo um novo prédio", "b": "They have been building a new building"},
+        {"a": "Escrevendo cartas", "b": "I have been writing letters"},
+        {"a": "Aprendendo espanhol", "b": "He has been learning Spanish"},
+        {"a": "Correndo todas as manhãs", "b": "She has been running every morning"},
+        {"a": "Discutindo o projeto", "b": "We have been discussing the project"},
+        {"a": "Investigando o caso", "b": "The detective has been investigating"},
+        {"a": "Planejando o evento", "b": "They have been planning the event"},
+        {"a": "Preparando para a prova", "b": "She has been preparing for the exam"},
+        {"a": "Melhorando ao longo do tempo", "b": "His skills have been improving"},
+        {"a": "A empresa crescendo rápido", "b": "The business has been growing quickly"},
+        {"a": "Atletas treinando intensamente", "b": "The athletes have been training intensively"},
+        {"a": "Desenvolvendo novos produtos", "b": "The company has been developing new products"},
+        {"a": "Ajudando a comunidade", "b": "The volunteers have been helping the community"},
+        {"a": "Colaborando com sucesso", "b": "The departments have been collaborating successfully"}
+      ]
+    },
+    "quiz": {
+      "instructions": "Responda as 20 perguntas sobre Present Perfect Continuous.",
+      "questions": [
+        {"q": "Como se forma PPC?", "options": ["a) have + verb", "b) have + been + ing", "c) has + verb"], "answer": "b"},
+        {"q": "O que PPC enfatiza?", "options": ["a) Conclusão", "b) Duração", "c) Tempo"], "answer": "b"},
+        {"q": "Complete: 'I ____ (work) for hours.'", "options": ["a) work", "b) have worked", "c) have been working"], "answer": "c"},
+        {"q": "PPC vs PP: qual dura?", "options": ["a) PP", "b) PPC", "c) Iguais"], "answer": "b"},
+        {"q": "Qual tempo com PPC: 'Working ____ this morning'?", "options": ["a) since", "b) for", "c) a ou b"], "answer": "c"},
+        {"q": "Negação: 'She ____ been cooking.'", "options": ["a) hasn't", "b) hasn't been", "c) don't"], "answer": "a"},
+        {"q": "Pergunta: '____ you been waiting?'", "options": ["a) Have", "b) Are", "c) Do"], "answer": "a"},
+        {"q": "Complete: 'They ____ (practice) for weeks.'", "options": ["a) practice", "b) have practiced", "c) have been practicing"], "answer": "c"},
+        {"q": "Qual vê resultado físico?", "options": ["a) PP", "b) PPC", "c) Ambos"], "answer": "b"},
+        {"q": "Complete: 'She looks tired. She ____ (run) all day.'", "options": ["a) ran", "b) has been running", "c) runs"], "answer": "b"},
+        {"q": "Qual resposta: 'How long have you been studying?' '____.'", "options": ["a) Three hours", "b) I study", "c) For three hours"], "answer": "c"},
+        {"q": "'I havebeen coding all day' - resultado visível?", "options": ["a) Não", "b) Sim - cansado/suado", "c) Talvez"], "answer": "b"},
+        {"q": "Complete com 'since': '_____ this morning' WITH PPC.", "options": ["a) I have been working since", "b) I been working since", "c) I work since"], "answer": "a"},
+        {"q": "PPC frequente em qual contexto?", "options": ["a) Passado completo", "b) Atividades recentes/contínuas", "c) Futuro"], "answer": "b"},
+        {"q": "Qual frase está CORRETA?", "options": ["a) I have been working since 5 years", "b) I have been working for 5 years", "c) I am working 5 years"], "answer": "b"},
+        {"q": "Complete pergunta: 'What ____ you been doing?'", "options": ["a) have", "b) are", "c) do"], "answer": "a"},
+        {"q": "Qual forma negativa correta?", "options": ["a) I haven't been working", "b) I am not been working", "c) I don't be working"], "answer": "a"},
+        {"q": "PPC com 'hardly' ou 'scarcely' = ?", "options": ["a) Muito tempo", "b) Quase sem", "c) Completamente"], "answer": "b"},
+        {"q": "O que diferencia 'She has been typing' de 'She has typed'?", "options": ["a) Nada", "b) 1º em progresso; 2º completo", "c) Tempo verbal"], "answer": "b"},
+        {"q": "Qual estrutura: have/has + been + ____?", "options": ["a) verb", "b) verb+ing", "c) past participle"], "answer": "b"}
+      ]
+    },
+    "final_quiz": {
+      "instructions": "Responda as 20 perguntas finais sobre Present Perfect Continuous.",
+      "questions": [
+        {"q": "Por que usamos PPC em vez de PP?", "options": ["a) Não há razão", "b) PPC enfatiza duração/processo", "c) PP é mais difícil"], "answer": "b"},
+        {"q": "Complete corretamente: 'I ____ (wait) since 9 AM.'", "options": ["a) have waited", "b) have been waiting", "c) wait"], "answer": "b"},
+        {"q": "Qual tempo com PPC: 'Working ____ an hour'?", "options": ["a) for", "b) since", "c) during"], "answer": "a"},
+        {"q": "Complete negação: 'She _____ studying hard.'", "options": ["a) hasn't been", "b) isn't", "c) didn't"], "answer": "a"},
+        {"q": "PPC resulta em quê fisicamente?", "options": ["a) Nada visível", "b) Sinais visíveis", "c) Completamente oculto"], "answer": "b"},
+        {"q": "Qual pergunta: '____ they _____ all morning?'", "options": ["a) Have/worked", "b) Have/been working", "c) Are/working"], "answer": "b"},
+        {"q": "Diferença entre 'I have been working' vs 'I have worked'?", "options": ["a) Sem diferença", "b) 1º durando NOW; 2º completo", "c) Uma é errada"], "answer": "b"},
+        {"q": "Complete: 'The business _____ (grow) rapidly.'", "options": ["a) grew", "b) has grown", "c) has been growing"], "answer": "c"},
+        {"q": "PPC melhor para?", "options": ["a) Atos pontuais", "b) Processos contínuos", "c) Hábitos antigos"], "answer": "b"},
+        {"q": "Complete: 'My skills _____ (improve) considerably.'", "options": ["a) improved", "b) have improved", "c) have been improving"], "answer": "c"},
+        {"q": "Qual é verdadeiro sobre PPC?", "options": ["a) Sempre passado completo", "b) Passado até agora ainda durando", "c) Futuro"], "answer": "b"},
+        {"q": "Complete com since/for: 'She's been teaching _____ 20 years.'", "options": ["a) since", "b) for", "c) during"], "answer": "b"},
+        {"q": "Qual resposta a '_____ you been working?' 'Yes, ____.'", "options": ["a) Have/I have", "b) Are/I am", "c) Do/I do"], "answer": "a"},
+        {"q": "Complete interrogativa: '____ he ____ doing this?'", "options": ["a) Has/been", "b) Have/been", "c) Is/been"], "answer": "a"},
+        {"q": "PPC usual explica?", "options": ["a) O quê aconteceu", "b) O que anda acontecendo", "c) O que vai acontecer"], "answer": "b"},
+        {"q": "Qual estrutura correta: have/has + been + ____?", "options": ["a) past participle", "b) verb+ing", "c) base verb"], "answer": "b"},
+        {"q": "Complete: 'The athletes _____ (train) intensely recently.'", "options": ["a) trained", "b) have trained", "c) have been training"], "answer": "c"},
+        {"q": "Por que 'I've been reading' pode ter resto visível?", "options": ["a) Não há", "b) Olhos cansados/livro em mãos", "c) Sem razão"], "answer": "b"},
+        {"q": "Qual melhor resposta: 'Have you been working?' '____.'", "options": ["a) Yes, I work.", "b) Yes, I have been.", "c) Yes, I am working."], "answer": "b"},
+        {"q": "Complete final: 'We ____ (discuss) this ____ three hours!'", "options": ["a) discuss/for", "b) have been discussing/for", "c) are discussing/since"], "answer": "b"}
+      ]
+    }
+  }
+}

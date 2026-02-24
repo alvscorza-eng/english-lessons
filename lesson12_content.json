@@ -1,0 +1,359 @@
+{
+  "lesson_number": 12,
+  "topic": "Subjunctive Mood",
+  "subtitle": "Desires, Mandates & Contrary-to-Fact",
+  "grammar": {
+    "grammar1": {
+      "title": "Mandative Subjunctive - That-Clauses",
+      "explanation": "Após palavras como 'demand', 'suggest', 'require', usamos be/verb base (sem -s). It's important that she be on time = It's important that she is on time (mais formal).",
+      "formula": "Verb (demand/suggest) + that + subject + base verb OR subject + be",
+      "examples": [
+        {"en": "I demand that he be present.", "pt": "Exijo que ele esteja presente."},
+        {"en": "It's essential that she arrive early.", "pt": "É essencial que ela chegue cedo."},
+        {"en": "We suggest that they consider carefully.", "pt": "Sugerimos que eles considerem cuidadosamente."}
+      ],
+      "quiz": [
+        {"q": "Subjuntivo mandativo segue qual estrutura?", "options": ["he is", "he be", "he to be"], "answer": 1},
+        {"q": "Complete: 'I demand that you _____ (attend).'", "options": ["attend", "attends", "to attend"], "answer": 0},
+        {"q": "Mandativo expressa?", "options": ["desejo", "obrigação/recomendação", "fato"], "answer": 1}
+      ]
+    },
+    "grammar2": {
+      "title": "It is + Adjective + That Subjunctive",
+      "explanation": "It's important/essential/crucial/vital that X (should) do Y. O subjuntivo aparece após expressões de importância.",
+      "formula": "It is + adjective (important/essential/vital) + that + subject + (should) + base verb",
+      "examples": [
+        {"en": "It's vital that he understand the risks.", "pt": "É vital que ele compreenda os riscos."},
+        {"en": "It's crucial that we arrive on time.", "pt": "É crucial que chegemos a tempo."},
+        {"en": "It's essential that everything be ready.", "pt": "É essencial que tudo esteja pronto."}
+      ],
+      "quiz": [
+        {"q": "Complete: 'It's important that she _____ (know).'", "options": ["knows", "know", "knowing"], "answer": 1},
+        {"q": "Should é obrigatório nesta estrutura?", "options": ["Sim", "Não", "Às vezes"], "answer": 2},
+        {"q": "Qual melhor completa isso?", "options": ["It's important she goes", "It's important that she go", "It's important she going"], "answer": 1}
+      ]
+    },
+    "grammar3": {
+      "title": "Wish + Subjunctive (Desejos Irreais)",
+      "explanation": "I wish + simple past/conditional para desejos. I wish I were you = Gostaria de ser você. Expressa contra a realidade.",
+      "formula": "Wish + subject + simple past verb (para presente) / had + PP (para passado)",
+      "examples": [
+        {"en": "I wish I were taller.", "pt": "Gostaria de ser mais alto."},
+        {"en": "She wishes she had studied harder.", "pt": "Ela gostaria de ter estudado mais."},
+        {"en": "They wish they could travel now.", "pt": "Eles gostaria de viajar agora."}
+      ],
+      "quiz": [
+        {"q": "Complete: 'I wish I _____ (be) you.'", "options": ["am", "were", "be"], "answer": 1},
+        {"q": "I wish I had studied = desejo do ?", "options": ["presente", "passado", "futuro"], "answer": 1},
+        {"q": "Wish expressa qual tipo de situação?", "options": ["Real", "Irreal/contra-fato", "Possível"], "answer": 1}
+      ]
+    },
+    "grammar4": {
+      "title": "Contrary-to-Fact Conditional Subjunctive",
+      "explanation": "Se não fosse assim... If I were you (não sou), I would go. Expressa situação contrária à realidade.",
+      "formula": "If + simple past + would/could/might + base verb (presente) / If + had + PP + would have + PP (passado)",
+      "examples": [
+        {"en": "If I were rich, I'd travel worldwide.", "pt": "Se fosse rico, viajaria pelo mundo."},
+        {"en": "If she had known, she would have called.", "pt": "Se tivesse sabido, teria ligado."},
+        {"en": "If they were here, we could celebrate.", "pt": "Se estivessem aqui, poderíamos celebrar."}
+      ],
+      "quiz": [
+        {"q": "If I were (não sou) = qual tipo?", "options": ["Condicional normal", "Contrário ao fato", "Futuro"], "answer": 1},
+        {"q": "Complete: 'If she _____ (know), she'd help.'", "options": ["knows", "knew", "would know"], "answer": 1},
+        {"q": "If + had + PP = qual tempo?", "options": ["Presente", "Passado", "Futuro"], "answer": 1}
+      ]
+    },
+    "grammar5": {
+      "title": "Formal Subjunctive in Clauses",
+      "explanation": "Linguagem jurídica/formal: The court ordered that justice be served. Preserves base form para tom formal.",
+      "formula": "Verb (order/propose/rule) + that + subject + base verb",
+      "examples": [
+        {"en": "The court ordered that the defendant be released.", "pt": "O tribunal ordenou que o réu fosse liberado."},
+        {"en": "We propose that this matter be investigated.", "pt": "Propomos que este assunto seja investigado."},
+        {"en": "The committee recommends that funds be allocated.", "pt": "O comitê recomenda que fundos sejam alocados."}
+      ],
+      "quiz": [
+        {"q": "Subjuntivo formal em qual contexto?", "options": ["Casual", "Legal/jurídico", "Infantil"], "answer": 1},
+        {"q": "Complete: 'The court ordered that he _____ (release).'", "options": ["releases", "be released", "released"], "answer": 1},
+        {"q": "Formal subjuntivo preserva qual forma?", "options": ["base verb", "past", "gerund"], "answer": 0}
+      ]
+    },
+    "grammar6": {
+      "title": "Mixed Conditionals & Advanced Subjunctive",
+      "explanation": "Combinações: Past condition + present result. If I had studied (passado), I would know now (presente). Ou futuro hipotético com if only.",
+      "formula": "If + had + PP + would/could + base verb (resultado presente) / If only + past + would (presente)",
+      "examples": [
+        {"en": "If I had listened, I'd know what to do now.", "pt": "Se tivesse ouvido, saberia o que fazer agora."},
+        {"en": "If only she came tomorrow, everything would be better.", "pt": "Se ao menos viesse amanhã, tudo estaria melhor."},
+        {"en": "Had we invested earlier, we'd be rich today.", "pt": "Se tivéssemos investido antes, seríamos ricos hoje."}
+      ],
+      "quiz": [
+        {"q": "Past condition + present result em qual conditional?", "options": ["1ª", "2ª", "Mista"], "answer": 2},
+        {"q": "Complete: 'If I had tried, I _____ (know).'", "options": ["would know", "would have known", "knew"], "answer": 0},
+        {"q": "If only expressa qual sentimento?", "options": ["Alegria", "Arrependimento", "Esperança"], "answer": 1}
+      ]
+    }
+  },
+  "vocabulary": {
+    "vocab1": {
+      "subtitle": "Demand, Insist & Requirement Verbs",
+      "words": [
+        ["demand", "/dɪˈmænd/", "exigir"],
+        ["insist", "/ɪnˈsɪst/", "insistir"],
+        ["require", "/rɪˈkwaɪr/", "requerer"],
+        {"en": "request", "/rɪˈkwest/", "solicitar"},
+        {"en": "suggest", "/səˈdʒest/", "sugerir"},
+        {"en": "recommend", "/ˌrek.əˈmend/", "recomendar"},
+        {"en": "propose", "/prəˈpoʊz/", "propor"},
+        {"en": "mandate", "/ˈmæn.deɪt/", "mandar/exigir"},
+        {"en": "decree", "/dɪˈkriː/", "decretar"},
+        {"en": "specify", "/ˈspes.ə.faɪ/", "especificar"}
+      ],
+      "qa": [
+        {"q": "How do you say 'exigir' in English?", "a": "You say: demand."},
+        {"q": "What word means 'insistir'?", "a": "You say: insist."},
+        {"q": "How do you say 'requerer' in English?", "a": "You say: require."},
+        {"q": "What word means 'sugerir'?", "a": "You say: suggest."},
+        {"q": "How do you say 'recomendar' in English?", "a": "You say: recommend."}
+      ]
+    },
+    "vocab2": {
+      "subtitle": "Importance & Necessity Adjectives",
+      "words": [
+        ["essential", "/ɪˈsen.ʃəl/", "essencial"],
+        ["vital", "/ˈvaɪ.təl/", "vital"],
+        {"en": "crucial", "/ˈkruː.ʃəl/", "crucial"},
+        {"en": "important", "/ɪmˈpɔr.tənt/", "importante"},
+        {"en": "necessary", "/ˈnes.ə.ser.i/", "necessário"},
+        {"en": "imperative", "/ɪmˈper.ə.tɪv/", "imperativo"},
+        {"en": "urgent", "/ˈɝː.dʒənt/", "urgente"},
+        {"en": "critical", "/ˈkrɪt.ɪ.kəl/", "crítico"},
+        {"en": "mandatory", "/ˈmæn.də.tɔr.i/", "obrigatório"},
+        {"en": "compulsory", "/kəmˈpʌl.sər.i/", "compulsório"}
+      ],
+      "qa": [
+        {"q": "How do you say 'essencial' in English?", "a": "You say: essential."},
+        {"q": "What word means 'vital'?", "a": "You say: vital."},
+        {"q": "How do you say 'crucial' in English?", "a": "You say: crucial."},
+        {"q": "What word means 'necessário'?", "a": "You say: necessary."},
+        {"q": "How do you say 'urgente' in English?", "a": "You say: urgent."}
+      ]
+    },
+    "vocab3": {
+      "subtitle": "Wish & Desire Expressions",
+      "words": [
+        ["wish", "/wɪʃ/", "gostaria"],
+        ["desire", "/dɪˈzaɪr/", "desejar"],
+        {"en": "hope", "/hoʊp/", "esperar"},
+        {"en": "dream", "/driːm/", "sonhar"],
+        {"en": "aspire", "/əˈspaɪr/", "aspirar"],
+        {"en": "yearn", "/jɝːn/", "anseiar"],
+        {"en": "long for", "/lɔːŋ fɔːr/", "anseiar por"],
+        {"en": "crave", "/kreɪv/", "desejar intensamente"],
+        {"en": "pine for", "/paɪn fɔːr/", "suspirar por"],
+        {"en": "regret", "/rɪˈɡret/", "lamentar"}
+      ],
+      "qa": [
+        {"q": "How do you say 'gostaria' in English?", "a": "You say: wish."},
+        {"q": "What word means 'desejar'?", "a": "You say: desire."},
+        {"q": "How do you say 'sonhar' in English?", "a": "You say: dream."},
+        {"q": "What word means 'aspirar'?", "a": "You say: aspire."},
+        {"q": "How do you say 'anseiar' in English?", "a": "You say: yearn."}
+      ]
+    },
+    "vocab4": {
+      "subtitle": "Contrary-to-Fact & Hypothetical Words",
+      "words": [
+        ["contrary", "/ˈkɑːn.trer.i/", "contrário"],
+        ["hypothetical", "/ˌhaɪ.pəˈθet.ɪ.kəl/", "hipotético"],
+        {"en": "unreal", "/ʌnˈriːl/", "irreal"},
+        {"en": "imaginary", "/ɪˈmæd.ʒə.ner.i/", "imaginário"],
+        {"en": "fictitious", "/fɪkˈtɪʃ.əs/", "fictício"],
+        {"en": "counterfactual", "/ˌkaʊn.tər.ˈfæk.tʃu.əl/", "contrafactual"],
+        {"en": "contrary to fact", "/kənˈtrer.i tə fækt/", "contra aos fatos"],
+        {"en": "not the case", "/nɑːt ðə keɪs/", "não é o caso"],
+        {"en": "if it were", "/ɪf ɪt wɝː/", "se fosse"],
+        {"en": "were it", "/wɝː ɪt/", "fosse"}
+      ],
+      "qa": [
+        {"q": "How do you say 'contrário' in English?", "a": "You say: contrary."},
+        {"q": "What word means 'hipotético'?", "a": "You say: hypothetical."},
+        {"q": "How do you say 'irreal' in English?", "a": "You say: unreal."},
+        {"q": "What word means 'imaginário'?", "a": "You say: imaginary."},
+        {"q": "How do you say 'fictício' in English?", "a": "You say: fictitious."}
+      ]
+    },
+    "vocab5": {
+      "subtitle": "Formal & Legal Language",
+      "words": [
+        ["hereby", "/hɪrˈbaɪ/", "por este meio"],
+        ["thereupon", "/ðer.əˈpɑːn/", "sobre isso"],
+        {"en": "henceforth", "/ˌhens.ˈfɔːrθ/", "de agora em diante"],
+        {"en": "thereof", "/ðer.ˈʌv/", "disso"],
+        {"en": "whereof", "/wer.ˈʌv/", "do qual"],
+        {"en": "moreover", "/mɔrˈoʊ.vər/", "além disso"],
+        {"en": "accordingly", "/əˈkɔr.dɪŋ.li/", "de acordo"],
+        {"en": "court", "/kɔːrt/", "tribunal"],
+        {"en": "decree", "/dɪˈkriː/", "decreto"],
+        {"en": "statute", "/ˈstæt.uːt/", "lei/decreto"}
+      ],
+      "qa": [
+        {"q": "How do you say 'por este meio' in English?", "a": "You say: hereby."},
+        {"q": "What word means 'sobre isso'?", "a": "You say: thereupon."},
+        {"q": "How do you say 'de agora em diante' in English?", "a": "You say: henceforth."},
+        {"q": "What word means 'disso'?", "a": "You say: thereof."},
+        {"q": "How do you say 'além disso' in English?", "a": "You say: moreover."}
+      ]
+    },
+    "vocab6": {
+      "subtitle": "Regret & Reflection Words",
+      "words": [
+        ["regret", "/rɪˈɡret/", "lamentar"],
+        ["shame", "/ʃeɪm/", "pena"],
+        {"en": "pity", "/ˈpɪt.i/", "pena"],
+        {"en": "unfortunate", "/ʌnˈfɔr.tʃə.nət/", "infeliz"],
+        {"en": "too bad", "/tuː bæd/", "que pena"],
+        {"en": "worse", "/wɝːs/", "pior"],
+        {"en": "should have", "/ˈʃʊd həv/", "deveria ter"],
+        {"en": "if only", "/ɪf ˈoʊn.li/", "se ao menos"],
+        {"en": "would have", "/ˈwʊd həv/", "teria"],
+        {"en": "could have", "/ˈkʊd həv/", "poderia ter"}
+      ],
+      "qa": [
+        {"q": "How do you say 'lamentar' in English?", "a": "You say: regret."},
+        {"q": "What word means 'pena'?", "a": "You say: shame or pity."},
+        {"q": "How do you say 'infeliz' in English?", "a": "You say: unfortunate."},
+        {"q": "What phrase means 'que pena'?", "a": "You say: too bad."},
+        {"q": "How do you say 'se ao menos' in English?", "a": "You say: if only."}
+      ]
+    }
+  },
+  "activities": {
+    "cloze": {
+      "instructions": "Complete as 20 frases com subjuntivo apropriado.",
+      "wordbank": ["be", "go", "know", "understand", "attend", "arrive", "complete", "consider", "were", "had", "should", "were you", "had known", "study", "come", "leave", "help", "happen", "prepare", "accept"],
+      "questions": [
+        {"pre": "I demand that he ", "gap": "be", "post": "present at the meeting."},
+        {"pre": "It's essential that she ", "gap": "arrive", "post": "early tomorrow."},
+        {"pre": "We suggest that they ", "gap": "consider", "post": "other options carefully."},
+        {"pre": "It's vital that everyone ", "gap": "understand", "post": "the new policy."},
+        {"pre": "I wish I ", "gap": "were", "post": "taller and stronger."},
+        {"pre": "She wishes she ", "gap": "had known", "post": "about this earlier."},
+        {"pre": "If I ", "gap": "were you", "post": ", I would accept now."},
+        {"pre": "If she ", "gap": "had studied", "post": ", she would know."},
+        {"pre": "The court ordered that justice ", "gap": "be", "post": "served immediately."},
+        {"pre": "It's crucial that this matter ", "gap": "be", "post": "investigated thoroughly."},
+        {"pre": "They wish they could ", "gap": "travel", "post": "around the world."},
+        {"pre": "I recommend that you ", "gap": "attend", "post": "the conference next week."},
+        {"pre": "It's important that we ", "gap": "prepare", "post": "for all possibilities."},
+        {"pre": "If only he ", "gap": "come", "post": ", everything would improve."},
+        {"pre": "The boss decreed that all reports ", "gap": "be", "post": "submitted by Friday."},
+        {"pre": "I propose that funding ", "gap": "be", "post": "allocated fairly."},
+        {"pre": "She wishes she ", "gap": "had left", "post": "when she had the chance."},
+        {"pre": "If I had listened, I ", "gap": "would know", "post": " what to do now."},
+        {"pre": "It's imperative that everyone ", "gap": "accept", "post": "these new rules."},
+        {"pre": "The committee requires that all members ", "gap": "attend", "post": "every important meeting."}
+      ]
+    },
+    "dictation": {
+      "instructions": "Ouça e transcreva as 20 frases com subjuntivo.",
+      "items": [
+        "I absolutely demand that he be present at the meeting.",
+        "It is essential that she arrive early tomorrow morning.",
+        "We strongly suggest that they consider all options.",
+        "It is vital that everyone understand the new policy.",
+        "I wish I were taller and much stronger.",
+        "She wishes she had known about this so much earlier.",
+        "If I were you, I would definitely accept now.",
+        "If she had studied hard, she would know the answer.",
+        "The court ordered that justice be served immediately.",
+        "It is crucial that this matter be investigated thoroughly.",
+        "They wish they could travel around the entire world.",
+        "I recommend that you attend the conference next week.",
+        "It is important that we prepare for all possibilities.",
+        "If only he would come, everything would improve.",
+        "The boss decrees that all reports be submitted by Friday.",
+        "I propose that funding be allocated fairly and equally.",
+        "She wishes she had left when she had the perfect chance.",
+        "If I had listened, I would know what to do right now.",
+        "It is imperative that everyone accept these new rules.",
+        "The committee requires that all members attend every meeting."
+      ]
+    },
+    "match": {
+      "instructions": "Conecte cada estrutura de subjuntivo com sua função.",
+      "pairs": [
+        {"a": "Demand that + base verb", "b": "Mandative subjunctive"},
+        {"a": "It's essential that + base verb", "b": "Importance subjunctive"},
+        {"a": "I wish + past", "b": "Contrary-to-fact wish"},
+        {"a": "If + past + would", "b": "Present contrary condition"},
+        {"a": "If + had + PP + would", "b": "Past contrary condition"},
+        {"a": "The court ordered that", "b": "Formal legal subjunctive"},
+        {"a": "Insist that she attend", "b": "Mandative subjunctive"},
+        {"a": "If I were you", "b": "Hypothetical inversion"},
+        {"a": "She would have gone", "b": "Past unreal result"},
+        {"a": "Wish + could + verb", "b": "Impossible desire"},
+        {"a": "It's crucial that", "b": "Importance/necessity"},
+        {"a": "If only he came", "b": "Regret/wish for change"},
+        {"a": "Recommend that + base", "b": "Suggestion subjunctive"},
+        {"a": "Had I known", "b": "Inversion past subjunctive"},
+        {"a": "She demands + be done", "b": "Passive mandative"},
+        {"a": "I wish I were", "b": "Unreal identity wish"},
+        {"a": "If she had studied", "b": "Past condition hypothesis"},
+        {"a": "Were it not for", "b": "Formal contrary expression"},
+        {"a": "The decree that + base", "b": "Legal formal subjunctive"},
+        {"a": "I wish + had + PP", "b": "Past regret expression"}
+      ]
+    },
+    "quiz": {
+      "instructions": "Responda as 20 perguntas sobre subjuntivo.",
+      "questions": [
+        {"q": "Mandative subjuntivo após qual verbo?", "options": ["a) go", "b) demand", "c) sleep"], "answer": "b"},
+        {"q": "Complete: 'I demand that he _____ (be) present.'", "options": ["a) is", "b) be", "c) to be"], "answer": "b"},
+        {"q": "Wish + qual tempo para presente irreal?", "options": ["a) present", "b) past", "c) future"], "answer": "b"},
+        {"q": "Complete: 'I wish I _____ (be) taller.'", "options": ["a) am", "b) were", "c) will be"], "answer": "b"},
+        {"q": "If + past + would = qual tipo?", "options": ["a) real", "b) irreal presente", "c) irreal passado"], "answer": "b"},
+        {"q": "Complete: 'If I _____ (be) you, I'd go.'", "options": ["a) am", "b) were", "c) would be"], "answer": "b"},
+        {"q": "Contrary-to-fact = contrário ao ?", "options": ["a) desejo", "b) fato", "c) futuro"], "answer": "b"},
+        {"q": "Legal/formal subjuntivo em qual contexto?", "options": ["a) casual", "b) courts/contracts", "c) crianças"], "answer": "b"},
+        {"q": "Complete: 'The court ordered that justice _____ (serve).'", "options": ["a) serves", "b) be served", "c) served"], "answer": "b"},
+        {"q": "It's essential that = ?", "options": ["a) possível", "b) desejável", "c) necessário"], "answer": "c"},
+        {"q": "If only = ?", "options": ["a) se", "b) se ao menos", "c) quando"], "answer": "b"},
+        {"q": "Complete: 'If only he _____ (come) tomorrow.'", "options": ["a) comes", "b) came", "c) would come"], "answer": "b"},
+        {"q": "Had I known = Past subjunctive com ?", "options": ["a) inversion", "b) negação", "c) duração"], "answer": "a"},
+        {"q": "Wish + had + PP = desejo de qual tempo?", "options": ["a) presente", "b) passado", "c) futuro"], "answer": "b"},
+        {"q": "Qual NÃO é verbo de mandativa?", "options": ["a) demand", "b) suggest", "c) love"], "answer": "c"},
+        {"q": "If + had + PP + would have = ?", "options": ["a) present irreal", "b) past irreal", "c) future"], "answer": "b"},
+        {"q": "Complete: 'She _____ (wish) she had left.'", "options": ["a) wish", "b) wishes", "c) wishing"], "answer": "b"},
+        {"q": "Imperative subjuntivo usa qual forma?", "options": ["a) -ing", "b) base verb", "c) -ed"], "answer": "b"},
+        {"q": "Were it = qual estrutura?", "options": ["a) normal", "b) inversion", "c) negação"], "answer": "b"},
+        {"q": "Subjuntivo expressa qual tipo de situação?", "options": ["a) factual", "b) necessária/irreal", "c) impossível"], "answer": "b"}
+      ]
+    },
+    "final_quiz": {
+      "instructions": "Responda as 20 perguntas finais sobre subjuntivo.",
+      "questions": [
+        {"q": "Por que usar subjuntivo mandativo?", "options": ["a) Som naturale", "b) Formalidade", "c) Ênfase de comando"], "answer": "c"},
+        {"q": "Qual estrutura é MAIS formal?", "options": ["a) he is", "b) he be", "c) he do be"], "answer": "b"},
+        {"q": "I wish + qual tempo contradiz realidade?", "options": ["a) present tense", "b) past tense", "c) ambas"], "answer": "b"},
+        {"q": "If I were king (não sou) = qual tipo?", "options": ["a) possível", "b) impossível", "c) passado"], "answer": "b"},
+        {"q": "Complete perfeitamente: 'demand that it ___'", "options": ["a) be done", "b) is done", "c) do"], "answer": "a"},
+        {"q": "Contrary-to-fact em qual contexto?", "options": ["a) narrativa", "b) hipotética", "c) factual"], "answer": "b"},
+        {"q": "Legal subjuntivo usa qual forma?", "options": ["a) -ing", "b) passive + base", "c) -ed"], "answer": "b"},
+        {"q": "If she had worked, she _____ (know) now.", "options": ["a) would know", "b) will know", "c) would have known"], "answer": "a"},
+        {"q": "Qual ordinal?: (1) wish (2) demand (3) hypothetical", "options": ["a) 1,2,3", "b) 2,1,3", "c) 3,1,2"], "answer": "a"},
+        {"q": "She demands that we _____ (acknowledge).", "options": ["a) acknowledge", "b) acknowledges", "c) acknowledged"], "answer": "a"},
+        {"q": "If only + qual tempo expresa regret?", "options": ["a) presente", "b) passado", "c) futuro"], "answer": "c"},
+        {"q": "Were I in power, I _____ (change) things.", "options": ["a) would change", "b) will change", "c) change"], "answer": "a"},
+        {"q": "Mandativo + que vem após DEMAND?", "options": ["a) o sujeito", "b) that", "c) base verb"], "answer": "b"},
+        {"q": "Formal legal: 'decree that all be' = ?", "options": ["a) casual", "b) contrato", "c) histórico"], "answer": "b"},
+        {"q": "I wish I _____ (have) more time.", "options": ["a) have", "b) had", "c) would have"], "answer": "b"},
+        {"q": "Inversion: Had we known = If we____", "options": ["a) know", "b) had known", "c) knew"], "answer": "b"},
+        {"q": "Qual melhor completa: 'It's crucial____'", "options": ["a) you know", "b) that you know", "c) you to know"], "answer": "b"},
+        {"q": "If I had listened, I _____ (avoid) this.", "options": ["a) would avoid", "b) would have avoided", "c) avoid"], "answer": "b"},
+        {"q": "Mandative usada em qual documento?", "options": ["a) casual chat", "b) legal/formal", "c) infantil"], "answer": "b"},
+        {"q": "Qual sintetiza TODAS as formas subjuntivas?", "options": ["a) comando", "b) irrealidade/desejos/necessidade", "c) perfeição"], "answer": "b"}
+      ]
+    }
+  }
+}

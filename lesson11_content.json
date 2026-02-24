@@ -1,0 +1,359 @@
+{
+  "lesson_number": 11,
+  "topic": "Alternatives to If",
+  "subtitle": "Conditional Conjunctions & Alternatives",
+  "grammar": {
+    "grammar1": {
+      "title": "Unless - Negação Condicional",
+      "explanation": "Unless = se não. Expressa ausência de condição. Unless you study, you won't pass = If you don't study, you won't pass.",
+      "formula": "Unless + subject + verb / Clause + unless + subject + verb",
+      "examples": [
+        {"en": "Unless you study, you won't pass.", "pt": "Se você não estudar, não passará."},
+        {"en": "I won't go unless you come with me.", "pt": "Não vou a menos que você venha comigo."},
+        {"en": "Unless she calls, we'll assume it's cancelled.", "pt": "A menos que ela ligue, assumiremos que foi cancelado."}
+      ],
+      "quiz": [
+        {"q": "Unless significa?", "options": ["se", "se não", "quando"], "answer": 1},
+        {"q": "Complete: 'Unless you _____, I'll leave.'", "options": ["come", "coming", "came"], "answer": 0},
+        {"q": "Unless expressa qual tipo de condição?", "options": ["Positiva", "Negativa", "Neutra"], "answer": 1}
+      ]
+    },
+    "grammar2": {
+      "title": "Provided That / Providing That",
+      "explanation": "Provided/Providing that = contanto que. Expressa condição formal. Você pode ir provided you return by midnight.",
+      "formula": "Provided/Providing (that) + subject + verb + main clause",
+      "examples": [
+        {"en": "You can go provided you return by midnight.", "pt": "Você pode ir contanto que retorne à meia-noite."},
+        {"en": "She'll help providing that you ask her.", "pt": "Ela ajudará contanto que você peça."},
+        {"en": "Provided that we have budget, we'll start.", "pt": "Contanto que tenhamos orçamento, começaremos."}
+      ],
+      "quiz": [
+        {"q": "Provided that é formal ou casual?", "options": ["Casual", "Formal", "Neutra"], "answer": 1},
+        {"q": "Sinônimo de 'Provided that'?", "options": ["Unless", "If", "Providing that"], "answer": 2},
+        {"q": "Complete: 'Provided you _____, I'll agree.'", "options": ["promise", "promised", "promising"], "answer": 0}
+      ]
+    },
+    "grammar3": {
+      "title": "On Condition That / In That Case",
+      "explanation": "On condition that = com a condição de que. Expressa muito formal, quase legal. In that case = nesse caso (resposta condicional).",
+      "formula": "On condition that + formal agreement / Preposición + that + condition",
+      "examples": [
+        {"en": "He'll accept on condition that we raise his salary.", "pt": "Ele aceitará com a condição de que aumentemos seu salário."},
+        {"en": "In that case, I'll postpone the meeting.", "pt": "Nesse caso, adiarei a reunião."},
+        {"en": "We agree on condition that you sign the contract.", "pt": "Concordamos com a condição de que você assine o contrato."}
+      ],
+      "quiz": [
+        {"q": "On condition that é qual tipo de contexto?", "options": ["Casual", "Legal/formal", "Neutra"], "answer": 1},
+        {"q": "In that case significa?", "options": ["nesse caso", "em qualquer caso", "de qualquer forma"], "answer": 0},
+        {"q": "Complete: 'On condition _____ you arrive early.'", "options": ["that", "if", "unless"], "answer": 0}
+      ]
+    },
+    "grammar4": {
+      "title": "Supposing / Suppose (Casual Condition)",
+      "explanation": "Supposing/Suppose = e se / suponha. Casual, conversacional. Suppose he doesn't come?",
+      "formula": "Supposing/Suppose + subject + verb + ... / ... if + subject + verb",
+      "examples": [
+        {"en": "Suppose he doesn't come tomorrow, what happens?", "pt": "E se ele não vier amanhã, o que acontece?"},
+        {"en": "Supposing you won the lottery, what would you do?", "pt": "Suponha que você ganhasse na loteria, o que faria?"},
+        {"en": "Suppose they reject the proposal. What's the plan?", "pt": "Suponha que rejuitem a proposta. Qual é o plano?"}
+      ],
+      "quiz": [
+        {"q": "Supposing é casual ou formal?", "options": ["Formal", "Casual", "Neutra"], "answer": 1},
+        {"q": "Complete: 'Supposing he _____ (not come)?'", "options": ["comes", "doesn't come", "came"], "answer": 1},
+        {"q": "Não equivalente: Supposing = If ou Unless?", "options": ["If", "Unless", "Nenhum exato"], "answer": 0}
+      ]
+    },
+    "grammar5": {
+      "title": "In Case / Lest / For Fear (That)",
+      "explanation": "In case = no caso de. Lest/For fear that = para que não. Prevenção: Bring an umbrella in case it rains.",
+      "formula": "In case + subject + verb / Lest + subject + should + verb / For fear that + subject + verb",
+      "examples": [
+        {"en": "Bring an umbrella in case it rains.", "pt": "Leve um guarda-chuva no caso de chover."},
+        {"en": "We left early lest we miss the train.", "pt": "Saímos cedo para que não perdêssemos o trem."},
+        {"en": "He whispered for fear that she might hear.", "pt": "Ele sussurrou com medo de que ela pudesse ouvir."}
+      ],
+      "quiz": [
+        {"q": "In case expressa qual tipo?", "options": ["Obrigação", "Prevenção", "Permissão"], "answer": 1},
+        {"q": "Lest significa?", "options": ["a menos que", "para que não", "se"], "answer": 1},
+        {"q": "Complete: 'For fear that she _____ (find out).'", "options": ["finds out", "should find out", "found"], "answer": 0}
+      ]
+    },
+    "grammar6": {
+      "title": "As Long As / So Long As (Duration Condition)",
+      "explanation": "As long as = desde que / contanto que. Expressa duração: You can stay as long as you want.",
+      "formula": "As long as/So long as + subject + verb",
+      "examples": [
+        {"en": "You can stay as long as you want.", "pt": "Você pode ficar enquanto quiser."},
+        {"en": "So long as you work hard, you'll succeed.", "pt": "Contanto que trabalhe duro, terá sucesso."},
+        {"en": "They're friends as long as they trust each other.", "pt": "Eles são amigos enquanto se confiam."}
+      ],
+      "quiz": [
+        {"q": "As long as expressa qual contexto?", "options": ["Formal", "Duração/continuidade", "Negação"], "answer": 1},
+        {"q": "Sinônimo: As long as = ?", "options": ["If", "So long as", "Unless"], "answer": 1},
+        {"q": "Complete: 'As long _____ you're honest, we agree.'", "options": ["if", "as", "that"], "answer": 1}
+      ]
+    }
+  },
+  "vocabulary": {
+    "vocab1": {
+      "subtitle": "Alternative Conditional Conjunctions",
+      "words": [
+        ["unless", "/ʌnˈles/", "a menos que"],
+        ["provided", "/prəˈvaɪ.dɪd/", "contanto que"],
+        ["providing", "/prəˈvaɪ.dɪŋ/", "contanto que"],
+        {"en": "as long as", "/æz lɔːŋ æz/", "enquanto"},
+        {"en": "so long as", "/soʊ lɔːŋ æz/", "contanto que"},
+        {"en": "supposing", "/səˈpoʊ.zɪŋ/", "suponha"},
+        {"en": "suppose", "/səˈpoʊz/", "suponha"},
+        {"en": "in case", "/ɪn keɪs/", "no caso de"},
+        {"en": "lest", "/lest/", "para que não"},
+        {"en": "for fear that", "/fər fɪr ðæt/", "com medo de que"}
+      ],
+      "qa": [
+        {"q": "How do you say 'a menos que' in English?", "a": "You say: unless."},
+        {"q": "What word means 'contanto que' (formal)?", "a": "You say: provided or providing."},
+        {"q": "How do you say 'enquanto' in English?", "a": "You say: as long as."},
+        {"q": "What word means 'suponha' (casual)?", "a": "You say: supposing or suppose."},
+        {"q": "How do you say 'para que não' in English?", "a": "You say: lest."}
+      ]
+    },
+    "vocab2": {
+      "subtitle": "Formal Condition Expressions",
+      "words": [
+        ["on condition", "/ɑːn kənˈdɪʃ.ən/", "com a condição"],
+        ["in that case", "/ɪn ðæt keɪs/", "nesse caso"],
+        {"en": "agreement", "/əˈɡriː.mənt/", "acordo"},
+        {"en": "contract", "/ˈkɑːn.trækt/", "contrato"},
+        {"en": "legal", "/ˈliː.ɡəl/", "legal"},
+        {"en": "formal", "/ˈfɔːr.məl/", "formal"},
+        {"en": "requirement", "/rɪˈkwaɪ.ər.mənt/", "requisito"},
+        {"en": "stipulation", "/ˌstɪp.jəˈleɪ.ʃən/", "estipulação"},
+        {"en": "commitment", "/kəˈmɪt.mənt/", "compromisso"},
+        {"en": "obligation", "/ˌɑːb.lɪˈɡeɪ.ʃən/", "obrigação"}
+      ],
+      "qa": [
+        {"q": "How do you say 'com a condição' in English?", "a": "You say: on condition."},
+        {"q": "What word means 'nesse caso'?", "a": "You say: in that case."},
+        {"q": "How do you say 'acordo' in English?", "a": "You say: agreement."},
+        {"q": "What word means 'contrato'?", "a": "You say: contract."},
+        {"q": "How do you say 'requisito' in English?", "a": "You say: requirement."}
+      ]
+    },
+    "vocab3": {
+      "subtitle": "Casual & Hypothetical Expressions",
+      "words": [
+        ["imagine", "/ɪˈmæd.ʒɪn/", "imagine"],
+        ["suppose", "/səˈpoʊz/", "suponha"],
+        {"en": "assume", "/əˈsuːm/", "suponha"},
+        {"en": "pretend", "/prɪˈtend/", "finja"},
+        {"en": "hypothetical", "/ˌhaɪ.pəˈθet.ɪ.kəl/", "hipotético"},
+        {"en": "scenario", "/səˈner.i.oʊ/", "cenário"},
+        {"en": "situation", "/ˌsɪt.ʃuˈeɪ.ʃən/", "situação"},
+        {"en": "possibility", "/ˌpɑːs.əˈbɪl.ə.ti/", "possibilidade"},
+        {"en": "chance", "/tʃæns/", "chance"},
+        {"en": "probability", "/ˌprɑːb.əˈbɪl.ə.ti/", "probabilidade"}
+      ],
+      "qa": [
+        {"q": "How do you say 'imagine' in English?", "a": "You say: imagine."},
+        {"q": "What word means 'suponha'?", "a": "You say: suppose."},
+        {"q": "How do you say 'hipotético' in English?", "a": "You say: hypothetical."},
+        {"q": "What word means 'cenário'?", "a": "You say: scenario."},
+        {"q": "How do you say 'possibilidade' in English?", "a": "You say: possibility."}
+      ]
+    },
+    "vocab4": {
+      "subtitle": "Prevention & Precaution Words",
+      "words": [
+        ["prevent", "/prɪˈvent/", "prevenir"],
+        ["precaution", "/prɪˈkɔː.ʃən/", "precaução"],
+        {"en": "protection", "/prəˈtek.ʃən/", "proteção"},
+        {"en": "safety", "/ˈseɪf.ti/", "segurança"},
+        {"en": "security", "/sɪˈkjʊr.ə.ti/", "segurança"},
+        {"en": "insurance", "/ɪnˈʃʊr.əns/", "seguro"},
+        {"en": "backup", "/ˈbæk.ʌp/", "backup"},
+        {"en": "alternative", "/ɔːlˈtɝː.nə.tɪv/", "alternativa"},
+        {"en": "plan B", "/plæn biː/", "plano B"},
+        {"en": "emergency", "/ɪˈmɝː.dʒən.si/", "emergência"}
+      ],
+      "qa": [
+        {"q": "How do you say 'prevenir' in English?", "a": "You say: prevent."},
+        {"q": "What word means 'precaução'?", "a": "You say: precaution."},
+        {"q": "How do you say 'proteção' in English?", "a": "You say: protection."},
+        {"q": "What word means 'seguro'?", "a": "You say: insurance."},
+        {"q": "How do you say 'alternativa' in English?", "a": "You say: alternative."}
+      ]
+    },
+    "vocab5": {
+      "subtitle": "Duration & Continuity Words",
+      "words": [
+        ["duration", "/duˈreɪ.ʃən/", "duração"],
+        ["continues", "/kənˈtɪn.juːz/", "continua"],
+        {"en": "continues", "/kənˈtɪn.juːz/", "continua"},
+        {"en": "maintains", "/meɪnˈteɪnz/", "mantém"},
+        {"en": "persists", "/pərˈsɪsts/", "persiste"},
+        {"en": "endures", "/ɪnˈdʊrz/", "dura"},
+        {"en": "permanent", "/ˈpɝː.mən.ənt/", "permanente"},
+        {"en": "temporary", "/ˈtem.pə.rer.i/", "temporário"},
+        {"en": "meanwhile", "/ˈmin.waɪl/", "enquanto isso"},
+        {"en": "throughout", "/θruːˈaʊt/", "durante"}
+      ],
+      "qa": [
+        {"q": "How do you say 'duração' in English?", "a": "You say: duration."},
+        {"q": "What word means 'continua'?", "a": "You say: continues."},
+        {"q": "How do you say 'mantém' in English?", "a": "You say: maintains."},
+        {"q": "What word means 'permanente'?", "a": "You say: permanent."},
+        {"q": "How do you say 'durante' in English?", "a": "You say: throughout."}
+      ]
+    },
+    "vocab6": {
+      "subtitle": "Trust & Relationship Words",
+      "words": [
+        ["trust", "/trʌst/", "confiança"],
+        ["confidence", "/ˈkɑːn.fɪ.dens/", "confiança"],
+        {"en": "rely", "/rɪˈlaɪ/", "contar com"},
+        {"en": "depend", "/dɪˈpend/", "depender"},
+        {"en": "loyalty", "/ˈlɔɪ.əl.ti/", "lealdade"},
+        {"en": "faithful", "/ˈfeɪθ.fəl/", "fiel"},
+        {"en": "honest", "/ˈɑːn.əst/", "honesto"},
+        {"en": "truthful", "/ˈtruːθ.fəl/", "veraz"},
+        {"en": "reliable", "/rɪˈlaɪ.ə.bəl/", "confiável"},
+        {"en": "dependable", "/dɪˈpen.də.bəl/", "dependável"}
+      ],
+      "qa": [
+        {"q": "How do you say 'confiança' in English?", "a": "You say: trust or confidence."},
+        {"q": "What word means 'contar com'?", "a": "You say: rely."},
+        {"q": "How do you say 'lealdade' in English?", "a": "You say: loyalty."},
+        {"q": "What word means 'fiel'?", "a": "You say: faithful."},
+        {"q": "How do you say 'honesto' in English?", "a": "You say: honest."}
+      ]
+    }
+  },
+  "activities": {
+    "cloze": {
+      "instructions": "Complete as 20 frases com alternativas a 'if'.",
+      "wordbank": ["unless", "provided that", "providing that", "as long as", "so long as", "in case", "supposing", "suppose", "on condition that", "lest", "in that case", "for fear that", "unless you", "provided you", "as long as you", "so long as you", "supposing they", "in case it", "on condition that we", "unless we"],
+      "questions": [
+        {"pre": "", "gap": "unless", "post": "you study hard, you won't pass."},
+        {"pre": "She'll help ", "gap": "provided that", "post": "you ask her nicely."},
+        {"pre": "", "gap": "as long as", "post": "you're honest, I'll trust you."},
+        {"pre": "They're friends ", "gap": "so long as", "post": "they support each other."},
+        {"pre": "He whispered ", "gap": "for fear that", "post": "someone might hear him."},
+        {"pre": "We left early ", "gap": "lest", "post": "we miss the train."},
+        {"pre": "", "gap": "Supposing", "post": "he doesn't come tomorrow, what happens?"},
+        {"pre": "Bring an umbrella ", "gap": "in case", "post": "it rains this afternoon."},
+        {"pre": "", "gap": "On condition that", "post": "you arrive on time, we'll start."},
+        {"pre": "", "gap": "In that case", "post": "I'll cancel the meeting postponement."},
+        {"pre": "", "gap": "Unless you", "post": "hurry, we'll be late for work."},
+        {"pre": "You can go ", "gap": "provided you", "post": "return by midnight sharp."},
+        {"pre": "We'll continue ", "gap": "as long as you", "post": "remain focused on the goal."},
+        {"pre": "Keep it secret ", "gap": "lest", "post": "she find out accidentally."},
+        {"pre": "", "gap": "Suppose they", "post": "reject our proposal today."},
+        {"pre": "I save money ", "gap": "in case", "post": "an emergency happens soon."},
+        {"pre": "", "gap": "On condition that we", "post": "receive approval, we'll proceed."},
+        {"pre": "Check everything twice ", "gap": "for fear that", "post": "we make expensive mistakes."},
+        {"pre": "", "gap": "So long as you", "post": "work hard, success is guaranteed."},
+        {"pre": "", "gap": "Unless we", "post": "act quickly, the opportunity disappears."}
+      ]
+    },
+    "dictation": {
+      "instructions": "Ouça e transcreva as 20 frases com alternativas a 'if'.",
+      "items": [
+        "Unless you study hard, you will definitely not pass the test.",
+        "She will help you provided that you ask her very nicely.",
+        "As long as you are honest with me, I will trust you.",
+        "They remain friends so long as they support each other.",
+        "He whispered for fear that someone might hear him clearly.",
+        "We left very early lest we miss the early morning train.",
+        "Supposing he doesn't come tomorrow, what will happen?",
+        "Bring an umbrella in case it rains this afternoon.",
+        "On condition that you arrive on time, we will start.",
+        "In that case, I will cancel and postpone the meeting.",
+        "Unless you hurry, we will be late for work.",
+        "You can go provided you return by midnight.",
+        "We will continue as long as you remain focused.",
+        "Keep it secret lest she finds out by accident.",
+        "Suppose they reject our proposal today, what happens?",
+        "I save money in case an emergency happens soon.",
+        "On condition that we receive approval, we will proceed.",
+        "Check everything twice for fear that we make expensive mistakes.",
+        "So long as you work hard, success is guaranteed.",
+        "Unless we act quickly, the opportunity will disappear."
+      ]
+    },
+    "match": {
+      "instructions": "Conecte cada alternativa condicional com seu significado.",
+      "pairs": [
+        {"a": "Unless", "b": "A menos que (negação)"},
+        {"a": "Provided that", "b": "Contanto que (formal)"},
+        {"a": "As long as", "b": "Enquanto (duração)"},
+        {"a": "Supposing", "b": "Suponha (casual)"},
+        {"a": "In case", "b": "No caso de (prevenção)"},
+        {"a": "Lest", "b": "Para que não (medo)"},
+        {"a": "On condition that", "b": "Com a condição de que"},
+        {"a": "In that case", "b": "Nesse caso (resposta)"},
+        {"a": "So long as", "b": "Contanto que (duração)"},
+        {"a": "For fear that", "b": "Com medo de que"},
+        {"a": "Unless = If not", "b": "Negação condicional"},
+        {"a": "Provided you attend", "b": "Contanto que você compareça"},
+        {"a": "As long as it works", "b": "Enquanto funcionar"},
+        {"a": "Supposing they come", "b": "E se eles vierem?"},
+        {"a": "In case of rain", "b": "No caso de chuva"},
+        {"a": "Lest we forget", "b": "Para que não esqueçamos"},
+        {"a": "On one condition", "b": "Com uma condição"},
+        {"a": "I prepared alternatives", "b": "Preparei alternativas"},
+        {"a": "They stayed confident", "b": "Ficaram confiantes"},
+        {"a": "The rule continues", "b": "A regra continua valendo"}
+      ]
+    },
+    "quiz": {
+      "instructions": "Responda as 20 perguntas sobre alternativas a 'if'.",
+      "questions": [
+        {"q": "Unless significa 'se' ou 'se não'?", "options": ["a) se", "b) se não", "c) quando"], "answer": "b"},
+        {"q": "Complete: 'Unless you _____ (attend), you miss it.'", "options": ["a) attended", "b) attend", "c) will attend"], "answer": "b"},
+        {"q": "Provided/Providing that é formal ou casual?", "options": ["a) Casual", "b) Formal", "c) Neutra"], "answer": "b"},
+        {"q": "As long as expressa qual contexto?", "options": ["a) Obrigação", "b) Duração/continuidade", "c) Permissão"], "answer": "b"},
+        {"q": "Sinônimo de 'As long as'?", "options": ["a) Unless", "b) If", "c) So long as"], "answer": "c"},
+        {"q": "Supposing é formal ou casual?", "options": ["a) Formal", "b) Casual", "c) Legal"], "answer": "b"},
+        {"q": "In case significa?", "options": ["a) em nenhum caso", "b) no caso de", "c) em qualquer caso"], "answer": "b"},
+        {"q": "Lest expressa qual intenção?", "options": ["a) Prevenção", "b) Permissão", "c) Obrigação"], "answer": "a"},
+        {"q": "For fear that = ?", "options": ["a) com medo de que", "b) sem medo de", "c) em caso de medo"], "answer": "a"},
+        {"q": "On condition that é qual contexto?", "options": ["a) Casual", "b) Formal/legal", "c) Neutra"], "answer": "b"},
+        {"q": "In that case significa?", "options": ["a) nesse caso", "b) em cada caso", "c) sem caso"], "answer": "a"},
+        {"q": "Complete: 'Provided _____ you pay, we deliver.'", "options": ["a) if", "b) that", "c) unless"], "answer": "b"},
+        {"q": "Qual é negação pura?", "options": ["a) Unless", "b) Provided", "c) Lest"], "answer": "a"},
+        {"q": "Unless you pay = ?", "options": ["a) Se você pagar", "b) Se você não pagar", "c) Quando você pagar"], "answer": "b"},
+        {"q": "Complete: 'We'll wait _____ you arrive.'", "options": ["a) unless", "b) provided that", "c) as long as"], "answer": "c"},
+        {"q": "Qual expressa MEDO de algo?", "options": ["a) In case", "b) Lest", "c) For fear that"], "answer": "c"},
+        {"q": "Supposing he leaves, _____ happens?", "options": ["a) que", "b) what", "c) which"], "answer": "b"},
+        {"q": "On condition that expressa?", "options": ["a) Opcional", "b) Obrigatório formal", "c) Casual"], "answer": "b"},
+        {"q": "Qual é substituto casual de 'if'?", "options": ["a) Provided", "b) Supposing", "c) Lest"], "answer": "b"},
+        {"q": "As long as = for how long the condition", "options": ["a) Verdadeiro", "b) Falso", "c) Parcial"], "answer": "a"}
+      ]
+    },
+    "final_quiz": {
+      "instructions": "Responda as 20 perguntas finais sobre alternativas a 'if'.",
+      "questions": [
+        {"q": "Por que usar 'unless' em vez de 'if not'?", "options": ["a) Formalmente mais curto", "b) Padrão natural", "c) Ambas"], "answer": "c"},
+        {"q": "Situação formal: qual usar?", "options": ["a) Supposing", "b) Provided that", "c) Unless"], "answer": "b"},
+        {"q": "Qual expressa DURAÇÃO de algo?", "options": ["a) unless", "b) as long as", "c) lest"], "answer": "b"},
+        {"q": "Complete: 'I'll stay _____ you want me to.'", "options": ["a) unless", "b) provided", "c) as long as"], "answer": "c"},
+        {"q": "On condition that + preposição legal =", "options": ["a) Casual", "b) Contato formal", "c) Amizade"], "answer": "b"},
+        {"q": "Lest estrutura: 'Lest we _____'", "options": ["a) should forget", "b) forget", "c) would forget"], "answer": "a"},
+        {"q": "In case vs Lest: qual é prevenção?", "options": ["a) In case", "b) Lest", "c) Ambas"], "answer": "c"},
+        {"q": "Supposing she says no, qual alternativa?", "options": ["a) Plan B", "b) On condition", "c) Unless"], "answer": "a"},
+        {"q": "Complete: 'She helped, _____ she received thanks.'", "options": ["a) provided that", "b) supposing", "c) unless"], "answer": "a"},
+        {"q": "For fear that expressa qual sentimento?", "options": ["a) Alegria", "b) Medo", "c) Raiva"], "answer": "b"},
+        {"q": "Qual é MAIS negativa?", "options": ["a) Unless", "b) Provided", "c) In case"], "answer": "a"},
+        {"q": "In that case significa RESPOSTA a ...?", "options": ["a) Pergunta", "b) Condição hipotética", "c) Comando"], "answer": "b"},
+        {"q": "As long as - duração: continua ou para?", "options": ["a) Continua infinito", "b) Para quando condiçã falha", "c) Nunca muda"], "answer": "b"},
+        {"q": "Formalize: 'E se' causal = ?", "options": ["a) Supposing", "b) Unless", "c) In case"], "answer": "a"},
+        {"q": "Legal/contrato: qual usar?", "options": ["a) As long as", "b) On condition that", "c) Lest"], "answer": "b"},
+        {"q": "Complete: 'Bring backup _____ it fails.'", "options": ["a) in case", "b) provided that", "c) unless"], "answer": "a"},
+        {"q": "Nexo causal de 'Lest': medo causa bem ou mal?", "options": ["a) Bem", "b) Mal", "c) Neutro"], "answer": "b"},
+        {"q": "Unless inverso = If ____ ?", "options": ["a) yes", "b) not", "c) so"], "answer": "b"},
+        {"q": "Quando usar 'For fear that'?", "options": ["a) Negação", "b) Medo de resultado ruim", "c) Permissão"], "answer": "b"},
+        {"q": "Qual mais NECESSÁRIA em contratos?", "options": ["a) Unless", "b) Supposing", "c) On condition that"], "answer": "c"}
+      ]
+    }
+  }
+}

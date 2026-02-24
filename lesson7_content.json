@@ -1,0 +1,359 @@
+{
+  "lesson_number": 7,
+  "topic": "Third Conditional",
+  "subtitle": "Past Hypothetical Situations",
+  "grammar": {
+    "grammar1": {
+      "title": "Third Conditional - Estrutura Básica",
+      "explanation": "Terceira condicional descreve situações hipotéticas no passado (que não aconteceram). If + had + past participle → would have + past participle.",
+      "formula": "If + had + past participle → would have + past participle",
+      "examples": [
+        {"en": "If I had studied, I would have passed the exam.", "pt": "Se eu tivesse estudado, teria passado no exame."},
+        {"en": "If she had known, she would have come.", "pt": "Se ela tivesse sabido, teria vindo."},
+        {"en": "If you had arrived earlier, you wouldn't have missed the bus.", "pt": "Se tivesse chegado mais cedo, não teria perdido o ônibus."}
+      ],
+      "quiz": [
+        {"q": "Qual tempo verbal na cláusula 'if' da 3ª condicional?", "options": ["past simple", "had + past participle", "would have"], "answer": 1},
+        {"q": "Complete: 'If I ____ (know), I would have helped.'", "options": ["know", "knew", "had known"], "answer": 2},
+        {"q": "O que expressa a 3ª condicional?", "options": ["futuro possível", "passado hipotético irreal", "presente"], "answer": 1}
+      ]
+    },
+    "grammar2": {
+      "title": "Third Conditional - Negação",
+      "explanation": "Negação: If + hadn't + past participle → would have + not + past participle ou simply use 'wouldn't have'.",
+      "formula": "If + hadn't + PP → wouldn't have + PP",
+      "examples": [
+        {"en": "If I hadn't been late, I would have made it.", "pt": "Se eu não tivesse chegado atrasado, teria chegado na hora."},
+        {"en": "If she hadn't forgotten, she would have called.", "pt": "Se ela não tivesse esquecido, teria ligado."},
+        {"en": "If they hadn't argued, they would have stayed together.", "pt": "Se eles não tivessem brigado, teriam ficado juntos."}
+      ],
+      "quiz": [
+        {"q": "Complete negativa: 'If I ____ (lose) the key, nobody would have been locked out.'", "options": ["lost", "had lost", "hadn't lost"], "answer": 2},
+        {"q": "Qual forma negativa está correta?", "options": ["If hadn't spoken", "If I hadn't spoken", "If didn't speak"], "answer": 1},
+        {"q": "Como expressar 'não teria... se não'?", "options": ["wouldn't have if not", "hadn't if", "wouldn't have if hadn't"], "answer": 0}
+      ]
+    },
+    "grammar3": {
+      "title": "Third Conditional - Interrogativa e Respostas",
+      "explanation": "Pergunta: Would have + subject + past participle + if + had + past participle? Resposta: Yes/No + subject + would/wouldn't have.",
+      "formula": "Would + subject + have + PP if + had + PP?",
+      "examples": [
+        {"en": "Would you have come if I had invited you?", "pt": "Você teria vindo se eu o convidasse?"},
+        {"en": "Would she have finished if she had started earlier?", "pt": "Ela teria terminado se tivesse começado mais cedo?"},
+        {"en": "Wouldn't they have succeeded if they had tried harder?", "pt": "Eles não teriam conseguido se tivessem tentado mais?"}
+      ],
+      "quiz": [
+        {"q": "Forma interrogativa correta:", "options": ["If you had studied, would you have passed?", "Would you have passed if you had studied?", "O B"], "answer": 2},
+        {"q": "Resposta a 'Would he have helped?'", "options": ["He would have", "Yes, he would have", "He would have helped"], "answer": 1},
+        {"q": "Qual pergunta está correta?", "options": ["Would you gone if I asked?", "Would you have gone if I had asked?", "You would went if?"], "answer": 1}
+      ]
+    },
+    "grammar4": {
+      "title": "Contrastes: 1ª, 2ª e 3ª Condicional",
+      "explanation": "1ª: futuro real; 2ª: presente hipotético irreal; 3ª: passado hipotético irreal. Cada uma expressa diferentes graus de possibilidade.",
+      "formula": "1st real future | 2nd unreal present | 3rd unreal past",
+      "examples": [
+        {"en": "If it rains, we'll cancel. / If it rained, we'd cancel. / If it had rained, we'd have cancelled.", "pt": "1ª/2ª/3ª diferentes tempos"},
+        {"en": "If you study, you'll pass. vs If you studied, you'd pass. vs If you'd studied, you'd have passed.", "pt": "Futuro vs Presente vs Passado"},
+        {"en": "If I find it, I'll tell. vs If I found it, I'd tell. vs If I'd found it, I'd have told.", "pt": "Realidade em três tempos"}
+      ],
+      "quiz": [
+        {"q": "Qual é 3ª condicional?", "options": ["If I have money...", "If I had money...", "If I had had money..."], "answer": 2},
+        {"q": "Complete 3ª condicional: 'If she ____ (study), she would have passed.'", "options": ["studies", "studied", "had studied"], "answer": 2},
+        {"q": "Qual diferencia 2ª de 3ª?", "options": ["Tempo verbal", "Presente vs Passado", "Realismo"], "answer": 1}
+      ]
+    },
+    "grammar5": {
+      "title": "Third Conditional em Narrativas",
+      "explanation": "Comumente usada em histórias, explicações de erros passados, e reflexões sobre 'o que teria sido'. Muito comum em inglês falado.",
+      "formula": "Narrative: explaining past regrets: If + had + would have",
+      "examples": [
+        {"en": "If I hadn't moved away, I would have stayed close to my family.", "pt": "Se não tivesse me mudado, teria ficado perto da família."},
+        {"en": "If she had listened to advice, she wouldn't have made that mistake.", "pt": "Se tivesse ouvido conselho, não teria cometido esse erro."},
+        {"en": "If they had invested early, they would have become wealthy.", "pt": "Se tivessem investido cedo, teriam ficado ricos."}
+      ],
+      "quiz": [
+        {"q": "Use 3ª condicional: 'Não consegui porque não estudei.'", "options": ["If I study, I pass", "If I'd studied, I would have passed", "If I studied, I would pass"], "answer": 1},
+        {"q": "Complete: 'If I had known the truth, I ____ (never/believe) him again.'", "options": ["would never believe", "would never have believed", "never would believe"], "answer": 1},
+        {"q": "Qual expressa arrependimento?", "options": ["If it rains tomorrow", "If I hadn't done it", "If I were younger"], "answer": 1}
+      ]
+    },
+    "grammar6": {
+      "title": "Mixed Conditionals e Contextos Avançados",
+      "explanation": "Mixed types: If + past (3ª cláusula) + would + present (2ª resultado). Conectam passado irreal a presente.",
+      "formula": "Mixed: If + past → would + present (resultado presente de causa passada)",
+      "examples": [
+        {"en": "If I had studied, I would be an engineer now.", "pt": "Se tivesse estudado, seria engenheiro agora."},
+        {"en": "If she hadn't moved, she would still live here.", "pt": "Se não tivesse se mudado, ainda moraria aqui."},
+        {"en": "If they had invested, they would be rich today.", "pt": "Se tivessem investido, seriam ricos hoje."}
+      ],
+      "quiz": [
+        {"q": "Mixed condicional combina qual tempos?", "options": ["1ª e 2ª", "2ª e 3ª", "3ª cláusula com 2ª resultado"], "answer": 2},
+        {"q": "Complete mixed: 'If I had learned languages, I _____ speak fluently now.'", "options": ["would be speaking", "would speak", "would have spoken"], "answer": 1},
+        {"q": "Como explicar 'Se tivesse viajado, estaria feliz agora'?", "options": ["2ª condicional", "3ª condicional", "Mixed condicional"], "answer": 2}
+      ]
+    }
+  },
+  "vocabulary": {
+    "vocab1": {
+      "subtitle": "Past Participles - Irregular (Continued)",
+      "words": [
+        ["lost", "/lɔːst/", "perdido"],
+        ["forgotten", "/fərˈɡɑː.tən/", "esquecido"],
+        ["fallen", "/ˈfɑː.lən/", "caído"],
+        ["driven", "/ˈdrɪv.ən/", "dirigido"],
+        ["spoken", "/ˈspoʊ.kən/", "falado"],
+        ["heard", "/hɜːrd/", "ouvido"],
+        ["arrived", "/əˈraɪvd/", "chegado"],
+        ["left", "/left/", "saído"],
+        ["decided", "/dɪˈsaɪ.dɪd/", "decidido"],
+        ["happened", "/ˈhæp.ənd/", "acontecido"]
+      ],
+      "qa": [
+        {"q": "How do you say 'perdido' in English?", "a": "You say: lost."},
+        {"q": "What's the past participle of 'forget'?", "a": "You say: forgotten."},
+        {"q": "How do you say 'dirigido' in English?", "a": "You say: driven."},
+        {"q": "What's the past participle of 'speak'?", "a": "You say: spoken."},
+        {"q": "How do you say 'acontecido' in English?", "a": "You say: happened."}
+      ]
+    },
+    "vocab2": {
+      "subtitle": "Regret & Reflection Verbs",
+      "words": [
+        ["regret", "/rɪˈɡret/", "arrependimento"],
+        ["wish", "/wɪʃ/", "desejar"],
+        ["shouldhave", "/ˈʃʊd.əv/", "deveria ter"],
+        ["couldnothave", "/ˈkʊd.nɑːt/", "não poderia ter"],
+        ["wouldn'thave", "/ˈwʊd.ənt/", "não teria"],
+        ["missed", "/mɪst/", "perdido"],
+        ["failed", "/feɪld/", "falhado"],
+        ["avoided", "/əˈvɔɪ.dɪd/", "evitado"],
+        ["prevented", "/prɪˈven.tɪd/", "prevenido"],
+        ["remedied", "/ˈrem.i.did/", "remediado"]
+      ],
+      "qa": [
+        {"q": "How do you say 'arrependimento' in English?", "a": "You say: regret."},
+        {"q": "What phrase means 'deveria ter'?", "a": "You say: should have."},
+        {"q": "How do you say 'não teria' in English?", "a": "You say: wouldn't have."},
+        {"q": "What past participle means 'evitado'?", "a": "You say: avoided."},
+        {"q": "How do you say 'prevenido' in English?", "a": "You say: prevented."}
+      ]
+    },
+    "vocab3": {
+      "subtitle": "Time References - Past Actions",
+      "words": [
+        ["before", "/bɪˈfɔːr/", "antes"],
+        ["earlier", "/ˈɜːr.li.ər/", "mais cedo"],
+        ["previously", "/ˈpriː.vi.ə.sli/", "anteriormente"],
+        ["back then", "/bæk ðen/", "naquele tempo"],
+        ["years ago", "/jɪrz əˈɡoʊ/", "há anos"],
+        ["at that time", "/æt ðæt taɪm/", "naquela época"],
+        ["in the past", "/ɪn ðə ˈpæst/", "no passado"],
+        ["once", "/wʌns/", "uma vez"],
+        ["originally", "/əˈrɪdʒ.ə.nə.li/", "originalmente"],
+        ["initially", "/ɪˈnɪʃ.ə.li/", "inicialmente"]
+      ],
+      "qa": [
+        {"q": "How do you say 'antes' in English?", "a": "You say: before."},
+        {"q": "What phrase means 'naquela época'?", "a": "You say: at that time."},
+        {"q": "How do you say 'há anos' in English?", "a": "You say: years ago."},
+        {"q": "What adverb means 'uma vez'?", "a": "You say: once."},
+        {"q": "How do you say 'originalmente' in English?", "a": "You say: originally."}
+      ]
+    },
+    "vocab4": {
+      "subtitle": "Cause & Effect Words",
+      "words": [
+        ["because", "/bɪˈkɔːz/", "porque"],
+        ["because of", "/bɪˈkɔːz əv/", "por causa de"],
+        ["caused by", "/ˈkɔːzd/", "causado por"],
+        ["led to", "/led tu/", "levou a"],
+        ["resulted in", "/rɪˈzʌl.tɪd/", "resultou em"],
+        ["therefore", "/ˈðer.fɔːr/", "portanto"],
+        ["consequently", "/ˈkɑːn.sɪ.kwənt.li/", "consequentemente"],
+        ["as a result", "/æz ə rɪˈzʌlt/", "como resultado"],
+        ["thus", "/ðʌs/", "assim"],
+        {"en": "nonetheless", "/ˌnʌn.ðəˈles/", "apesar disso"}
+      ],
+      "qa": [
+        {"q": "How do you say 'porque' in English?", "a": "You say: because."},
+        {"q": "What phrase means 'por causa de'?", "a": "You say: because of."},
+        {"q": "How do you say 'portanto' in English?", "a": "You say: therefore."},
+        {"q": "What phrase means 'consequentemente'?", "a": "You say: consequently."},
+        {"q": "How do you say 'como resultado' in English?", "a": "You say: as a result."}
+      ]
+    },
+    "vocab5": {
+      "subtitle": "Emotions & States",
+      "words": [
+        ["disappointed", "/ˌdɪs.əˈpɔɪn.tɪd/", "desapontado"],
+        ["upset", "/ʌpˈset/", "perturbado"],
+        ["relieved", "/rɪˈliːvd/", "aliviado"],
+        ["grateful", "/ˈɡreɪt.fəl/", "grato"],
+        ["fortunate", "/ˈfɔːr.tʃə.nət/", "afortunado"],
+        ["unfortunate", "/ʌnˈfɔːr.tʃə.nət/", "infeliz"],
+        ["ashamed", "/əˈʃeɪmd/", "envergonhado"],
+        ["proud", "/praʊd/", "orgulhoso"],
+        ["satisfied", "/ˈsæt.ɪs.faɪd/", "satisfeito"],
+        {"en": "dissatisfied", "/dɪsˈsæt.ɪs.faɪd/", "insatisfeito"}
+      ],
+      "qa": [
+        {"q": "How do you say 'desapontado' in English?", "a": "You say: disappointed."},
+        {"q": "What word means 'aliviado'?", "a": "You say: relieved."},
+        {"q": "How do you say 'grato' in English?", "a": "You say: grateful."},
+        {"q": "What word means 'envergonhado'?", "a": "You say: ashamed."},
+        {"q": "How do you say 'insatisfeito' in English?", "a": "You say: dissatisfied."}
+      ]
+    },
+    "vocab6": {
+      "subtitle": "Alternative & Possibility Words",
+      "words": [
+        ["alternatively", "/ɔːlˈtɜːr.nə.tɪv.li/", "alternativamente"],
+        ["otherwise", "/ˈʌð.ər.waɪz/", "caso contrário"],
+        ["possibly", "/ˈpɑː.sə.bli/", "possivelmente"],
+        ["probably", "/ˈprɑː.bə.bli/", "provavelmente"],
+        ["perhaps", "/pərˈhæps/", "talvez"],
+        ["maybe", "/ˈmeɪ.bi/", "pode ser"],
+        ["supposedly", "/səˈpoʊ.zɪd.li/", "supostamente"],
+        {"en": "fortunately", "/ˈfɔːr.tʃə.nət.li/", "felizmente"},
+        {"en": "unfortunately", "/ʌnˈfɔːr.tʃə.nət.li/", "infelizmente"},
+        {"en": "clearly", "/ˈklɪr.li/", "claramente"}
+      ],
+      "qa": [
+        {"q": "How do you say 'alternativamente' in English?", "a": "You say: alternatively."},
+        {"q": "What word means 'caso contrário'?", "a": "You say: otherwise."},
+        {"q": "How do you say 'talvez' in English?", "a": "You say: perhaps."},
+        {"q": "What word means 'pode ser'?", "a": "You say: maybe."},
+        {"q": "How do you say 'felizmente' in English?", "a": "You say: fortunately."}
+      ]
+    }
+  },
+  "activities": {
+    "cloze": {
+      "instructions": "Complete as 20 frases com Third Conditional (had + past participle / would have + past participle).",
+      "wordbank": ["would have passed", "would have come", "would have missed", "would have helped", "would have known", "would have failed", "would have succeeded", "would have been", "would have finished", "wouldn't have happened", "would have found", "would have avoided", "would have prevented", "would have remedied", "would have lost", "would have won", "wouldn't have left", "would have called", "would have regretted", "would have achieved"],
+      "questions": [
+        {"pre": "If I had studied, I", "gap": "would have passed", "post": "the test."},
+        {"pre": "If she had known, she", "gap": "would have come", "post": "earlier."},
+        {"pre": "If you had arrived on time, you", "gap": "wouldn't have missed", "post": "the bus."},
+        {"pre": "If we had had time, we", "gap": "would have helped", "post": "you."},
+        {"pre": "If I had known the truth, I", "gap": "would have known", "post": "better."},
+        {"pre": "If he hadn't studied, he", "gap": "would have failed", "post": "the exam."},
+        {"pre": "If they had worked harder, they", "gap": "would have succeeded", "post": "easily."},
+        {"pre": "If she had gone, she", "gap": "would have been", "post": "happy."},
+        {"pre": "If we had started earlier, we", "gap": "would have finished", "post": "on time."},
+        {"pre": "If he hadn't been careless, it", "gap": "wouldn't have happened", "post": "at all."},
+        {"pre": "If she had looked carefully, she", "gap": "would have found", "post": "it."},
+        {"pre": "If they had listened, they", "gap": "would have avoided", "post": "trouble."},
+        {"pre": "If I had warned her, I", "gap": "would have prevented", "post": "the disaster."},
+        {"pre": "If you had done that, you", "gap": "would have remedied", "post": "the situation."},
+        {"pre": "If he had been careless, he", "gap": "would have lost", "post": "everything."},
+        {"pre": "If she had practiced more, she", "gap": "would have won", "post": "the competition."},
+        {"pre": "If they hadn't argued, they", "gap": "wouldn't have left", "post": "each other."},
+        {"pre": "If I had received your message, I", "gap": "would have called", "post": "immediately."},
+        {"pre": "If she had known the risks, she", "gap": "would have regretted", "post": "her decision."},
+        {"pre": "If you had followed the plan, you", "gap": "would have achieved", "post": "success."}
+      ]
+    },
+    "dictation": {
+      "instructions": "Ouça e transcreva as 20 frases em Third Conditional.",
+      "items": [
+        "If I had studied harder, I would have passed the exam.",
+        "If she had known about the party, she would have come.",
+        "If you had arrived earlier, you wouldn't have missed the bus.",
+        "If he had listened to my advice, he would have succeeded.",
+        "If we had had more time, we would have helped you finish.",
+        "If they had worked together, they would have completed the project.",
+        "If I hadn't been careless, I wouldn't have lost my keys.",
+        "If she had taken the other route, she would have arrived faster.",
+        "If he had invested early, he would have become very wealthy.",
+        "If we had trained properly, we would have won the game.",
+        "If you had called me, I would have come immediately.",
+        "If she had read the instructions, she would have understood.",
+        "If he hadn't been late, he would have caught the train.",
+        "If they had saved money, they would have bought a house.",
+        "If I had accepted the job, I would be working there now.",
+        "If she had practiced more, she would have mastered the skill.",
+        "If you had followed the rules, you wouldn't have been punished.",
+        "If he had apologized, they would have forgiven him.",
+        "If we had planned ahead, we wouldn't have missed the deadline.",
+        "If she had listened carefully, she would have gotten it right."
+      ]
+    },
+    "match": {
+      "instructions": "Conecte cada situação passada com seu resultado hipotético.",
+      "pairs": [
+        {"a": "If I had studied", "b": "I would have passed"},
+        {"a": "If she had known", "b": "she would have come"},
+        {"a": "If he had worked harder", "b": "he would have succeeded"},
+        {"a": "If we had started early", "b": "we would have finished on time"},
+        {"a": "If they had listened", "b": "they would have avoided the problem"},
+        {"a": "If I hadn't been late", "b": "I wouldn't have missed the bus"},
+        {"a": "If she had invested", "b": "she would be rich now"},
+        {"a": "If he had practiced", "b": "he would have won"},
+        {"a": "If you had accepted", "b": "you would be happy"},
+        {"a": "If we had planned", "b": "we wouldn't have been stressed"},
+        {"a": "If she had read carefully", "b": "she would have understood"},
+        {"a": "If they had saved money", "b": "they would have bought a house"},
+        {"a": "If I had apologized", "b": "we would still be friends"},
+        {"a": "If he had followed orders", "b": "nothing would have gone wrong"},
+        {"a": "If you had spoken up", "b": "things would be different"},
+        {"a": "If we had communicated", "b": "we would have avoided conflict"},
+        {"a": "If she had trusted me", "b": "our relationship would be better"},
+        {"a": "If they had cooperated", "b": "they would have succeeded easily"},
+        {"a": "If I had taken a risk", "b": "I might have found success"},
+        {"a": "If you had been brave", "b": "you would have achieved your dreams"}
+      ]
+    },
+    "quiz": {
+      "instructions": "Responda as 20 perguntas sobre Third Conditional.",
+      "questions": [
+        {"q": "Qual tempo verbal vai na cláusula 'if' da 3ª condicional?", "options": ["a) Past simple", "b) Had + past participle", "c) Would have"], "answer": "b"},
+        {"q": "Complete: 'If I ____ (study), I would have passed.'", "options": ["a) studied", "b) had studied", "c) would have studied"], "answer": "b"},
+        {"q": "O que expressa a 3ª condicional?", "options": ["a) Futuro real", "b) Presente hipotético", "c) Passado hipotético irreal"], "answer": "c"},
+        {"q": "Qual estrutura de resultado?", "options": ["a) would + base", "b) would have + PP", "c) would be + ing"], "answer": "b"},
+        {"q": "Complete: 'If she had known, she ____ (come).'", "options": ["a) would come", "b) would have come", "c) comes"], "answer": "b"},
+        {"q": "Forma negativa: 'If I ____ (not lose) it...'", "options": ["a) didn't lose", "b) hadn't lost", "c) would not lose"], "answer": "b"},
+        {"q": "Qual expressa arrependimento?", "options": ["a) If I study now", "b) If I studied yesterday", "c) If I had studied"], "answer": "c"},
+        {"q": "Complete pergunta: 'Would you have come if I ____?'", "options": ["a) invite", "b) had invited", "c) would invite"], "answer": "b"},
+        {"q": "Resposta: 'Would he have helped?' - 'Yes, he ____.'", "options": ["a) would", "b) had", "c) would have"], "answer": "c"},
+        {"q": "Qual frase está CORRETA?", "options": ["a) If I had known, I come", "b) If I had known, I would come", "c) If I had known, I would have come"], "answer": "c"},
+        {"q": "Qual expressa realidade irreal no passado?", "options": ["a) 1ª condicional", "b) 2ª condicional", "c) 3ª condicional"], "answer": "c"},
+        {"q": "Complete: 'If he hadn't been late, he ____.'", "options": ["a) would catch", "b) would have caught", "c) would be catching"], "answer": "b"},
+        {"q": "Qual diferencia 2ª de 3ª?", "options": ["a) Sem diferença", "b) 2ª é presente; 3ª é passado", "c) 3ª usa 'if'"], "answer": "b"},
+        {"q": "Qual palavra frequentemente marca 3ª condicional?", "options": ["a) now", "b) yesterday", "c) already"], "answer": "c"},
+        {"q": "Mixed condicional mistura qual tempos?", "options": ["a) 1ª e 2ª", "b) 2ª e 3ª", "c) Todas"], "answer": "b"},
+        {"q": "Complete mixed: 'If I had studied, I ____ today.'", "options": ["a) would be working", "b) would have worked", "c) will work"], "answer": "a"},
+        {"q": "Qual frase expressa 3ª condicional corretamente?", "options": ["a) If you had gone, you would enjoy", "b) If you had gone, you would have enjoyed", "c) If you went, you would have enjoyed"], "answer": "b"},
+        {"q": "Por que 3ª condicional é útil?", "options": ["a) Para planos", "b) Para explicar erros passados", "c) Para futuro"], "answer": "b"},
+        {"q": "Qual estrutura correta com 'hadn't'?", "options": ["a) If hadn't", "b) If I had not", "c) If I hadn't"], "answer": "c"},
+        {"q": "Complete: 'If you ____understood, you ____helped.'", "options": ["a) had/would have", "b) would have/had", "c) had/had"], "answer": "a"}
+      ]
+    },
+    "final_quiz": {
+      "instructions": "Responda as 20 perguntas finais sobre Third Conditional e contexto.",
+      "questions": [
+        {"q": "Diferencie 1ª, 2ª e 3ª usando exemplos sim/não.", "options": ["a) Todas iguais", "b) Diferentes tempos e realidades", "c) Sem diferença relevante"], "answer": "b"},
+        {"q": "Qual contexto usa 3ª condicional?", "options": ["a) Planos futuros", "b) Reflexão sobre passado", "c) Hábitos"], "answer": "b"},
+        {"q": "Complete 3ª corretamente: 'If you ____ (take) the advice, ____.'", "options": ["a) taken/would help", "b) had taken/it would have helped", "c) would take/helped"], "answer": "b"},
+        {"q": "Por que 'hadn't' é comum na 3ª?", "options": ["a) Não há razão", "b) Expressa negação do passado", "c) Mais fácil"], "answer": "b"},
+        {"q": "Complete mixed: 'If she had accepted, she ____ happy now.'", "options": ["a) would be", "b) would have been", "c) is"], "answer": "a"},
+        {"q": "Qual estrutura: If + __ + PP → would have + PP", "options": ["a) have", "b) had", "c) has"], "answer": "b"},
+        {"q": "Como expressar 'não teria acontecido se'?", "options": ["a) Wouldn't have happened if", "b) Hasn't happened if", "c) Won't happen if"], "answer": "a"},
+        {"q": "Qual frase muda passado para presente?", "options": ["a) 3ª normal", "b) Mixed condicional", "c) 2ª condicional"], "answer": "b"},
+        {"q": "Complete: 'If I ____known the truth, I ____acted differently.'", "options": ["a) knew/would act", "b) had known/would have acted", "c) would know/acted"], "answer": "b"},
+        {"q": "Qual expressa realismo total ZERO?", "options": ["a) 1ª condicional", "b) 2ª condicional", "c) 3ª condicional"], "answer": "c"},
+        {"q": "Complete per pergunta: '____you ____if you had known?'", "options": ["a) Would/come", "b) Would/have come", "c) Could/been coming"], "answer": "b"},
+        {"q": "3ª condicional frequente em qual contexto?", "options": ["a) Conversas planejadas", "b) Histórias e reflexões", "c) Ordens"], "answer": "b"},
+        {"q": "Qual estrutura correta completa?", "options": ["a) If had studied, would passed", "b) If I had studied, I would have passed", "c) If I studied, I would passed"], "answer": "b"},
+        {"q": "Por que 3ª é impossível mudar?", "options": ["a) Porque é futuro", "b) Porque refere ao passado que ocorreu", "c) Porque é muito formal"], "answer": "b"},
+        {"q": "Complete com correct tense: 'If you ____taken the job, you ____ successful.'", "options": ["a) would have/would be", "b) had/would be", "c) had/would have been"], "answer": "b"},
+        {"q": "Qual função da 3ª condicional?", "options": ["a) Planejamento", "b) Explicar 'o que poderia ter sido'", "c) Instruções"], "answer": "b"},
+        {"q": "Complete: 'Wouldn't have happened if they ____been careful.'", "options": ["a) had", "b) would have", "c) are"], "answer": "a"},
+        {"q": "Mixed condicional: 'If he had studied, he ____ engineer.'", "options": ["a) would be a", "b) would have been a", "c) is a"], "answer": "a"},
+        {"q": "Qual diferencia 3ª de mixed?", "options": ["a) Sem diferença", "b) 3ª = passado; mixed = passa→presente", "c) Mixed é mais fácil"], "answer": "b"},
+        {"q": "Complete reflexão final: 'If I ____known better, life ____ different.'", "options": ["a) knew/would be", "b) had known/would be", "c) would have known/were"], "answer": "b"}
+      ]
+    }
+  }
+}

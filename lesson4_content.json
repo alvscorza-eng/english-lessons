@@ -1,0 +1,359 @@
+{
+  "lesson_number": 4,
+  "topic": "Superlative Adjectives",
+  "subtitle": "Extremes & Records",
+  "grammar": {
+    "grammar1": {
+      "title": "Superlative Adjectives - Regra Básica",
+      "explanation": "Superlativos indicam o extremo (maximum/minimum) de uma qualidade. Usamos 'the' + adjetivo + est ou 'the most' + adjetivo.",
+      "formula": "the + adjective + est (or) the most + adjective",
+      "examples": [
+        {"en": "Mount Everest is the highest mountain in the world.", "pt": "O Monte Everest é a montanha mais alta do mundo."},
+        {"en": "She is the fastest runner in our team.", "pt": "Ela é a corredora mais rápida do nosso time."},
+        {"en": "This is the best movie I have ever seen.", "pt": "Este é o melhor filme que já vi."}
+      ],
+      "quiz": [
+        {"q": "Como formar o superlativo de 'tall'?", "options": ["the taller", "the tallest", "more tall"], "answer": 1},
+        {"q": "Qual frase está correta?", "options": ["He is fastest.", "He is the fastest.", "He is the most fastest."], "answer": 1},
+        {"q": "Qual adjetivo exige 'the most'?", "options": ["small", "important", "warm"], "answer": 1}
+      ]
+    },
+    "grammar2": {
+      "title": "Adjetivos Curtos - Superlativo com -EST",
+      "explanation": "Adjetivos curtos (1-2 sílabas) formam superlativo adicionando -est: big→biggest, small→smallest, fast→fastest.",
+      "formula": "the + base + est (apply spelling rules)",
+      "examples": [
+        {"en": "This is the biggest elephant in the Zoo.", "pt": "Este é o maior elefante do Zoo."},
+        {"en": "She is the smartest student in class.", "pt": "Ela é a aluna mais inteligente da turma."},
+        {"en": "It was the coldest day of winter.", "pt": "Foi o dia mais frio do inverno."}
+      ],
+      "quiz": [
+        {"q": "Qual é o superlativo de 'small'?", "options": ["small-est", "smallest", "more small"], "answer": 1},
+        {"q": "Complete: 'This is the ____ (old) building in town.'", "options": ["oldest", "old-est", "most old"], "answer": 0},
+        {"q": "Qual letra se dobra antes de adicionar -est em 'big'?", "options": ["nenhuma", "g", "i"], "answer": 2}
+      ]
+    },
+    "grammar3": {
+      "title": "Adjetivos Longos - Superlativo com MOST",
+      "explanation": "Adjetivos longos (3+ sílabas) formam superlativo com 'the most' + adjetivo: beautiful→the most beautiful, dangerous→the most dangerous.",
+      "formula": "the most + adjective (3+ syllables)",
+      "examples": [
+        {"en": "Dubai has the most luxurious hotels.", "pt": "Dubai tem os hotéis mais luxuosos."},
+        {"en": "She is the most intelligent person I know.", "pt": "Ela é a pessoa mais inteligente que conheço."},
+        {"en": "This is the most interesting book ever.", "pt": "Este é o livro mais interessante de todos."}
+      ],
+      "quiz": [
+        {"q": "Como formar o superlativo de 'important'?", "options": ["most important", "the most important", "important-est"], "answer": 1},
+        {"q": "Complete: 'He is the ____ (dangerous) criminal.'", "options": ["dangerest", "most dangerous", "dangerouser"], "answer": 1},
+        {"q": "Qual adjetivo usa 'the most'?", "options": ["short", "beautiful", "fast"], "answer": 1}
+      ]
+    },
+    "grammar4": {
+      "title": "Superlativos Irregulares",
+      "explanation": "Alguns adjetivos têm superlativos irregulares: good→best, bad→worst, much/many→most, little→least.",
+      "formula": "Irregular forms - memorize",
+      "examples": [
+        {"en": "This is the best restaurant in the city.", "pt": "Este é o melhor restaurante da cidade."},
+        {"en": "That was the worst decision ever.", "pt": "Aquela foi a pior decisão de sempre."},
+        {"en": "We have the least time to finish.", "pt": "Temos o menos tempo para terminar."}
+      ],
+      "quiz": [
+        {"q": "Qual é o superlativo de 'good'?", "options": ["goodest", "best", "gooder"], "answer": 1},
+        {"q": "Complete: 'That is the ____ movie I've seen.'", "options": ["badest", "most bad", "worst"], "answer": 2},
+        {"q": "Qual é o superlativo de 'little'?", "options": ["littlest", "least", "less"], "answer": 1}
+      ]
+    },
+    "grammar5": {
+      "title": "Superlativo em Contextos Comparativos",
+      "explanation": "Usamos 'the only one', 'so far' ou 'of all time' para enfatizar o superlativo numa comparação específica.",
+      "formula": "the superlative + (in/of) noun phrase",
+      "examples": [
+        {"en": "She is the most talented person of all time.", "pt": "Ela é a pessoa mais talentosa de todos os tempos."},
+        {"en": "This is the fastest car in the world.", "pt": "Este é o carro mais rápido do mundo."},
+        {"en": "He won the greatest achievement in history.", "pt": "Ele conquistou a maior realização da história."}
+      ],
+      "quiz": [
+        {"q": "Complete: 'This is the best hotel ____'?", "options": ["in the city", "from the city", "at the city"], "answer": 0},
+        {"q": "Qual frase está correta?", "options": ["the most famous of all times", "the most famous of all time", "the most famous of time"], "answer": 1},
+        {"q": "Como você expressa 'nunca visto antes'?", "options": ["the worst", "the greatest", "the most beautiful ever"], "answer": 2}
+      ]
+    },
+    "grammar6": {
+      "title": "Formando Frases Completas com Superlativos",
+      "explanation": "Estrutura completa: Subject + verb + the + superlative adjective. Frequentemente usamos 'ever' ou 'in the world'.",
+      "formula": "Subject + be/verb + the + superlative + in/of/ever",
+      "examples": [
+        {"en": "She is the best lawyer in the country.", "pt": "Ela é a melhor advogada do país."},
+        {"en": "It is the most expensive watch ever made.", "pt": "É o relógio mais caro já feito."},
+        {"en": "They are the strongest team in the league.", "pt": "Eles são o time mais forte da liga."}
+      ],
+      "quiz": [
+        {"q": "Qual frase está gramaticalmente correta?", "options": ["He the fastest.", "He is the fastest.", "He is fastest."], "answer": 1},
+        {"q": "Complete: 'This is the most popular ____ in Brazil.'", "options": ["sport", "sports", "a sport"], "answer": 0},
+        {"q": "Como você diz 'nunca'na frase superlativa?", "options": ["always", "never", "ever"], "answer": 2}
+      ]
+    }
+  },
+  "vocabulary": {
+    "vocab1": {
+      "subtitle": "Adjectives - Size & Shape",
+      "words": [
+        ["biggest", "/ˈbɪɡ.əst/", "maior"],
+        ["smallest", "/ˈsmɔːl.əst/", "menor"],
+        ["tallest", "/ˈtɔːl.əst/", "mais alto"],
+        ["shortest", "/ˈʃɔːr.təst/", "mais baixo/curto"],
+        ["longest", "/ˈlɔŋ.əst/", "mais longo"],
+        ["widest", "/ˈwaɪd.əst/", "mais largo"],
+        ["thickest", "/ˈθɪk.əst/", "mais grosso"],
+        ["thinest", "/ˈθɪn.əst/", "mais fino"],
+        ["heaviest", "/ˈhev.i.əst/", "mais pesado"],
+        ["lightest", "/ˈlaɪt.əst/", "mais leve"]
+      ],
+      "qa": [
+        {"q": "How do you say 'maior' in English?", "a": "You say: biggest."},
+        {"q": "What's the superlative of 'small'?", "a": "You say: smallest."},
+        {"q": "How do you say 'mais alto' in English?", "a": "You say: tallest."},
+        {"q": "What's the superlative of 'long'?", "a": "You say: longest."},
+        {"q": "How do you say 'mais fino' in English?", "a": "You say: thinnest."}
+      ]
+    },
+    "vocab2": {
+      "subtitle": "Adjectives - Quality & Speed",
+      "words": [
+        ["best", "/best/", "melhor"],
+        ["worst", "/wɜːrst/", "pior"],
+        ["fastest", "/ˈfæs.təst/", "mais rápido"],
+        ["slowest", "/ˈsloʊ.əst/", "mais lento"],
+        ["strongest", "/ˈstrɔŋ.əst/", "mais forte"],
+        ["weakest", "/ˈwiːk.əst/", "mais fraco"],
+        ["smartest", "/ˈsmɑːr.təst/", "mais inteligente"],
+        ["dumbest", "/ˈdʌm.əst/", "mais burro"],
+        ["nicest", "/ˈnaɪs.əst/", "mais legal/agradável"],
+        ["meanest", "/ˈmiːn.əst/", "mais brutal/miserável"]
+      ],
+      "qa": [
+        {"q": "How do you say 'melhor' in English?", "a": "You say: best."},
+        {"q": "What's the superlative of 'fast'?", "a": "You say: fastest."},
+        {"q": "How do you say 'mais fraco' in English?", "a": "You say: weakest."},
+        {"q": "What's the superlative of 'smart'?", "a": "You say: smartest."},
+        {"q": "How do you say 'mais brutal' in English?", "a": "You say: meanest."}
+      ]
+    },
+    "vocab3": {
+      "subtitle": "Adjectives - Experience & Age",
+      "words": [
+        ["oldest", "/ˈoʊl.dəst/", "mais velho"],
+        ["youngest", "/ˈjʌŋ.ɡəst/", "mais jovem"],
+        ["newest", "/ˈnjuː.əst/", "mais novo"],
+        ["oldest", "/ˈoʊl.dəst/", "mais antigo"],
+        ["newest", "/ˈnjuː.əst/", "mais novo"],
+        ["wisest", "/ˈwaɪz.əst/", "mais sábio"],
+        ["most experienced", "/ɪkˈspɪə.ri.ənst/", "mais experiente"],
+        ["most talented", "/ˈtæl.ən.təd/", "mais talentoso"],
+        ["most skillful", "/ˈskɪl.fəl/", "mais hábil"],
+        ["most famous", "/ˈfeɪ.məs/", "mais famoso"]
+      ],
+      "qa": [
+        {"q": "How do you say 'mais velho' in English?", "a": "You say: oldest."},
+        {"q": "What's the superlative of 'young'?", "a": "You say: youngest."},
+        {"q": "How do you say 'mais novo' in English?", "a": "You say: newest."},
+        {"q": "What's the superlative of 'wise'?", "a": "You say: wisest."},
+        {"q": "How do you say 'mais famoso' in English?", "a": "You say: most famous."}
+      ]
+    },
+    "vocab4": {
+      "subtitle": "Adjectives - Cost & Luxury",
+      "words": [
+        ["most expensive", "/ɪkˈspen.sɪv/", "mais caro"],
+        ["least expensive", "/ɪkˈspen.sɪv/", "menos caro"],
+        ["richest", "/ˈrɪtʃ.əst/", "mais rico"],
+        ["poorest", "/ˈpɔːr.əst/", "mais pobre"],
+        ["most luxurious", "/lʌɡˈʒɜː.ri.əs/", "mais luxuoso"],
+        ["most modest", "/ˈmɒd.əst/", "mais modesto"],
+        ["most valuable", "/ˈvæl.ju.ə.bəl/", "mais valioso"],
+        ["cheapest", "/ˈtʃiːp.əst/", "mais barato"],
+        ["most precious", "/ˈpreʃ.əs/", "mais precioso"],
+        ["most affordable", "/əˈfɔːr.də.bəl/", "mais acessível"]
+      ],
+      "qa": [
+        {"q": "How do you say 'mais caro' in English?", "a": "You say: most expensive."},
+        {"q": "What's the superlative of 'cheap'?", "a": "You say: cheapest."},
+        {"q": "How do you say 'menos caro' in English?", "a": "You say: least expensive."},
+        {"q": "What's the superlative of 'rich'?", "a": "You say: richest."},
+        {"q": "How do you say 'mais luxuoso' in English?", "a": "You say: most luxurious."}
+      ]
+    },
+    "vocab5": {
+      "subtitle": "Adjectives - Appearance & Style",
+      "words": [
+        ["most beautiful", "/ˈbjuː.tɪ.fəl/", "mais bonito"],
+        ["most handsome", "/ˈhænd.səm/", "mais lindo/gato"],
+        ["most ugly", "/ˈʌɡ.li/", "mais feio"],
+        ["most elegant", "/ˈel.ɪ.ɡənt/", "mais elegante"],
+        ["most colorful", "/ˈkʌl.ər.fəl/", "mais colorido"],
+        ["most modern", "/ˈmɒd.ərn/", "mais moderno"],
+        ["most ancient", "/ˈeɪn.ʃənt/", "mais antigo"],
+        ["most stylish", "/ˈstaɪl.ɪʃ/", "mais estiloso"],
+        ["most trendy", "/ˈtren.di/", "mais moderno/trend"],
+        ["most classic", "/ˈklæs.ɪk/", "mais clássico"]
+      ],
+      "qa": [
+        {"q": "How do you say 'mais bonito' in English?", "a": "You say: most beautiful."},
+        {"q": "What's the superlative of 'elegant'?", "a": "You say: most elegant."},
+        {"q": "How do you say 'mais feio' in English?", "a": "You say: most ugly."},
+        {"q": "What's the superlative of 'modern'?", "a": "You say: most modern."},
+        {"q": "How do you say 'mais colorido' in English?", "a": "You say: most colorful."}
+      ]
+    },
+    "vocab6": {
+      "subtitle": "Adjectives - Intensity & Extremes",
+      "words": [
+        ["best", "/best/", "melhor"],
+        ["worst", "/wɜːrst/", "pior"],
+        ["most", "/moʊst/", "a maioria"],
+        ["least", "/liːst/", "a menor parte"],
+        ["most difficult", "/ˈdɪf.ɪ.kəlt/", "mais difícil"],
+        ["easiest", "/ˈiː.zi.əst/", "mais fácil"],
+        ["most dangerous", "/ˈdeɪn.dʒər.əs/", "mais perigoso"],
+        ["safest", "/ˈseɪf.əst/", "mais seguro"],
+        ["most interesting", "/ˈɪn.tər.ə.stɪŋ/", "mais interessante"],
+        ["most boring", "/ˈbɔːr.ɪŋ/", "mais chato"]
+      ],
+      "qa": [
+        {"q": "How do you say 'mais difícil' in English?", "a": "You say: most difficult."},
+        {"q": "What's the superlative of 'easy'?", "a": "You say: easiest."},
+        {"q": "How do you say 'mais perigoso' in English?", "a": "You say: most dangerous."},
+        {"q": "What's the superlative of 'safe'?", "a": "You say: safest."},
+        {"q": "How do you say 'mais chato' in English?", "a": "You say: most boring."}
+      ]
+    }
+  },
+  "activities": {
+    "cloze": {
+      "instructions": "Complete as 20 frases com os superlativos apropriados.",
+      "wordbank": ["best", "worst", "tallest", "fastest", "oldest", "youngest", "richest", "poorest", "strongest", "weakest", "smartest", "most beautiful", "most interesting", "most dangerous", "longest", "shortest", "biggest", "smallest", "most expensive", "cheapest"],
+      "questions": [
+        {"pre": "Mount Everest is the", "gap": "tallest", "post": "mountain in the world."},
+        {"pre": "She is the", "gap": "fastest", "post": "runner on the team."},
+        {"pre": "This is the", "gap": "best", "post": "restaurant in the city."},
+        {"pre": "That was the", "gap": "worst", "post": "decision he ever made."},
+        {"pre": "He is the", "gap": "oldest", "post": "person in his family."},
+        {"pre": "My sister is the", "gap": "youngest", "post": "among us."},
+        {"pre": "Brazil has the", "gap": "richest", "post": "natural resources."},
+        {"pre": "This is the", "gap": "strongest", "post": "team in the league."},
+        {"pre": "She is the", "gap": "smartest", "post": "student in class."},
+        {"pre": "This is the", "gap": "most beautiful", "post": "sunset I've ever seen."},
+        {"pre": "That book is the", "gap": "most interesting", "post": "one I've read."},
+        {"pre": "Sharks are the", "gap": "most dangerous", "post": "predators in the ocean."},
+        {"pre": "This highway is the", "gap": "longest", "post": "in the country."},
+        {"pre": "This flight is the", "gap": "shortest", "post": "route to Europe."},
+        {"pre": "He owns the", "gap": "biggest", "post": "house on the street."},
+        {"pre": "This is the", "gap": "smallest", "post": "car I've ever seen."},
+        {"pre": "First-class tickets are the", "gap": "most expensive", "post": "option."},
+        {"pre": "This store has the", "gap": "cheapest", "post": "prices in town."},
+        {"pre": "He is the", "gap": "weakest", "post": "player on the team."},
+        {"pre": "This is the", "gap": "best", "post": "opportunity of your life."}
+      ]
+    },
+    "dictation": {
+      "instructions": "Ouça e transcreva as 20 frases com superlativos.",
+      "items": [
+        "Everest is the highest mountain in the world.",
+        "She is the most talented performer I have ever seen.",
+        "This is the worst weather we had all winter.",
+        "He is the fastest swimmer in his school.",
+        "The Amazon is the longest river in South America.",
+        "This is the most expensive hotel in the city.",
+        "He is the oldest member of the organization.",
+        "She is the youngest girl in her family.",
+        "This is the best movie I have watched this year.",
+        "That building is the tallest in the entire country.",
+        "He is the smartest student in the entire class.",
+        "This is the most beautiful garden I have ever visited.",
+        "Sharks are the most dangerous animals in the ocean.",
+        "This is the smallest apartment I have ever seen.",
+        "Gold is the most precious metal in the world.",
+        "He is the richest man in the entire city.",
+        "This is the coldest day of the year.",
+        "She is the most interesting person at the party.",
+        "This store has the cheapest prices in the mall.",
+        "That was the most exciting game of the season."
+      ]
+    },
+    "match": {
+      "instructions": "Conecte cada adjetivo com seu significado no superlativo.",
+      "pairs": [
+        {"a": "Tallest", "b": "Mais alto"},
+        {"a": "Smartest", "b": "Mais inteligente"},
+        {"a": "Fastest", "b": "Mais rápido"},
+        {"a": "Best", "b": "Melhor"},
+        {"a": "Worst", "b": "Pior"},
+        {"a": "Most beautiful", "b": "Mais bonito"},
+        {"a": "Most dangerous", "b": "Mais perigoso"},
+        {"a": "Richest", "b": "Mais rico"},
+        {"a": "Oldest", "b": "Mais velho"},
+        {"a": "Youngest", "b": "Mais jovem"},
+        {"a": "Strongest", "b": "Mais forte"},
+        {"a": "Weakest", "b": "Mais fraco"},
+        {"a": "Longest", "b": "Mais longo"},
+        {"a": "Shortest", "b": "Mais curto"},
+        {"a": "Biggest", "b": "Maior"},
+        {"a": "Smallest", "b": "Menor"},
+        {"a": "Most expensive", "b": "Mais caro"},
+        {"a": "Cheapest", "b": "Mais barato"},
+        {"a": "Most interesting", "b": "Mais interessante"},
+        {"a": "Most boring", "b": "Mais chato"}
+      ]
+    },
+    "quiz": {
+      "instructions": "Responda as 20 perguntas sobre superlativos.",
+      "questions": [
+        {"q": "Como se forma o superlativo de 'big'?", "options": ["a) biggest", "b) bigger", "c) most big"], "answer": "a"},
+        {"q": "Qual é o superlativo de 'good'?", "options": ["a) goodest", "b) best", "c) better"], "answer": "b"},
+        {"q": "Complete: 'This is the ____ mountain.'", "options": ["a) tall", "b) taller", "c) tallest"], "answer": "c"},
+        {"q": "Qual frase está correta?", "options": ["a) He is the more fast", "b) He is the fastest", "c) He is faster"], "answer": "b"},
+        {"q": "Como se forma o superlativo de 'beautiful'?", "options": ["a) beautifulest", "b) more beautiful", "c) the most beautiful"], "answer": "c"},
+        {"q": "Qual é o superlativo irregularmente de 'bad'?", "options": ["a) baddest", "b) worst", "c) badder"], "answer": "b"},
+        {"q": "Complete: 'She is the ____ girl in the class.'", "options": ["a) smartest", "b) smart", "c) smarter"], "answer": "a"},
+        {"q": "Qual adjetivo usa 'the most' para formar superlativo?", "options": ["a) small", "b) important", "c) fast"], "answer": "b"},
+        {"q": "O superlativo de 'short' é?", "options": ["a) shortest", "b) shortor", "c) more short"], "answer": "a"},
+        {"q": "Qual frase mostra melhor uso de superlativo?", "options": ["a) He is the big man", "b) He is the biggest", "c) He is the biggest man"], "answer": "c"},
+        {"q": "Como se diz 'menos caro'?", "options": ["a) most cheap", "b) least expensive", "c) cheaper"], "answer": "b"},
+        {"q": "O superlativo de 'long' é?", "options": ["a) most long", "b) longest", "c) longer"], "answer": "b"},
+        {"q": "Qual frase está incorreta?", "options": ["a) She is the most intelligent", "b) She is most intelligent", "c) She is the intelligent"], "answer": "b"},
+        {"q": "Complete: 'This is the most ____'", "options": ["a) interesting book", "b) interested book", "c) interestingly book"], "answer": "a"},
+        {"q": "O que o superlativo expressa?", "options": ["a) Comparação entre dois", "b) O extremo entre muitos", "c) Qualidade moderada"], "answer": "b"},
+        {"q": "Qual é o superlativo de 'weak'?", "options": ["a) weaker", "b) weakest", "c) most weakly"], "answer": "b"},
+        {"q": "Como se forma o superlativo no plural?", "options": ["a) The biggest mans", "b) The biggest men", "c) The most big men"], "answer": "b"},
+        {"q": "Qual adjetivo tem superlativo regular?", "options": ["a) good", "b) fast", "c) beautiful"], "answer": "c"},
+        {"q": "Complete: 'Mount Everest is the ____ climb.'", "options": ["a) most difficult", "b) difficultiest", "c) more difficult"], "answer": "a"},
+        {"q": "Qual frase usa superlativo corretamente?", "options": ["a) He is best student", "b) He is the best student", "c) He is the more best student"], "answer": "b"}
+      ]
+    },
+    "final_quiz": {
+      "instructions": "Responda as 20 perguntas finais comprehensivas sobre superlativos.",
+      "questions": [
+        {"q": "Explique a diferença entre comparative e superlative.", "options": ["a) São iguais", "b) Comparative compara dois e superlative compara muitos", "c) Superlative é menos formal"], "answer": "b"},
+        {"q": "Qual regra se aplica a 'big' para superlativo?", "options": ["a) Dobra a última letra: biggest", "b) Adiciona -est: bigest", "c) Usa most: most big"], "answer": "a"},
+        {"q": "Como você diz 'o mais rápido do mundo' em superlativo?", "options": ["a) the fastest in the world", "b) the more faster", "c) fasterly"], "answer": "a"},
+        {"q": "Qual é o superlativo correto de 'dangerous'?", "options": ["a) dangerest", "b) dangerouser", "c) most dangerous"], "answer": "c"},
+        {"q": "Complete: 'This is the best ____ of all time.'", "options": ["a) film", "b) films", "c) filmer"], "answer": "a"},
+        {"q": "Qual adjetivo tem superlativo irregular?", "options": ["a) cold", "b) beautiful", "c) much"], "answer": "c"},
+        {"q": "Como se forma superlativo de 2 sílabas?", "options": ["a) the -est", "b) the most", "c) pode ser a ou b"], "answer": "c"},
+        {"q": "Qual frase está gramaticalmente correta?", "options": ["a) She is the most smartest", "b) She is the most smart", "c) She is smartest"], "answer": "b"},
+        {"q": "O que significa 'the least expensive'?", "options": ["a) O mais caro", "b) O menos caro", "c) Moderadamente caro"], "answer": "b"},
+        {"q": "Complete: 'He won the ____ prize of all winners.'", "options": ["a) biggest", "b) most big", "c) bigest"], "answer": "a"},
+        {"q": "Qual frase usa superlativo corretamente?", "options": ["a) This is the goodest choice", "b) This is the best choice", "c) This is more best"], "answer": "b"},
+        {"q": "Como você converte 'fast' para superlativo?", "options": ["a) the fastest", "b) the most fast", "c) the fasstest"], "answer": "a"},
+        {"q": "Qual adjetivo exige SEMPRE 'the most'?", "options": ["a) happy", "b) intelligent", "c) long"], "answer": "b"},
+        {"q": "Complete com o superlativo correto:", "options": ["a) She is the most beautiful woman", "b) She is the most beautiful woman ever", "c) She is most beautiful"], "answer": "b"},
+        {"q": "Qual é o significado de 'best' em contexto superlativo?", "options": ["a) Melhor que outro", "b) Melhor entre muitos", "c) Bom demais"], "answer": "b"},
+        {"q": "Como se diz 'o mais interessante que já vi'?", "options": ["a) the most interesting I ever saw", "b) the interesting most", "c) more interesting ever"], "answer": "a"},
+        {"q": "Qual frase está INCORRETA?", "options": ["a) He is the strongest man", "b) He is more strongest", "c) He is the strongest"], "answer": "b"},
+        {"q": "Complete: 'This is the ____ building in the city.'", "options": ["a) oldest", "b) more old", "c) old"], "answer": "a"},
+        {"q": "Qual é a forma superlativa de 'little'?", "options": ["a) littlest", "b) least", "c) less"], "answer": "b"},
+        {"q": "Qual frase melhor expressa um superlativo extremo?", "options": ["a) He is very fast", "b) He is the fastest ever", "c) He is faster"], "answer": "b"}
+      ]
+    }
+  }
+}

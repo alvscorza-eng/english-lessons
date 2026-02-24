@@ -1,0 +1,359 @@
+{
+  "lesson_number": 9,
+  "topic": "Causative Verbs",
+  "subtitle": "Make, Let, Allow & Cause",
+  "grammar": {
+    "grammar1": {
+      "title": "Make - Causativo Obrigatório",
+      "explanation": "Make = forçar/obrigar alguém a fazer algo. Estrutura: make + object + base verb (sem 'to').",
+      "formula": "make + object + base verb",
+      "examples": [
+        {"en": "The boss made me work late.", "pt": "O chefe me fez trabalhar até tarde."},
+        {"en": "She made her children do their homework.", "pt": "Ela fez seus filhos fazer a lição."},
+        {"en": "Don't make me laugh!", "pt": "Não me faça rir!"}
+      ],
+      "quiz": [
+        {"q": "Qual estrutura após 'make'?", "options": ["make + to + verb", "make + verb+ing", "make + object + base verb"], "answer": 2},
+        {"q": "Complete: 'She made me ____ (stay).'", "options": ["to stay", "staying", "stay"], "answer": 2},
+        {"q": "Make expressa?", "options": ["permissão", "obrigação/força", "sugesto"], "answer": 1}
+      ]
+    },
+    "grammar2": {
+      "title": "Let - Permissão Casual",
+      "explanation": "Let = permitir/deixar. Menos formal que 'allow'. Estrutura: let + object + base verb.",
+      "formula": "let + object + base verb",
+      "examples": [
+        {"en": "My parents let me go out at night.", "pt": "Meus pais me deixam sair à noite."},
+        {"en": "She won't let him drive her car.", "pt": "Ela não o deixa dirigir o carro dela."},
+        {"en": "Let me help you.", "pt": "Deixe-me ajudar você."}
+      ],
+      "quiz": [
+        {"q": "Qual estrutura após 'let'?", "options": ["let + to + verb", "let + verb+ing", "let + object + base verb"], "answer": 2},
+        {"q": "Complete: 'We let him ____ (join) us.'", "options": ["to join", "joining", "join"], "answer": 2},
+        {"q": "Let expressa?", "options": ["força/obrigação", "permissão casual", "sugestão"], "answer": 1}
+      ]
+    },
+    "grammar3": {
+      "title": "Allow & Permit - Permissão Formal",
+      "explanation": "Allow/Permit = permitir formalmente. Mais formal que 'let'. Podem usar 'to': allow + object + to + verb OU allow + object + base verb (raro).",
+      "formula": "allow/permit + object + to + verb (formal)",
+      "examples": [
+        {"en": "The teacher allows students to use dictionaries.", "pt": "O professor permite que alunos usem dicionários."},
+        {"en": "Will they permit you to travel alone?", "pt": "Eles permitirão que você viaje sozinho?"},
+        {"en": "I don't allow smoking in my house.", "pt": "Não permito fumar na minha casa."}
+      ],
+      "quiz": [
+        {"q": "Qual diferença 'allow' vs 'let'?", "options": ["Sem diferença", "Allow é mais formal", "Let é mais formal"], "answer": 1},
+        {"q": "Complete: 'We allow visitors to ____ (enter).'", "options": ["entering", "enter", "to enter"], "answer": 1},
+        {"q": "Qual estrutura formal?", "options": ["allow + object + verb", "allow + object + to + verb", "allow + to + verb"], "answer": 1}
+      ]
+    },
+    "grammar4": {
+      "title": "Get & Have - Causativos Indiretos",
+      "explanation": "Get/Have = conseguir que alguém faça algo (não obriga, paga/contrata). Get + object + to + verb; Have + object + verb.",
+      "formula": "get + object + to + verb | have + object + verb",
+      "examples": [
+        {"en": "I got the mechanic to fix my car.", "pt": "Consegui que o mecânico consertasse meu carro."},
+        {"en": "She had him repair the roof.", "pt": "Ela o fez consertar o telhado."},
+        {"en": "Can you get someone to help?", "pt": "Você consegue alguém para ajudar?"}
+      ],
+      "quiz": [
+        {"q": "Get + object + ____ + verb", "options": ["Ø", "to", "ing"], "answer": 1},
+        {"q": "Complete: 'I got the plumber ____ (fix) the pipe.'", "options": ["fix", "to fix", "fixing"], "answer": 1},
+        {"q": "Get vs Have: qual a diferença?", "options": ["Sem diferença", "Get usa 'to'; Have não", "Have é mais formal"], "answer": 1}
+      ]
+    },
+    "grammar5": {
+      "title": "Cause - Causativo Formal",
+      "explanation": "Cause = causar que aconteça (resultado não intencional frequente). Cause + object + to + verb.",
+      "formula": "cause + object + to + verb",
+      "examples": [
+        {"en": "The accident caused him to lose his job.", "pt": "O acidente o fez perder seu emprego."},
+        {"en": "What caused you to change your mind?", "pt": "O que o fez mudar de ideia?"},
+        {"en": "The storm caused flights to be cancelled.", "pt": "A tempestade fez os voos serem cancelados."}
+      ],
+      "quiz": [
+        {"q": "Cause + object + ____ + verb", "options": ["Ø", "to", "ing"], "answer": 1},
+        {"q": "Complete: 'The rain caused the game ____ (cancel).'", "options": ["canceled", "to be cancelled", "an cancellation"], "answer": 1},
+        {"q": "Cause expressa?", "options": ["intenção", "resultado (não intencional)", "permissão"], "answer": 1}
+      ]
+    },
+    "grammar6": {
+      "title": "Passivo com Causativos",
+      "explanation": "Causativos frequentemente usam voz passiva: 'I had my car cleaned' (active: I had X clean my car). Estrutura: have/get + object + past participle.",
+      "formula": "have/get + object + past participle",
+      "examples": [
+        {"en": "I had my hair cut yesterday.", "pt": "Cortei meu cabelo ontem (literally: fiz cortarem)."},
+        {"en": "We got our house painted last summer.", "pt": "Pintamos nossa casa no verão passado."},
+        {"en": "She's having her nails done.", "pt": "Ela está fazendo as unhas."}
+      ],
+      "quiz": [
+        {"q": "Estrutura: have/get + object + ____", "options": ["base verb", "verb+ing", "past participle"], "answer": 2},
+        {"q": "Complete: 'I had my car ____ (repair).'", "options": ["repaired", "repair", "repairing"], "answer": 0},
+        {"q": "'Get it done' = ____", "options": ["faça sozinho", "peça que façam", "deixe que aconteça"], "answer": 1}
+      ]
+    }
+  },
+  "vocabulary": {
+    "vocab1": {
+      "subtitle": "Action Causation Verbs",
+      "words": [
+        ["make", "/meɪk/", "fazer/obrigar"],
+        ["let", "/let/", "deixar"],
+        ["allow", "/əˈlaʊ/", "permitir"],
+        ["permit", "/pərˈmɪt/", "permitir"],
+        ["force", "/fɔːrs/", "forçar"],
+        ["compel", "/kəmˈpel/", "compelir"],
+        ["enable", "/ɪˈneɪ.bəl/", "possibilitar"],
+        {"en": "cause", "/kɔːz/", "causar"},
+        {"en": "get", "/ɡet/", "conseguir"},
+        {"en": "have", "/hæv/", "fazer/ter"}
+      ],
+      "qa": [
+        {"q": "How do you say 'fazer/obrigar' in English?", "a": "You say: make."},
+        {"q": "What verb means 'deixar'?", "a": "You say: let."},
+        {"q": "How do you say 'permitir' in English?", "a": "You say: allow."},
+        {"q": "What verb means 'forçar'?", "a": "You say: force."},
+        {"q": "How do you say 'possibilitar' in English?", "a": "You say: enable."}
+      ]
+    },
+    "vocab2": {
+      "subtitle": "Service & Arrangement Verbs",
+      "words": [
+        ["hire", "/ˈhaɪər/", "contratar"],
+        ["employ", "/ɪmˈplɔɪ/", "empregar"],
+        ["engage", "/ɪnˈɡeɪdʒ/", "contratar/envolver"],
+        ["commission", "/kəˈmɪʃ.ən/", "encomendar"],
+        ["request", "/rɪˈkwest/", "pedir"],
+        ["arrange", "/əˈreɪndʒ/", "arranjar"],
+        ["organize", "/ˈɔːr.ɡən.aɪz/", "organizar"],
+        {"en": "schedule", "/ˈsked.juːl/", "agendar"},
+        {"en": "book", "/bʊk/", "reservar"},
+        {"en": "order", "/ˈɔːr.dər/", "encomendar"}
+      ],
+      "qa": [
+        {"q": "How do you say 'contratar' in English?", "a": "You say: hire."},
+        {"q": "What verb means 'encomendar'?", "a": "You say: commission."},
+        {"q": "How do you say 'pedir' in English?", "a": "You say: request."},
+        {"q": "What verb means 'arranjar'?", "a": "You say: arrange."},
+        {"q": "How do you say 'reservar' in English?", "a": "You say: book."}
+      ]
+    },
+    "vocab3": {
+      "subtitle": "Personal Services",
+      "words": [
+        ["haircut", "/ˈher.kʌt/", "corte de cabelo"],
+        ["repair", "/rɪˈper/", "reparo"],
+        ["cleaning", "/ˈkliː.nɪŋ/", "limpeza"],
+        ["painting", "/ˈpeɪn.tɪŋ/", "pintura"],
+        ["decoration", "/ˌdek.əˈreɪ.ʃən/", "decoração"],
+        ["maintenance", "/ˈmeɪn.tən.əns/", "manutenção"],
+        ["inspection", "/ɪnˈspek.ʃən/", "inspeção"],
+        {"en": "installation", "/ˌɪn.stəˈleɪ.ʃən/", "instalação"},
+        {"en": "construction", "/kənˈstrʌk.ʃən/", "construção"},
+        {"en": "renovation", "/ˌren.əˈveɪ.ʃən/", "renovação"}
+      ],
+      "qa": [
+        {"q": "How do you say 'corte de cabelo' in English?", "a": "You say: haircut."},
+        {"q": "What word means 'reparo'?", "a": "You say: repair."},
+        {"q": "How do you say 'limpeza' in English?", "a": "You say: cleaning."},
+        {"q": "What word means 'decoração'?", "a": "You say: decoration."},
+        {"q": "How do you say 'manutenção' in English?", "a": "You say: maintenance."}
+      ]
+    },
+    "vocab4": {
+      "subtitle": "Permission & Authority",
+      "words": [
+        ["permission", "/pərˈmɪʃ.ən/", "permissão"],
+        ["approval", "/əˈpruː.vəl/", "aprovação"],
+        ["consent", "/kənˈsent/", "consentimento"],
+        ["authorization", "/ˌɔː.θər.aɪˈzeɪ.ʃən/", "autorização"],
+        ["prohibition", "/ˌprə.ɪˈbɪʃ.ən/", "proibição"],
+        ["restriction", "/rɪˈstrɪk.ʃən/", "restrição"],
+        ["obligation", "/ˌɑː.blɪˈɡeɪ.ʃən/", "obrigação"],
+        {"en": "authority", "/ɔːˈθɑːr.ə.ti/", "autoridade"},
+        {"en": "license", "/ˈlaɪ.səns/", "licença"},
+        {"en": "decree", "/dɪˈkriː/", "decreto"}
+      ],
+      "qa": [
+        {"q": "How do you say 'permissão' in English?", "a": "You say: permission."},
+        {"q": "What word means 'aprovação'?", "a": "You say: approval."},
+        {"q": "How do you say 'consentimento' in English?", "a": "You say: consent."},
+        {"q": "What word means 'autorização'?", "a": "You say: authorization."},
+        {"q": "How do you say 'proibição' in English?", "a": "You say: prohibition."}
+      ]
+    },
+    "vocab5": {
+      "subtitle": "Response & Causation",
+      "words": [
+        ["response", "/rɪˈspɑːns/", "resposta"],
+        ["reaction", "/riːˈæk.ʃən/", "reação"],
+        ["effect", "/ɪˈfekt/", "efeito"],
+        {"en": "impact", "/ˈɪm.pækt/", "impacto"},
+        {"en": "consequence", "/ˈkɑːn.sə.kwens/", "consequência"},
+        {"en": "result", "/rɪˈzʌlt/", "resultado"},
+        {"en": "outcome", "/ˈaʊt.kʌm/", "resultado"},
+        {"en": "trigger", "/ˈtrɪɡ.ər/", "disparador"},
+        {"en": "spark", "/spɑːrk/", "acender/disparar"},
+        {"en": "provoke", "/prəˈvoʊk/", "provocar"}
+      ],
+      "qa": [
+        {"q": "How do you say 'resposta' in English?", "a": "You say: response."},
+        {"q": "What word means 'reação'?", "a": "You say: reaction."},
+        {"q": "How do you say 'efeito' in English?", "a": "You say: effect."},
+        {"q": "What word means 'consequência'?", "a": "You say: consequence."},
+        {"q": "How do you say 'disparador' in English?", "a": "You say: trigger."}
+      ]
+    },
+    "vocab6": {
+      "subtitle": "Obligation & Force Expressions",
+      "words": [
+        ["must", "/mʌst/", "deve"],
+        ["have to", "/hæv tu/", "tem que"],
+        ["ought to", "/ɔːt tu/", "deveria"],
+        ["forced", "/fɔːrst/", "forçado"],
+        ["required", "/rɪˈkwaɪərd/", "necessário"],
+        ["mandatory", "/ˈmæn.də.tɔːr.i/", "obrigatório"],
+        ["compulsory", "/kəmˈpʌl.sər.i/", "compulsório"],
+        {"en": "obligatory", "/əˈblɪɡ.ə.tɔːr.i/", "obrigatório"},
+        {"en": "inescapable", "/ɪnˈes.keɪ.pə.bəl/", "inescapável"},
+        {"en": "inevitable", "/ɪnˈev.ɪ.tə.bəl/", "inevitável"}
+      ],
+      "qa": [
+        {"q": "How do you say 'deve' in English?", "a": "You say: must."},
+        {"q": "What expression means 'tem que'?", "a": "You say: have to."},
+        {"q": "How do you say 'deveria' in English?", "a": "You say: ought to."},
+        {"q": "What word means 'obrigatório'?", "a": "You say: mandatory."},
+        {"q": "How do you say 'inevitável' in English?", "a": "You say: inevitable."}
+      ]
+    }
+  },
+  "activities": {
+    "cloze": {
+      "instructions": "Complete as 20 frases com causativos apropriados (make, let, allow, get, have, cause).",
+      "wordbank": ["made", "let", "allowed", "caused", "got", "had", "force", "permit", "enable", "engage", "made me work", "let him go", "allowed us to use", "caused the cancellation", "got the mechanic", "had her cut", "make their children", "let me help", "allow smoking", "have it repaired"],
+      "questions": [
+        {"pre": "The boss", "gap": "made", "post": "me work late."},
+        {"pre": "She", "gap": "let", "post": "him go out."},
+        {"pre": "The teacher", "gap": "allowed", "post": "us to use dictionaries."},
+        {"pre": "The accident", "gap": "caused", "post": "many injuries."},
+        {"pre": "I", "gap": "got", "post": "the mechanic to fix the car."},
+        {"pre": "She", "gap": "had", "post": "her hair cut."},
+        {"pre": "Parents", "gap": "make", "post": "their children do homework."},
+        {"pre": "The principal", "gap": "let", "post": "students have free time."},
+        {"pre": "The law", "gap": "allowed", "post": "immigrants to settle."},
+        {"pre": "The storm", "gap": "caused", "post": "the cancellation of flights."},
+        {"pre": "She", "gap": "got", "post": "someone to help her move."},
+        {"pre": "He", "gap": "had", "post": "his suit dry-cleaned."},
+        {"pre": "Don't", "gap": "force", "post": "me to leave."},
+        {"pre": "Will you", "gap": "permit", "post": "me to go?"},
+        {"pre": "This program will", "gap": "enable", "post": "students to learn faster."},
+        {"pre": "The company", "gap": "engage", "post": "consultants for advice."},
+        {"pre": "The rain", "gap": "caused", "post": "the event postponement."},
+        {"pre": "I'll", "gap": "have", "post": "it repaired tomorrow."},
+        {"pre": "They", "gap": "let", "post": "us participate in the meeting."},
+        {"pre": "Nothing will", "gap": "make", "post": "me change my mind."}
+      ]
+    },
+    "dictation": {
+      "instructions": "Ouça e transcreva as 20 frases com causativos.",
+      "items": [
+        "The boss made me work late into the night.",
+        "She let him go out with his friends.",
+        "The teacher allows students to use dictionaries in exams.",
+        "The accident caused many injuries and delays.",
+        "I got the mechanic to fix my car.",
+        "She had her hair cut at the salon.",
+        "Parents make their children do homework first.",
+        "The principal let students have free time.",
+        "The law allowed immigrants to settle permanently.",
+        "The storm caused the cancellation of all flights.",
+        "She got someone to help her move house.",
+        "He had his suit professionally dry-cleaned.",
+        "Don't force me to leave the party.",
+        "Will you permit me to go early today?",
+        "This program will enable students to learn faster.",
+        "The company engaged consultants for advice.",
+        "The rain caused the postponement of the event.",
+        "I'll have it repaired before tomorrow.",
+        "They let us participate in the important meeting.",
+        "Nothing will make me change my mind now."
+      ]
+    },
+    "match": {
+      "instructions": "Conecte cada causativa com seu significado correto.",
+      "pairs": [
+        {"a": "Make", "b": "Forçar/obrigar"},
+        {"a": "Let", "b": "Deixar/permitir casualmente"},
+        {"a": "Allow", "b": "Permitir formalmente"},
+        {"a": "Permit", "b": "Permitir (formal)"},
+        {"a": "Get + to", "b": "Conseguir que alguém faça"},
+        {"a": "Have + verb", "b": "Pedir/contratar alguém"},
+        {"a": "Cause", "b": "Causar que aconteça"},
+        {"a": "Force", "b": "Forçar violentamente"},
+        {"a": "Enable", "b": "Possibilitar/permitir"},
+        {"a": "Engage", "b": "Contratar/empregar"},
+        {"a": "I had it cut", "b": "Pedi para cortarem"},
+        {"a": "They let me stay", "b": "Deixaram-me ficar"},
+        {"a": "She got him to help", "b": "Conseguiu que ele ajudasse"},
+        {"a": "The law allows smoking", "b": "A lei permite que fumem"},
+        {"a": "The storm caused damage", "b": "A tempestade causou danos"},
+        {"a": "Make + base verb", "b": "Sem 'to' após make"},
+        {"a": "Passive: have done", "b": "Pedir serviço a alguém"},
+        {"a": "Get + to + verb", "b": "Com 'to' após get"},
+        {"a": "Allow + to + verb", "b": "Com 'to' após allow"},
+        {"a": "Have your nails done", "b": "Fazer suas unhas (em salão)"}
+      ]
+    },
+    "quiz": {
+      "instructions": "Responda as 20 perguntas sobre causativos.",
+      "questions": [
+        {"q": "Qual estrutura de 'make'?", "options": ["a) make + to + verb", "b) make + verb+ing", "c) make + object + base verb"], "answer": "c"},
+        {"q": "Make expressa?", "options": ["a) permissão", "b) força/obrigação", "c) sugestão"], "answer": "b"},
+        {"q": "Complete: 'She made him ____ (stay).'", "options": ["a) to stay", "b) staying", "c) stay"], "answer": "c"},
+        {"q": "Let vs Allow: qual é mais formal?", "options": ["a) Let", "b) Allow", "c) Iguais"], "answer": "b"},
+        {"q": "Complete: 'They allow us ____ (use) computers.'", "options": ["a) use", "b) to use", "c) using"], "answer": "b"},
+        {"q": "Get vai com 'to'?", "options": ["a) Sim", "b) Não", "c) Às vezes"], "answer": "a"},
+        {"q": "Complete: 'I got the dentist ____ (clean) my teeth.'", "options": ["a) to clean", "b) clean", "c) cleaning"], "answer": "a"},
+        {"q": "Have no resultado passivo?", "options": ["a) Não", "b) Sim", "c) Raramente"], "answer": "b"},
+        {"q": "Complete passivo: 'I had my car ____ (wash).'", "options": ["a) wash", "b) washing", "c) washed"], "answer": "c"},
+        {"q": "Cause + object + ____?", "options": ["a) base verb", "b) to + verb", "c) verb+ing"], "answer": "b"},
+        {"q": "Complete: 'The accident caused him ____ (lose) his job.'", "options": ["a) lose", "b) to lose", "c) losing"], "answer": "b"},
+        {"q": "Qual NÃO é causativo?", "options": ["a) Make", "b) Let", "c) Seem"], "answer": "c"},
+        {"q": "Estrutura: '___ her hair done' = cortou no salão.", "options": ["a) Get", "b) Have", "c) make"], "answer": "b"},
+        {"q": "Complete: 'Don't ____ me do that!'", "options": ["a) let", "b) make", "c) allow"], "answer": "b"},
+        {"q": "Qual frase CORRETA?", "options": ["a) They let us going", "b) They let us go", "c) They let us to go"], "answer": "b"},
+        {"q": "Get com serviço profissional?", "options": ["a) Sim", "b) Não", "c) Raramente"], "answer": "a"},
+        {"q": "Complete: 'Permit children ____ (talk).'", "options": ["a) talk", "b) to talk", "c) talking"], "answer": "b"},
+        {"q": "Make com passivo possível?", "options": ["a) Não", "b) Sim", "c) Raramente"], "answer": "c"},
+        {"q": "Complete: 'What caused you ____ (change)?'", "options": ["a) change", "b) to change", "c) changing"], "answer": "b"},
+        {"q": "Qual contexto usa 'have it done'?", "options": ["a) Fazer sozinho", "b) Pedir a terceiros", "c) Deixar fazer"], "answer": "b"}
+      ]
+    },
+    "final_quiz": {
+      "instructions": "Responda as 20 perguntas finais sobre causativos.",
+      "questions": [
+        {"q": "Diferencie Make, Let e Allow com exemplos.", "options": ["a) Sem diferença", "b) Make força; Let deixa; Allow permite formalmente", "c) Todos iguais"], "answer": "b"},
+        {"q": "Qual estrutura de Make corretamente?", "options": ["a) make you to go", "b) make you go", "c) make going"], "answer": "b"},
+        {"q": "Por que Get vai com 'to'?", "options": ["a) Sempre vai", "b) Diferencia de causação indireta", "c) É mais formal"], "answer": "b"},
+        {"q": "Complete pessoal: 'I had my phone ____ (repair).'", "options": ["a) repaired", "b) repair", "c) repairing"], "answer": "a"},
+        {"q": "Quando usar 'cause'?", "options": ["a) Força intencional", "b) Resultado/efeito", "c) Permissão"], "answer": "b"},
+        {"q": "Complete causativo formal: 'Allow _____ (enter).'", "options": ["a) to enter", "b) enter", "c) entering"], "answer": "a"},
+        {"q": "Qual NÃO é uma causativa?", "options": ["a) Get him to help", "b) Made them stop", "c) Seem happy"], "answer": "c"},
+        {"q": "Diferença: 'have done' vs 'do it'?", "options": ["a) Sem diferença", "b) 1º peço; 2º faço", "c) 1º é mais rápido"], "answer": "b"},
+        {"q": "Complete: 'Nothing can ____ me change my decision.'", "options": ["a) make", "b) get", "c) cause"], "answer": "a"},
+        {"q": "Get + passivo: 'She ____ her nails ____.'", "options": ["a) have/done", "b) get/done", "c) make/done"], "answer": "b"},
+        {"q": "Qual estrutura: 'I got _____ to help me'?", "options": ["a) his", "b) him", "c) to him"], "answer": "b"},
+        {"q": "Cause vai com infinitivo?", "options": ["a) Sim, sempre", "b) Sim, com 'to'", "c) Não, com verb+ing"], "answer": "b"},
+        {"q": "Complete: 'The rain ____ the event ____.'", "options": ["a) make/postpone", "b) caused/to postpone", "c) caused/postpone"], "answer": "b"},
+        {"q": "Qual melhor explica 'leave me alone'?", "options": ["a) Make me alone", "b) Let me alone", "c) Allow me alone"], "answer": "b"},
+        {"q": "Estrutura correta de 'permit'?", "options": ["a) permit to go", "b) permit him go", "c) permit him to go"], "answer": "c"},
+        {"q": "Quando 'have' é causativo?", "options": ["a) Sempre", "b) Com past participle", "c) Com base verb"], "answer": "b"},
+        {"q": "Qual período usa causativos frequente?", "options": ["a) Conversação casual", "b) Negócios e formal", "c) Ambos"], "answer": "c"},
+        {"q": "Complete: 'They wouldn't ____ him attend.'", "options": ["a) let", "b) make", "c) allow"], "answer": "a"},
+        {"q": "Get para serviço profissional?", "options": ["a) Passivo usual", "b) Ativo usual", "c) Ambos"], "answer": "a"},
+        {"q": "Qual frase completa corretamente?", "options": ["a) She made him to understand", "b) She made him understand", "c) She made him understanding"], "answer": "b"}
+      ]
+    }
+  }
+}
